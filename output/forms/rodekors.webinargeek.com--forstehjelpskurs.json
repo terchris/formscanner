@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "key": "rodekors.webinargeek.com--forstehjelpskurs",
+  "formUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+  "rows": [
+    27
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/forstehjelp/kurs/"
+  ],
+  "platform": "webinargeek",
+  "platformFormId": null,
+  "title": "Digitalt førstehjelpskurs - 1 time",
+  "read": {
+    "at": "2026-12-09T20:56:51.542Z",
+    "finalUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+    "httpStatus": 200,
+    "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+    "sources": [
+      "html"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "unsure",
+        "detail": "the step shows no form controls and no way on",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [],
+  "hiddenFields": [],
+  "notRead": [
+    {
+      "what": "step 1 and after",
+      "reason": "the walk stopped: unsure: the step shows no form controls and no way on"
+    },
+    {
+      "what": "every field",
+      "reason": "the page says: \"Ikke lenger tilgjengelig\""
+    }
+  ]
+}

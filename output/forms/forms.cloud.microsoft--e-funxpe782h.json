@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "key": "forms.cloud.microsoft--e-funxpe782h",
+  "formUrl": "https://forms.cloud.microsoft/e/fUNXpe782H",
+  "rows": [
+    4
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/sfj/frivillig"
+  ],
+  "platform": "msforms",
+  "platformFormId": "nvRN0_SP1ka3jTzvMmG81rwmD2VoX6ZJuITtOtiE6vtUMUFIVTg4NjNaUUEzS01RM05FMkxTMkpCWSQlQCN0PWcu",
+  "title": "Meld interesse som frivillig på Ferie for alle 2026",
+  "read": {
+    "at": "2026-12-09T20:41:47.858Z",
+    "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81rwmD2VoX6ZJuITtOtiE6vtUMUFIVTg4NjNaUUEzS01RM05FMkxTMkpCWSQlQCN0PWcu&route=shorturl",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "definition",
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fornamn",
+      "formId": "r5bfd2fa41e0042af91a4b9ec198c89dd",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornamn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternamn",
+      "formId": "r100c623fe2b2422ab111be6196e4e8a8",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternamn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fodsels_dd_mm_aaaa",
+      "formId": "r85ac0915418348378914564e1f60e2e2",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fødselsdato (dd.mm.åååå)",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "stad",
+      "formId": "re428d5e140554923a2e4686e1240b1d8",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Stad",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "telefonnummer",
+      "formId": "r46679ad627bf4e7eb5f162e54ceef6d1",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefonnummer",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_postadresse",
+      "formId": "ra50d92b4a4844144b43858804917091e",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-postadresse",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_du_vore_frivillig_pa_rode_kors_ferie_for_all",
+      "formId": "ra887cc077ef84717be5130c71e4cafce",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        },
+        {
+          "value": "Nei, men har erfaring frå andre aktivitetar eller leirar for familiar eller barn (som frivillig eller tilsett)",
+          "label": "Nei, men har erfaring frå andre aktivitetar eller leirar for familiar eller barn (som frivillig eller tilsett)"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Har du vore frivillig på Røde Kors Ferie for alle før?",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "pa_kva_leir_kan_du_stille_som_frivillig_i_2026_v",
+      "formId": "r9123698ba80c418cb953621b03a4c45f",
+      "required": true,
+      "choices": [
+        {
+          "value": "Leir 1 i sommarferien 29. juni-3. juli (veke 27)",
+          "label": "Leir 1 i sommarferien 29. juni-3. juli (veke 27)"
+        },
+        {
+          "value": "Leir 2 i sommarferien 6.-10. juli (veke 28)",
+          "label": "Leir 2 i sommarferien 6.-10. juli (veke 28)"
+        },
+        {
+          "value": "Leir 3 i sommarferien 13.-17. juli (veke 29)",
+          "label": "Leir 3 i sommarferien 13.-17. juli (veke 29)"
+        },
+        {
+          "value": "Usikker (vi tek kontakt med deg) ",
+          "label": "Usikker (vi tek kontakt med deg) "
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "På kva leir kan du stille som frivillig i 2026? Vel alle leirar som er mogleg for deg. Kvart leiropphald er på 5 dagar.",
+      "type": "checkboxes",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "valfritt_fyll_gjerne_inn_dersom_du_har_spesielle",
+      "formId": "r7bdb534bdc1e4f57b1b29eba5b6d8917",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "VALFRITT: Fyll gjerne inn dersom du har spesielle behov eller preferansar vi bør vite om.\nInformasjonen vil bli brukt til å planleggje aktiviteten, og for å kontakte deg om praktiske detaljar. Døme på informasjon kan vere:",
+      "type": "textarea",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "reise_til_leiren_for_frivillige_pa_sondag_for_le",
+      "formId": "r9f550e660d1e40da9de6b18339b36b71",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja, eg blir med fellestransporten til leirstaden",
+          "label": "Ja, eg blir med fellestransporten til leirstaden"
+        },
+        {
+          "value": "Nei, eg ordnar reisa sjølv",
+          "label": "Nei, eg ordnar reisa sjølv"
+        },
+        {
+          "value": "Eg veit ikkje enno (vi tek kontakt med deg) ",
+          "label": "Eg veit ikkje enno (vi tek kontakt med deg) "
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Reise til leiren for frivillige på søndag før leiren",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "valfritt_har_du_saerlege_matomsyn_eller_allergia",
+      "formId": "r399517dd24da4b149a2af9ce24367899",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "VALFRITT: Har du særlege matomsyn eller allergiar vi må kjenne til?",
+      "type": "textarea",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "valfritt_kan_du_fleire_sprak",
+      "formId": "rc8b60003996248eba96190a6d07f564a",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "VALFRITT: Kan du fleire språk?",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "valfritt_er_det_anna_du_vil_gje_beskjed_om",
+      "formId": "rfa6e8299ada04c2fb8312faccba997fc",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "VALFRITT: Er det anna du vil gje beskjed om?",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

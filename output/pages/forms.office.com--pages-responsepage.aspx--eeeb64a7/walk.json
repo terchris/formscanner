@@ -1,0 +1,339 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send\", a final submit",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "1. Brage Størkersen Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "2. 47819708 Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "3. brasto6@gmail.com Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "4. 3475 Brukes kun til rapporter i forbindelse med offentlig tilskudd Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "5. 1990 Brukes kun til rapporter i forbindelse med offentlig tilskudd Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r11ab1f85357543a4a5f7c4b3d1d60143",
+        "required": false,
+        "choices": [
+          {
+            "value": "Kvinne",
+            "label": "Kvinne"
+          },
+          {
+            "value": "Mann",
+            "label": "Mann"
+          },
+          {
+            "value": "",
+            "label": "Annet svar"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 1000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Annet svar",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "7. Relasjonsnummer (Hvis du vet hva dette er) Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r19dab215b2d141b1863d4155e8770cf7",
+        "required": false,
+        "choices": [
+          {
+            "value": "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027  kl.18:00 - 21:00 ",
+            "label": "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027  kl.18:00 - 21:00 "
+          },
+          {
+            "value": "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00",
+            "label": "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00"
+          },
+          {
+            "value": "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00",
+            "label": "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00"
+          },
+          {
+            "value": "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00",
+            "label": "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00"
+          },
+          {
+            "value": "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027",
+            "label": "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027"
+          },
+          {
+            "value": "Alternativ 6",
+            "label": "Alternativ 6"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "8. kvalifisert søk og redning (ksor, Vestby rkh) Flervalg.",
+        "type": "checkboxes",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r057489ac04d64753910d5996ac32e3a8",
+        "required": false,
+        "choices": [
+          {
+            "value": "Asker Røde Kors",
+            "label": "Asker Røde Kors"
+          },
+          {
+            "value": "Aurskog-Høland Røde Kors",
+            "label": "Aurskog-Høland Røde Kors"
+          },
+          {
+            "value": "Bærum Røde Kors",
+            "label": "Bærum Røde Kors"
+          },
+          {
+            "value": "Drøbak og Frogn Røde Kors",
+            "label": "Drøbak og Frogn Røde Kors"
+          },
+          {
+            "value": "Eidsvoll og Hurdal Røde Kors",
+            "label": "Eidsvoll og Hurdal Røde Kors"
+          },
+          {
+            "value": "Enebakk Røde Kors",
+            "label": "Enebakk Røde Kors"
+          },
+          {
+            "value": "Fet Røde Kors",
+            "label": "Fet Røde Kors"
+          },
+          {
+            "value": "Hurum og Røyken Røde Kors",
+            "label": "Hurum og Røyken Røde Kors"
+          },
+          {
+            "value": "Lørenskog Røde Kors",
+            "label": "Lørenskog Røde Kors"
+          },
+          {
+            "value": "Nannestad og Gjerdrum Røde Kors",
+            "label": "Nannestad og Gjerdrum Røde Kors"
+          },
+          {
+            "value": "Nes Røde Kors (Akershus)",
+            "label": "Nes Røde Kors (Akershus)"
+          },
+          {
+            "value": "Nesodden Røde Kors",
+            "label": "Nesodden Røde Kors"
+          },
+          {
+            "value": "Nittedal Røde Kors",
+            "label": "Nittedal Røde Kors"
+          },
+          {
+            "value": "Oppegård Røde Kors",
+            "label": "Oppegård Røde Kors"
+          },
+          {
+            "value": "Rælingen Røde Kors",
+            "label": "Rælingen Røde Kors"
+          },
+          {
+            "value": "Skedsmo Røde Kors",
+            "label": "Skedsmo Røde Kors"
+          },
+          {
+            "value": "Ski Røde Kors",
+            "label": "Ski Røde Kors"
+          },
+          {
+            "value": "Ullensaker Røde Kors",
+            "label": "Ullensaker Røde Kors"
+          },
+          {
+            "value": "Vestby og Ås Røde Kors",
+            "label": "Vestby og Ås Røde Kors"
+          },
+          {
+            "value": "",
+            "label": "Annet svar"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "9. Hurum og Røyken røde kors Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info Flerlinjet tekst.",
+        "type": "textarea",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+      "value": "Kvinne"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+      "value": "Mann"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+      "value": "Annet svar"
+    }
+  ],
+  "notes": []
+}

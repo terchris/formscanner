@@ -1,0 +1,63 @@
+### frame https://rodekors.service-now.com/varsle
+- banner:
+  - link "Skip to page content":
+    - /url: javascript:void(0)
+  - navigation:
+    - link "Go to homepage":
+      - /url: "?id=index_varsling"
+    - link "Log in":
+      - /url: ""
+    - menubar "Language":
+      - menuitem "Language"
+- main:
+  - heading "Report" [level=1]
+  - heading "I want to report non-compliance at the Norwegian Red Cross" [level=2]
+  - paragraph: The Norwegian Red Cross takes notification seriously. We will do our best to take care of you as a notifier and the person you are alerting to in a good way.
+  - paragraph: We always follow our principles and you will receive feedback on handling cases.
+  - paragraph: The information that you entered below will be processed in accordance with ordinary case processing principles for notification in order to take care of everyone involved.
+  - paragraph: We store and delete information in accordance with the regulations.
+  - text: "* Which role do you have?"
+  - link "Wish to be anonymous":
+    - /url: javascript:void(0)
+  - combobox "Wish to be anonymous Which role do you have?"
+  - text: "* What kind of reprehensible condition are you warning about?"
+  - link "Other":
+    - /url: javascript:void(0)
+  - combobox "Other What kind of reprehensible condition are you warning about?"
+  - text: Email
+  - textbox "Email":
+    - /placeholder: name@example.com
+  - text: "* When did the incident take place?"
+  - textbox "09 December 2026 20:54:19 Wednesday":
+    - /placeholder: DD/MM/YYYY HH:mm:ss
+    - text: 09/12/2026 20:54:19
+  - 'button "Show Calendar for {0}"': 
+  - text: "* Where did the incident take place?"
+  - link:
+    - /url: javascript:void(0)
+  - combobox "Where did the incident take place?"
+  - text: "* Description of the reprehensible condition"
+  - button ""
+  - textbox "Description of the reprehensible condition "
+  - text: "* Has the case been reported to the police?"
+  - group:
+    - radio "No" [checked]
+    - text: "No"
+    - radio "Yes"
+    - text: "Yes"
+    - radio "Don't know"
+    - text: Don't know
+  - text: "* Should the case be reported to the police?"
+  - group:
+    - radio "Don't know"
+    - text: Don't know
+    - radio "Yes"
+    - text: "Yes"
+    - radio "No"
+    - text: "No"
+  - strong: "Upload document:"
+  - text:  Upload...
+  - button "Report incident"
+- status
+- status
+- status

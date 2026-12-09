@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "key": "forms.cloud.microsoft--pages-responsepage.aspx--cd5fc660",
+  "formUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
+  "rows": [
+    32
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/om/kurs-og-opplaring/avvikling-ressurssystem/"
+  ],
+  "platform": "msforms",
+  "platformFormId": "nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu",
+  "title": "Påmelding til kurs - Agder Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:53:07.460Z",
+    "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "definition",
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "navn",
+      "formId": "r633861cef0c24b599e78fb34fee66c9a",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Navn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "telefonnummer",
+      "formId": "rde0c40d58d8045b1b7dba45e217d8523",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefonnummer",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_postadresse",
+      "formId": "r1ff2f623758441f6a2ffa7dc4b77d44d",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-postadresse",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnummer",
+      "formId": "rc450f7c20960456997cb26228a1f034d",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Postnummer",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fodselsar",
+      "formId": "r9993c97ec02d46c7bcaf06e992c28564",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fødselsår",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "kjonn",
+      "formId": "rc968e6326de947d3a87976d157a262eb",
+      "required": false,
+      "choices": [
+        {
+          "value": "Kvinne",
+          "label": "Kvinne"
+        },
+        {
+          "value": "Mann",
+          "label": "Mann"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kjønn",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "relasjonsnummer_hvis_du_vet_hva_dette_er",
+      "formId": "r894a498c55994774a81b40eb3ea48654",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Relasjonsnummer (Hvis du vet hva dette er)",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "lokalforening",
+      "formId": "rf80a617895cb4d199b1bc4a54f1d726b",
+      "required": false,
+      "choices": [
+        {
+          "value": "Arendal Røde Kors",
+          "label": "Arendal Røde Kors"
+        },
+        {
+          "value": "Aust-Agder Røde Kors",
+          "label": "Aust-Agder Røde Kors"
+        },
+        {
+          "value": "Evje og Hornnes Røde Kors",
+          "label": "Evje og Hornnes Røde Kors"
+        },
+        {
+          "value": "Grimstad Røde Kors",
+          "label": "Grimstad Røde Kors"
+        },
+        {
+          "value": "Hisøy Røde Kors",
+          "label": "Hisøy Røde Kors"
+        },
+        {
+          "value": "Hægebostad Røde Kors",
+          "label": "Hægebostad Røde Kors"
+        },
+        {
+          "value": "Kristiansand Røde Kors",
+          "label": "Kristiansand Røde Kors"
+        },
+        {
+          "value": "Kvinesdal Røde Kors",
+          "label": "Kvinesdal Røde Kors"
+        },
+        {
+          "value": "Lillesand Røde Kors",
+          "label": "Lillesand Røde Kors"
+        },
+        {
+          "value": "Lindesnes Røde Kors",
+          "label": "Lindesnes Røde Kors"
+        },
+        {
+          "value": "Lindesnes Røde Kors",
+          "label": "Lindesnes Røde Kors"
+        },
+        {
+          "value": "Lista Røde Kors",
+          "label": "Lista Røde Kors"
+        },
+        {
+          "value": "Lyngdal Røde Kors",
+          "label": "Lyngdal Røde Kors"
+        },
+        {
+          "value": "Risør Røde Kors",
+          "label": "Risør Røde Kors"
+        },
+        {
+          "value": "Søgne Røde Kors",
+          "label": "Søgne Røde Kors"
+        },
+        {
+          "value": "Songdalen Røde Kors",
+          "label": "Songdalen Røde Kors"
+        },
+        {
+          "value": "Tromøy Røde Kors",
+          "label": "Tromøy Røde Kors"
+        },
+        {
+          "value": "Valle Røde Kors",
+          "label": "Valle Røde Kors"
+        },
+        {
+          "value": "Vennesla Røde Kors",
+          "label": "Vennesla Røde Kors"
+        },
+        {
+          "value": "Vest-Agder Røde Kors",
+          "label": "Vest-Agder Røde Kors"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Lokalforening",
+      "type": "select",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "hvilket_kurs_onsker_du_a_delta_pa_dette_er_kurs",
+      "formId": "r0324ab6ffef243f8aa654dafa9481a42",
+      "required": false,
+      "choices": [
+        {
+          "value": "Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00",
+          "label": "Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00"
+        },
+        {
+          "value": "Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21",
+          "label": "Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21"
+        },
+        {
+          "value": "Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18",
+          "label": "Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18"
+        },
+        {
+          "value": "Startkurs Arendal Røde Kors/Longum 4.januar kl 18",
+          "label": "Startkurs Arendal Røde Kors/Longum 4.januar kl 18"
+        },
+        {
+          "value": "Startkurs Arendal Røde Kors/Longum 25.januar kl 18",
+          "label": "Startkurs Arendal Røde Kors/Longum 25.januar kl 18"
+        },
+        {
+          "value": "Temakurs migrasjon Arendal Røde Kors/Longum kl 18",
+          "label": "Temakurs migrasjon Arendal Røde Kors/Longum kl 18"
+        },
+        {
+          "value": "Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18",
+          "label": "Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18"
+        },
+        {
+          "value": "Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18",
+          "label": "Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18"
+        },
+        {
+          "value": "Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18",
+          "label": "Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18"
+        },
+        {
+          "value": "Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18",
+          "label": "Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov)",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "annen_relevant_informasjon",
+      "formId": "r3b231723bfca4a76a64b27f3efc09a21",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Annen relevant informasjon",
+      "type": "textarea",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

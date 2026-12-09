@@ -1,0 +1,102 @@
+### frame https://signup.eqtiming.com/blodomlopet-2027/g295.61335
+- list:
+  - listitem:
+    - link "Hjem":
+      - /url: /?Event=Blodomlopet
+- list:
+  - listitem
+  - listitem:
+    - link "Norsk ▼":
+      - /url: "#"
+  - listitem:
+    - link "Logg inn":
+      - /url: "?login&Event=Blodomlopet"
+- menubar "Varegruppe":
+  - list:
+    - listitem:
+      - menuitem "Arrangement"
+    - listitem:
+      - menuitem "Deltakere"
+    - listitem:
+      - menuitem "Min side"
+- heading "Blodomløpet 2027" [level=1]
+- paragraph:
+  - strong: Påmelding og priser
+- paragraph:
+  - subscript: Du kan melde deg på individuelt eller som et lag på inntil 5 deltakere. Deltakere på samme lag trenger ikke å løpe likt – dere kan velge ulike distanser og klasser.
+- paragraph:
+  - strong:
+    - subscript: "Lisens:"
+  - subscript: I tillegg til startkontingenten tilkommer en engangslisens til Norges Friidrettsforbund, med mindre du allerede har helårslisens.
+- paragraph:
+  - strong:
+    - subscript: "Etterpåmelding:"
+  - subscript: Du kan melde deg på via EQ Timing helt frem til løpsstart. Fra og med 26. august 2027 tilkommer et etterpåmeldingsgebyr på kr 50,- per deltaker.
+- paragraph:
+  - strong: Lagpåmelding og endringer
+- paragraph:
+  - subscript:
+    - text: Lagpåmelding er åpen frem til én uke før løpet. Har dere spørsmål om lagpåmelding eller behov for å gjøre endringer, ta kontakt med oss på
+    - link "ukipameldning@gmail.com":
+      - /url: https://admin.eqtiming.com/ukipameldning@gmail.com
+- paragraph:
+  - strong: Bedrifter og større grupper
+- paragraph:
+  - subscript:
+    - text: Ønsker du å melde på flere enn 10 deltakere, eller trenger dere samlefaktura? Send en e-post til
+    - link "ukipameldning@gmail.com":
+      - /url: mailto:ukipameldning@gmail.com
+    - text: ", så hjelper vi dere."
+- paragraph:
+  - strong: Praktisk informasjon
+- paragraph:
+  - strong:
+    - subscript: "Hund:"
+  - subscript: Blodomløpet på Jessheim tillater dessverre ikke hund, da løypene enkelte steder har begrenset bredde.
+- paragraph:
+  - strong:
+    - subscript: "Mer informasjon:"
+  - subscript: Les mer på Blodomløpets hjemmeside. For vilkår, se «Hjelp og betingelser» nederst på siden.
+- emphasis:
+  - subscript: "(Tips: Skroll ned på siden hvis nettleseren din ikke viser de forskjellige påmeldingsvalgene.)"
+- list:
+  - listitem:
+    - link "10 km, Tidtaking, t-skjorte, medalje":
+      - /url: https://signup.eqtiming.com/10-km-tidtaking-t-skjorte-medalje/i932070?groupchain=295.61335&Event=Blodomlopet
+    - text: NOK 360,-
+    - link "Meld på":
+      - /url: javascript:void(0)
+  - listitem:
+    - link "5 km, Tidtaking, t-skjorte, medalje":
+      - /url: https://signup.eqtiming.com/5-km-tidtaking-t-skjorte-medalje/i932071?groupchain=295.61335&Event=Blodomlopet
+    - text: NOK 360,-
+    - link "Meld på":
+      - /url: javascript:void(0)
+  - listitem:
+    - link "5 km, Vandretur, t-skjorte, medalje":
+      - /url: https://signup.eqtiming.com/5-km-vandretur-t-skjorte-medalje/i932068?groupchain=295.61335&Event=Blodomlopet
+    - text: NOK 360,-
+    - link "Meld på":
+      - /url: javascript:void(0)
+  - listitem:
+    - link "Lille Blodomløpet, Lille blodomløpet (0-11 år), t-skjorte, medalje":
+      - /url: https://signup.eqtiming.com/lille-blodomlopet-lille-blodomlopet-0-11-ar-t-skjorte-medalje/i932069?groupchain=295.61335&Event=Blodomlopet
+    - text: NOK 0,-
+    - link "Meld på":
+      - /url: javascript:void(0)
+  - listitem:
+    - link "Team Valgfrie distanser, piknikkurv, t-skjorte, medalje":
+      - /url: https://signup.eqtiming.com/team-valgfrie-distanser-piknikkurv-t-skjorte-medalje/i932067?groupchain=295.61335&Event=Blodomlopet
+    - text: NOK 1.550,-
+    - link "Meld på":
+      - /url: javascript:void(0)
+- link "Hjelp og betingelser":
+  - /url: "#"
+  - img
+  - text: Hjelp og betingelser
+- img
+- text: Cookie-innstillinger
+- link:
+  - /url: https:\\www.eqtiming.no
+  - img
+- text: Oppdaterer handlekurven...

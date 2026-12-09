@@ -1,0 +1,574 @@
+### frame https://forms.cloud.microsoft/pages/responsepage.aspx
+- main "Påmelding til kurs - Akershus Røde Kors":
+  - button "Skjemameny":
+    - img
+  - heading "Påmelding til kurs - Akershus Røde Kors" [level=1]
+  - text: I forbindelse med at Ressurssystemet ikke er tilgjengelig, har vi opprettet et alternativt påmeldingsskjema til kurs. Er det kurs du savner på listen - ta kontakt med
+  - link "opplaering.dk.abo@redcross.no":
+    - /url: mailto:opplaering.dk.abo@redcross.no
+  - text: "NB! Bærum RK og andre lokalforeninger som er med i Prosjekt Frivilligmottak har egen kursoversikt og påmelding. Denne finner du her:"
+  - link "www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/":
+    - /url: http://www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/
+  - text: "-For mer informasjon om Nesodden RK sine kurs, se:"
+  - link "https://tinyurl.com/kursRK":
+    - /url: https://tinyurl.com/kursRK
+  - text: ) Når du sender inn dette skjemaet, vil det ikke automatisk samle inn opplysninger som navn og e-postadresse, med mindre du oppgir det selv. Obligatorisk
+  - heading "1. Brage Størkersen" [level=2]
+  - log
+  - textbox "1. Brage Størkersen":
+    - /placeholder: Skriv inn svaret
+  - heading "2. 47819708" [level=2]
+  - log
+  - textbox "2. 47819708":
+    - /placeholder: Skriv inn et heltall.
+  - heading "3. brasto6@gmail.com" [level=2]:
+    - text: "3."
+    - link "brasto6@gmail.com":
+      - /url: mailto:brasto6@gmail.com
+  - log
+  - textbox "3. brasto6@gmail.com":
+    - /placeholder: Skriv inn en e-postadresse.
+  - heading "4. 3475" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "4. 3475 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Verdien må være et tall
+  - heading "5. 1990" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "5. 1990 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Skriv inn et heltall.
+  - heading "6. Kjønn" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi
+  - radiogroup "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi":
+    - radio "Kvinne"
+    - text: Kvinne
+    - radio "Mann"
+    - text: Mann
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - heading "7. Relasjonsnummer (Hvis du vet hva dette er)" [level=2]
+  - log
+  - textbox "7. Relasjonsnummer (Hvis du vet hva dette er)":
+    - /placeholder: Skriv inn et heltall.
+  - heading "8. kvalifisert søk og redning (ksor, Vestby rkh)" [level=2]
+  - log
+  - group "8. kvalifisert søk og redning (ksor, Vestby rkh)":
+    - checkbox "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00"
+    - text: Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00
+    - checkbox "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00"
+    - text: Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00
+    - checkbox "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00"
+    - text: Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00
+    - checkbox "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00"
+    - text: Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00
+    - checkbox "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027"
+    - text: Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027
+    - checkbox "Alternativ 6"
+    - text: Alternativ 6
+  - heading "9. Hurum og Røyken røde korsKrever svar" [level=2]:
+    - text: 9. Hurum og Røyken røde kors
+    - note "Krever svar": "*"
+  - log
+  - radiogroup "9. Hurum og Røyken røde korsKrever svar":
+    - radio "Asker Røde Kors"
+    - text: Asker Røde Kors
+    - radio "Aurskog-Høland Røde Kors"
+    - text: Aurskog-Høland Røde Kors
+    - radio "Bærum Røde Kors"
+    - text: Bærum Røde Kors
+    - radio "Drøbak og Frogn Røde Kors"
+    - text: Drøbak og Frogn Røde Kors
+    - radio "Eidsvoll og Hurdal Røde Kors"
+    - text: Eidsvoll og Hurdal Røde Kors
+    - radio "Enebakk Røde Kors"
+    - text: Enebakk Røde Kors
+    - radio "Fet Røde Kors"
+    - text: Fet Røde Kors
+    - radio "Hurum og Røyken Røde Kors"
+    - text: Hurum og Røyken Røde Kors
+    - radio "Lørenskog Røde Kors"
+    - text: Lørenskog Røde Kors
+    - radio "Nannestad og Gjerdrum Røde Kors"
+    - text: Nannestad og Gjerdrum Røde Kors
+    - radio "Nes Røde Kors (Akershus)"
+    - text: Nes Røde Kors (Akershus)
+    - radio "Nesodden Røde Kors"
+    - text: Nesodden Røde Kors
+    - radio "Nittedal Røde Kors"
+    - text: Nittedal Røde Kors
+    - radio "Oppegård Røde Kors"
+    - text: Oppegård Røde Kors
+    - radio "Rælingen Røde Kors"
+    - text: Rælingen Røde Kors
+    - radio "Skedsmo Røde Kors"
+    - text: Skedsmo Røde Kors
+    - radio "Ski Røde Kors"
+    - text: Ski Røde Kors
+    - radio "Ullensaker Røde Kors"
+    - text: Ullensaker Røde Kors
+    - radio "Vestby og Ås Røde Kors"
+    - text: Vestby og Ås Røde Kors
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - 'heading "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info" [level=2]':
+    - text: "10. Send faktura til :"
+    - link "korpsleder.hurum@hjelpekorpset.info":
+      - /url: mailto:korpsleder.hurum@hjelpekorpset.info
+  - log
+  - 'textbox "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info"':
+    - /placeholder: Skriv inn svaret
+  - button "Send"
+  - text: Utlever aldri passordet ditt.
+  - link "Rapporter misbruk"
+  - link "Microsoft 365"
+  - contentinfo:
+    - text: Dette innholdet opprettes av skjemaeieren. Data du sender inn blir sendt til skjemaeieren. Microsoft er ikke ansvarlige for personvernet eller sikkerhetspraksisene til kundene deres, inkludert de som eier dette skjemaet. Oppgi aldri passordet ditt.
+    - link "Microsoft Forms"
+    - text: "| KI-genererte undersøkelser, tester og avstemninger enkelt"
+    - link "Opprett mitt eget skjema"
+    - link "Personvern og informasjonskapsler":
+      - /url: https://www.rodekors.no/om/personvern/
+    - text: "|"
+    - link "Personvern for brukeres helseopplysninger":
+      - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+    - text: "|"
+    - link "Bruksvilkår":
+      - /url: https://go.microsoft.com/fwlink/?linkid=866263
+### frame https://forms.cloud.microsoft/pages/responsepage.aspx
+- main "Påmelding til kurs - Akershus Røde Kors":
+  - button "Skjemameny":
+    - img
+  - heading "Påmelding til kurs - Akershus Røde Kors" [level=1]
+  - text: I forbindelse med at Ressurssystemet ikke er tilgjengelig, har vi opprettet et alternativt påmeldingsskjema til kurs. Er det kurs du savner på listen - ta kontakt med
+  - link "opplaering.dk.abo@redcross.no":
+    - /url: mailto:opplaering.dk.abo@redcross.no
+  - text: "NB! Bærum RK og andre lokalforeninger som er med i Prosjekt Frivilligmottak har egen kursoversikt og påmelding. Denne finner du her:"
+  - link "www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/":
+    - /url: http://www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/
+  - text: "-For mer informasjon om Nesodden RK sine kurs, se:"
+  - link "https://tinyurl.com/kursRK":
+    - /url: https://tinyurl.com/kursRK
+  - text: ) Når du sender inn dette skjemaet, vil det ikke automatisk samle inn opplysninger som navn og e-postadresse, med mindre du oppgir det selv. Obligatorisk
+  - heading "1. Brage Størkersen" [level=2]
+  - log
+  - textbox "1. Brage Størkersen":
+    - /placeholder: Skriv inn svaret
+  - heading "2. 47819708" [level=2]
+  - log
+  - textbox "2. 47819708":
+    - /placeholder: Skriv inn et heltall.
+  - heading "3. brasto6@gmail.com" [level=2]:
+    - text: "3."
+    - link "brasto6@gmail.com":
+      - /url: mailto:brasto6@gmail.com
+  - log
+  - textbox "3. brasto6@gmail.com":
+    - /placeholder: Skriv inn en e-postadresse.
+  - heading "4. 3475" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "4. 3475 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Verdien må være et tall
+  - heading "5. 1990" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "5. 1990 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Skriv inn et heltall.
+  - heading "6. Kjønn" [level=2]
+  - button "Fjern valg":
+    - img
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi
+  - radiogroup "6. Kjønn Fjern valg Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi":
+    - radio "Kvinne" [checked]
+    - text: Kvinne
+    - radio "Mann"
+    - text: Mann
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - heading "7. Relasjonsnummer (Hvis du vet hva dette er)" [level=2]
+  - log
+  - textbox "7. Relasjonsnummer (Hvis du vet hva dette er)":
+    - /placeholder: Skriv inn et heltall.
+  - heading "8. kvalifisert søk og redning (ksor, Vestby rkh)" [level=2]
+  - log
+  - group "8. kvalifisert søk og redning (ksor, Vestby rkh)":
+    - checkbox "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00"
+    - text: Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00
+    - checkbox "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00"
+    - text: Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00
+    - checkbox "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00"
+    - text: Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00
+    - checkbox "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00"
+    - text: Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00
+    - checkbox "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027"
+    - text: Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027
+    - checkbox "Alternativ 6"
+    - text: Alternativ 6
+  - heading "9. Hurum og Røyken røde korsKrever svar" [level=2]:
+    - text: 9. Hurum og Røyken røde kors
+    - note "Krever svar": "*"
+  - log
+  - radiogroup "9. Hurum og Røyken røde korsKrever svar":
+    - radio "Asker Røde Kors"
+    - text: Asker Røde Kors
+    - radio "Aurskog-Høland Røde Kors"
+    - text: Aurskog-Høland Røde Kors
+    - radio "Bærum Røde Kors"
+    - text: Bærum Røde Kors
+    - radio "Drøbak og Frogn Røde Kors"
+    - text: Drøbak og Frogn Røde Kors
+    - radio "Eidsvoll og Hurdal Røde Kors"
+    - text: Eidsvoll og Hurdal Røde Kors
+    - radio "Enebakk Røde Kors"
+    - text: Enebakk Røde Kors
+    - radio "Fet Røde Kors"
+    - text: Fet Røde Kors
+    - radio "Hurum og Røyken Røde Kors"
+    - text: Hurum og Røyken Røde Kors
+    - radio "Lørenskog Røde Kors"
+    - text: Lørenskog Røde Kors
+    - radio "Nannestad og Gjerdrum Røde Kors"
+    - text: Nannestad og Gjerdrum Røde Kors
+    - radio "Nes Røde Kors (Akershus)"
+    - text: Nes Røde Kors (Akershus)
+    - radio "Nesodden Røde Kors"
+    - text: Nesodden Røde Kors
+    - radio "Nittedal Røde Kors"
+    - text: Nittedal Røde Kors
+    - radio "Oppegård Røde Kors"
+    - text: Oppegård Røde Kors
+    - radio "Rælingen Røde Kors"
+    - text: Rælingen Røde Kors
+    - radio "Skedsmo Røde Kors"
+    - text: Skedsmo Røde Kors
+    - radio "Ski Røde Kors"
+    - text: Ski Røde Kors
+    - radio "Ullensaker Røde Kors"
+    - text: Ullensaker Røde Kors
+    - radio "Vestby og Ås Røde Kors"
+    - text: Vestby og Ås Røde Kors
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - 'heading "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info" [level=2]':
+    - text: "10. Send faktura til :"
+    - link "korpsleder.hurum@hjelpekorpset.info":
+      - /url: mailto:korpsleder.hurum@hjelpekorpset.info
+  - log
+  - 'textbox "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info"':
+    - /placeholder: Skriv inn svaret
+  - button "Send"
+  - text: Utlever aldri passordet ditt.
+  - link "Rapporter misbruk"
+  - link "Microsoft 365"
+  - contentinfo:
+    - text: Dette innholdet opprettes av skjemaeieren. Data du sender inn blir sendt til skjemaeieren. Microsoft er ikke ansvarlige for personvernet eller sikkerhetspraksisene til kundene deres, inkludert de som eier dette skjemaet. Oppgi aldri passordet ditt.
+    - link "Microsoft Forms"
+    - text: "| KI-genererte undersøkelser, tester og avstemninger enkelt"
+    - link "Opprett mitt eget skjema"
+    - link "Personvern og informasjonskapsler":
+      - /url: https://www.rodekors.no/om/personvern/
+    - text: "|"
+    - link "Personvern for brukeres helseopplysninger":
+      - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+    - text: "|"
+    - link "Bruksvilkår":
+      - /url: https://go.microsoft.com/fwlink/?linkid=866263
+### frame https://forms.cloud.microsoft/pages/responsepage.aspx
+- main "Påmelding til kurs - Akershus Røde Kors":
+  - button "Skjemameny":
+    - img
+  - heading "Påmelding til kurs - Akershus Røde Kors" [level=1]
+  - text: I forbindelse med at Ressurssystemet ikke er tilgjengelig, har vi opprettet et alternativt påmeldingsskjema til kurs. Er det kurs du savner på listen - ta kontakt med
+  - link "opplaering.dk.abo@redcross.no":
+    - /url: mailto:opplaering.dk.abo@redcross.no
+  - text: "NB! Bærum RK og andre lokalforeninger som er med i Prosjekt Frivilligmottak har egen kursoversikt og påmelding. Denne finner du her:"
+  - link "www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/":
+    - /url: http://www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/
+  - text: "-For mer informasjon om Nesodden RK sine kurs, se:"
+  - link "https://tinyurl.com/kursRK":
+    - /url: https://tinyurl.com/kursRK
+  - text: ) Når du sender inn dette skjemaet, vil det ikke automatisk samle inn opplysninger som navn og e-postadresse, med mindre du oppgir det selv. Obligatorisk
+  - heading "1. Brage Størkersen" [level=2]
+  - log
+  - textbox "1. Brage Størkersen":
+    - /placeholder: Skriv inn svaret
+  - heading "2. 47819708" [level=2]
+  - log
+  - textbox "2. 47819708":
+    - /placeholder: Skriv inn et heltall.
+  - heading "3. brasto6@gmail.com" [level=2]:
+    - text: "3."
+    - link "brasto6@gmail.com":
+      - /url: mailto:brasto6@gmail.com
+  - log
+  - textbox "3. brasto6@gmail.com":
+    - /placeholder: Skriv inn en e-postadresse.
+  - heading "4. 3475" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "4. 3475 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Verdien må være et tall
+  - heading "5. 1990" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "5. 1990 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Skriv inn et heltall.
+  - heading "6. Kjønn" [level=2]
+  - button "Fjern valg":
+    - img
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi
+  - radiogroup "6. Kjønn Fjern valg Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi":
+    - radio "Kvinne"
+    - text: Kvinne
+    - radio "Mann" [checked]
+    - text: Mann
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - heading "7. Relasjonsnummer (Hvis du vet hva dette er)" [level=2]
+  - log
+  - textbox "7. Relasjonsnummer (Hvis du vet hva dette er)":
+    - /placeholder: Skriv inn et heltall.
+  - heading "8. kvalifisert søk og redning (ksor, Vestby rkh)" [level=2]
+  - log
+  - group "8. kvalifisert søk og redning (ksor, Vestby rkh)":
+    - checkbox "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00"
+    - text: Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00
+    - checkbox "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00"
+    - text: Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00
+    - checkbox "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00"
+    - text: Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00
+    - checkbox "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00"
+    - text: Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00
+    - checkbox "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027"
+    - text: Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027
+    - checkbox "Alternativ 6"
+    - text: Alternativ 6
+  - heading "9. Hurum og Røyken røde korsKrever svar" [level=2]:
+    - text: 9. Hurum og Røyken røde kors
+    - note "Krever svar": "*"
+  - log
+  - radiogroup "9. Hurum og Røyken røde korsKrever svar":
+    - radio "Asker Røde Kors"
+    - text: Asker Røde Kors
+    - radio "Aurskog-Høland Røde Kors"
+    - text: Aurskog-Høland Røde Kors
+    - radio "Bærum Røde Kors"
+    - text: Bærum Røde Kors
+    - radio "Drøbak og Frogn Røde Kors"
+    - text: Drøbak og Frogn Røde Kors
+    - radio "Eidsvoll og Hurdal Røde Kors"
+    - text: Eidsvoll og Hurdal Røde Kors
+    - radio "Enebakk Røde Kors"
+    - text: Enebakk Røde Kors
+    - radio "Fet Røde Kors"
+    - text: Fet Røde Kors
+    - radio "Hurum og Røyken Røde Kors"
+    - text: Hurum og Røyken Røde Kors
+    - radio "Lørenskog Røde Kors"
+    - text: Lørenskog Røde Kors
+    - radio "Nannestad og Gjerdrum Røde Kors"
+    - text: Nannestad og Gjerdrum Røde Kors
+    - radio "Nes Røde Kors (Akershus)"
+    - text: Nes Røde Kors (Akershus)
+    - radio "Nesodden Røde Kors"
+    - text: Nesodden Røde Kors
+    - radio "Nittedal Røde Kors"
+    - text: Nittedal Røde Kors
+    - radio "Oppegård Røde Kors"
+    - text: Oppegård Røde Kors
+    - radio "Rælingen Røde Kors"
+    - text: Rælingen Røde Kors
+    - radio "Skedsmo Røde Kors"
+    - text: Skedsmo Røde Kors
+    - radio "Ski Røde Kors"
+    - text: Ski Røde Kors
+    - radio "Ullensaker Røde Kors"
+    - text: Ullensaker Røde Kors
+    - radio "Vestby og Ås Røde Kors"
+    - text: Vestby og Ås Røde Kors
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - 'heading "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info" [level=2]':
+    - text: "10. Send faktura til :"
+    - link "korpsleder.hurum@hjelpekorpset.info":
+      - /url: mailto:korpsleder.hurum@hjelpekorpset.info
+  - log
+  - 'textbox "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info"':
+    - /placeholder: Skriv inn svaret
+  - button "Send"
+  - text: Utlever aldri passordet ditt.
+  - link "Rapporter misbruk"
+  - link "Microsoft 365"
+  - contentinfo:
+    - text: Dette innholdet opprettes av skjemaeieren. Data du sender inn blir sendt til skjemaeieren. Microsoft er ikke ansvarlige for personvernet eller sikkerhetspraksisene til kundene deres, inkludert de som eier dette skjemaet. Oppgi aldri passordet ditt.
+    - link "Microsoft Forms"
+    - text: "| KI-genererte undersøkelser, tester og avstemninger enkelt"
+    - link "Opprett mitt eget skjema"
+    - link "Personvern og informasjonskapsler":
+      - /url: https://www.rodekors.no/om/personvern/
+    - text: "|"
+    - link "Personvern for brukeres helseopplysninger":
+      - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+    - text: "|"
+    - link "Bruksvilkår":
+      - /url: https://go.microsoft.com/fwlink/?linkid=866263
+### frame https://forms.cloud.microsoft/pages/responsepage.aspx
+- main "Påmelding til kurs - Akershus Røde Kors":
+  - button "Skjemameny":
+    - img
+  - heading "Påmelding til kurs - Akershus Røde Kors" [level=1]
+  - text: I forbindelse med at Ressurssystemet ikke er tilgjengelig, har vi opprettet et alternativt påmeldingsskjema til kurs. Er det kurs du savner på listen - ta kontakt med
+  - link "opplaering.dk.abo@redcross.no":
+    - /url: mailto:opplaering.dk.abo@redcross.no
+  - text: "NB! Bærum RK og andre lokalforeninger som er med i Prosjekt Frivilligmottak har egen kursoversikt og påmelding. Denne finner du her:"
+  - link "www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/":
+    - /url: http://www.rodekors.no/lokalforeninger/akershus/om/aktuelt/2025/startkurs/
+  - text: "-For mer informasjon om Nesodden RK sine kurs, se:"
+  - link "https://tinyurl.com/kursRK":
+    - /url: https://tinyurl.com/kursRK
+  - text: ) Når du sender inn dette skjemaet, vil det ikke automatisk samle inn opplysninger som navn og e-postadresse, med mindre du oppgir det selv. Obligatorisk
+  - heading "1. Brage Størkersen" [level=2]
+  - log
+  - textbox "1. Brage Størkersen":
+    - /placeholder: Skriv inn svaret
+  - heading "2. 47819708" [level=2]
+  - log
+  - textbox "2. 47819708":
+    - /placeholder: Skriv inn et heltall.
+  - heading "3. brasto6@gmail.com" [level=2]:
+    - text: "3."
+    - link "brasto6@gmail.com":
+      - /url: mailto:brasto6@gmail.com
+  - log
+  - textbox "3. brasto6@gmail.com":
+    - /placeholder: Skriv inn en e-postadresse.
+  - heading "4. 3475" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "4. 3475 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Verdien må være et tall
+  - heading "5. 1990" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "5. 1990 Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Skriv inn et heltall.
+  - heading "6. Kjønn" [level=2]
+  - button "Fjern valg":
+    - img
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi
+  - radiogroup "6. Kjønn Fjern valg Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi":
+    - radio "Kvinne"
+    - text: Kvinne
+    - radio "Mann"
+    - text: Mann
+    - radio "Annet svar" [checked]
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - heading "7. Relasjonsnummer (Hvis du vet hva dette er)" [level=2]
+  - log
+  - textbox "7. Relasjonsnummer (Hvis du vet hva dette er)":
+    - /placeholder: Skriv inn et heltall.
+  - heading "8. kvalifisert søk og redning (ksor, Vestby rkh)" [level=2]
+  - log
+  - group "8. kvalifisert søk og redning (ksor, Vestby rkh)":
+    - checkbox "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00"
+    - text: Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00
+    - checkbox "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00"
+    - text: Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00
+    - checkbox "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00"
+    - text: Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00
+    - checkbox "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00"
+    - text: Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00
+    - checkbox "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027"
+    - text: Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027
+    - checkbox "Alternativ 6"
+    - text: Alternativ 6
+  - heading "9. Hurum og Røyken røde korsKrever svar" [level=2]:
+    - text: 9. Hurum og Røyken røde kors
+    - note "Krever svar": "*"
+  - log
+  - radiogroup "9. Hurum og Røyken røde korsKrever svar":
+    - radio "Asker Røde Kors"
+    - text: Asker Røde Kors
+    - radio "Aurskog-Høland Røde Kors"
+    - text: Aurskog-Høland Røde Kors
+    - radio "Bærum Røde Kors"
+    - text: Bærum Røde Kors
+    - radio "Drøbak og Frogn Røde Kors"
+    - text: Drøbak og Frogn Røde Kors
+    - radio "Eidsvoll og Hurdal Røde Kors"
+    - text: Eidsvoll og Hurdal Røde Kors
+    - radio "Enebakk Røde Kors"
+    - text: Enebakk Røde Kors
+    - radio "Fet Røde Kors"
+    - text: Fet Røde Kors
+    - radio "Hurum og Røyken Røde Kors"
+    - text: Hurum og Røyken Røde Kors
+    - radio "Lørenskog Røde Kors"
+    - text: Lørenskog Røde Kors
+    - radio "Nannestad og Gjerdrum Røde Kors"
+    - text: Nannestad og Gjerdrum Røde Kors
+    - radio "Nes Røde Kors (Akershus)"
+    - text: Nes Røde Kors (Akershus)
+    - radio "Nesodden Røde Kors"
+    - text: Nesodden Røde Kors
+    - radio "Nittedal Røde Kors"
+    - text: Nittedal Røde Kors
+    - radio "Oppegård Røde Kors"
+    - text: Oppegård Røde Kors
+    - radio "Rælingen Røde Kors"
+    - text: Rælingen Røde Kors
+    - radio "Skedsmo Røde Kors"
+    - text: Skedsmo Røde Kors
+    - radio "Ski Røde Kors"
+    - text: Ski Røde Kors
+    - radio "Ullensaker Røde Kors"
+    - text: Ullensaker Røde Kors
+    - radio "Vestby og Ås Røde Kors"
+    - text: Vestby og Ås Røde Kors
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - 'heading "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info" [level=2]':
+    - text: "10. Send faktura til :"
+    - link "korpsleder.hurum@hjelpekorpset.info":
+      - /url: mailto:korpsleder.hurum@hjelpekorpset.info
+  - log
+  - 'textbox "10. Send faktura til : korpsleder.hurum@hjelpekorpset.info"':
+    - /placeholder: Skriv inn svaret
+  - button "Send"
+  - text: Utlever aldri passordet ditt.
+  - link "Rapporter misbruk"
+  - link "Microsoft 365"
+  - contentinfo:
+    - text: Dette innholdet opprettes av skjemaeieren. Data du sender inn blir sendt til skjemaeieren. Microsoft er ikke ansvarlige for personvernet eller sikkerhetspraksisene til kundene deres, inkludert de som eier dette skjemaet. Oppgi aldri passordet ditt.
+    - link "Microsoft Forms"
+    - text: "| KI-genererte undersøkelser, tester og avstemninger enkelt"
+    - link "Opprett mitt eget skjema"
+    - link "Personvern og informasjonskapsler":
+      - /url: https://www.rodekors.no/om/personvern/
+    - text: "|"
+    - link "Personvern for brukeres helseopplysninger":
+      - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+    - text: "|"
+    - link "Bruksvilkår":
+      - /url: https://go.microsoft.com/fwlink/?linkid=866263

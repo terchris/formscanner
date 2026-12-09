@@ -1,0 +1,13 @@
+### frame https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5
+- img "Hordaland Røde Kors"
+- main:
+  - heading "Påmelding til Ukeposten fra Hordaland Røde Kors" [level=1]
+  - text: Ukeposten er Hordaland Røde Kors sitt ukentlige nyhetsbrev med informasjon som skal være relevant for alle frivillige i lokalforeninger i Hordaland. Etter registrering må du bekrefte din epostadresse. Sjekk spamfolder om du ikke finner eposten med link til bekreftelse umiddelbart. E-postadresse *
+  - textbox "E-postadresse *"
+  - text: Mobil
+  - spinbutton "Mobil"
+  - text: Fornavn
+  - textbox "Fornavn"
+  - text: Etternavn
+  - textbox "Etternavn"
+  - button "Registrer"

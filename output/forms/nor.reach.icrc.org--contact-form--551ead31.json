@@ -1,0 +1,2858 @@
+{
+  "schemaVersion": 1,
+  "key": "nor.reach.icrc.org--contact-form--551ead31",
+  "formUrl": "https://nor.reach.icrc.org/contact-form/?lang=nb",
+  "rows": [
+    10
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/tilbudene/oppsporing/"
+  ],
+  "platform": "icrc",
+  "platformFormId": null,
+  "title": "Contact Form",
+  "read": {
+    "at": "2026-12-09T20:45:44.166Z",
+    "finalUrl": "https://nor.reach.icrc.org/contact-form/?lang=nb",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"SENDE\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "hvordan_kan_vi_hjelpe_deg",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_servicetypeid",
+      "required": true,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "17788e99-2ac0-ea11-a812-000d3ada4ed0",
+          "label": "Bekreftelse og dokumentasjon - Jeg trenger en bekreftelse på fengsling"
+        },
+        {
+          "value": "d91529d2-7ebf-ea11-a812-000d3ada4ed0",
+          "label": "Røde Kors melding - Jeg ønsker å sende en Røde Kors-melding til mine pårørende"
+        },
+        {
+          "value": "a1cababf-7ebf-ea11-a812-000d3ada4ed0",
+          "label": "Oppsporing - Jeg har mistet kontakten med familien min og trenger hjelp til å lete etter dem"
+        },
+        {
+          "value": "ac266875-5048-f011-877b-000d3a832116",
+          "label": "Oppsporing 2. verdenskrig - Jeg søker etter informasjon om hva som skjedde med mine pårørende under andre verdenskrig."
+        },
+        {
+          "value": "ada4198d-9f46-f011-877a-000d3a832116",
+          "label": "Annet"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvordan kan vi hjelpe deg?",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "beskriv_hva_du_trenger_hjelp_med",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_description",
+      "required": true,
+      "choices": null,
+      "maxLength": 2000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Beskriv hva du trenger hjelp med",
+      "type": "textarea",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "den_gjelder_meg",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_isrequestonbehalf",
+      "required": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": "Den gjelder meg"
+        },
+        {
+          "value": "1",
+          "label": "Den gjelder en annen person (jeg er kontaktperson)"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Den gjelder meg",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "min_rolle_som_kontaktperson",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactfunctionalrolecode",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "370410000",
+          "label": "Lovlig verge"
+        },
+        {
+          "value": "370410001",
+          "label": "Advokat"
+        },
+        {
+          "value": "370410002",
+          "label": "Annet"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Min rolle som kontaktperson",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactfirstname",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesterfirstname",
+      "required": false,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "efternamn",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactlastname",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Efternamn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesterlastname",
+      "required": false,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "virksomhet_organisasjon_hvis_aktuelt",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactinstitutionname",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Virksomhet/Organisasjon (hvis aktuelt)",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "address",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactaddress1line1",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Address",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "adresse",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesteraddressline1",
+      "required": false,
+      "choices": null,
+      "maxLength": 200,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Adresse",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fylke",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactaddress1stateorprovince",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Fylke",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fylke_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesteraddress1stateorprovince",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fylke",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnummer",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactaddress1postalcode",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Postnummer",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnummer_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesterzip",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Postnummer",
+      "type": "postcode",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "sted",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactaddress1city",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Sted",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "sted_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requestercityvillage",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Sted",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "land",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactcountryid",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "764cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Afghanistan"
+        },
+        {
+          "value": "784cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Albanien"
+        },
+        {
+          "value": "7a4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Algeriet"
+        },
+        {
+          "value": "7c4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Andorra"
+        },
+        {
+          "value": "7e4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Angola"
+        },
+        {
+          "value": "804cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Antigua"
+        },
+        {
+          "value": "824cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Argentina"
+        },
+        {
+          "value": "844cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Armenien"
+        },
+        {
+          "value": "864cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Australien"
+        },
+        {
+          "value": "884cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Österrike"
+        },
+        {
+          "value": "8a4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Azerbajdzjan"
+        },
+        {
+          "value": "8c4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bahamas"
+        },
+        {
+          "value": "8e4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bahrain"
+        },
+        {
+          "value": "904cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bangladesh"
+        },
+        {
+          "value": "924cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Barbados"
+        },
+        {
+          "value": "944cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Vitryssland"
+        },
+        {
+          "value": "964cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Belgien"
+        },
+        {
+          "value": "984cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Belize"
+        },
+        {
+          "value": "9a4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Benin"
+        },
+        {
+          "value": "9c4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bhutan"
+        },
+        {
+          "value": "9e4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bolivia"
+        },
+        {
+          "value": "a04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bosnien-Hercegovina"
+        },
+        {
+          "value": "a24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Botswana"
+        },
+        {
+          "value": "a44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Brasilien"
+        },
+        {
+          "value": "a64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Brunei"
+        },
+        {
+          "value": "a84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bulgarien"
+        },
+        {
+          "value": "aa4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Burkina Faso"
+        },
+        {
+          "value": "ac4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Burundi"
+        },
+        {
+          "value": "ae4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kambodja"
+        },
+        {
+          "value": "b04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kamerun"
+        },
+        {
+          "value": "b24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kanada"
+        },
+        {
+          "value": "b44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kap Verde"
+        },
+        {
+          "value": "b64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Centralafrikanska republiken"
+        },
+        {
+          "value": "b84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tchad"
+        },
+        {
+          "value": "ba4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Chile"
+        },
+        {
+          "value": "bc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kina"
+        },
+        {
+          "value": "be4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Colombia"
+        },
+        {
+          "value": "c04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Komorerna"
+        },
+        {
+          "value": "c24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kongo - Brazzaville"
+        },
+        {
+          "value": "c44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kongo - Kinshasa"
+        },
+        {
+          "value": "c64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kock"
+        },
+        {
+          "value": "c84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Costa Rica"
+        },
+        {
+          "value": "cc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kroatien"
+        },
+        {
+          "value": "ce4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kuba"
+        },
+        {
+          "value": "d04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Cypern"
+        },
+        {
+          "value": "d24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tjeckien"
+        },
+        {
+          "value": "d44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Danmark"
+        },
+        {
+          "value": "d64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Djibouti"
+        },
+        {
+          "value": "d84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Dominica"
+        },
+        {
+          "value": "da4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Dominikanska republiken"
+        },
+        {
+          "value": "dc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Östtimor (används inte längre)"
+        },
+        {
+          "value": "de4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ecuador"
+        },
+        {
+          "value": "e04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Egypten"
+        },
+        {
+          "value": "e24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "El Salvador"
+        },
+        {
+          "value": "e44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ekvatorialguinea"
+        },
+        {
+          "value": "e64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Eritrea"
+        },
+        {
+          "value": "e84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Estland"
+        },
+        {
+          "value": "ea4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Etiopien"
+        },
+        {
+          "value": "ec4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Fiji"
+        },
+        {
+          "value": "ee4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Finland"
+        },
+        {
+          "value": "f04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Frankrike"
+        },
+        {
+          "value": "f24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Gabon"
+        },
+        {
+          "value": "f44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Gambia"
+        },
+        {
+          "value": "f64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Georgien"
+        },
+        {
+          "value": "f84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tyskland"
+        },
+        {
+          "value": "fa4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ghana"
+        },
+        {
+          "value": "fc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Grekland"
+        },
+        {
+          "value": "fe4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Grenada"
+        },
+        {
+          "value": "004df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guatemala"
+        },
+        {
+          "value": "024df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guinea"
+        },
+        {
+          "value": "044df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guinea-Bissau"
+        },
+        {
+          "value": "064df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guyana"
+        },
+        {
+          "value": "084df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Haiti"
+        },
+        {
+          "value": "0a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Heliga stolen"
+        },
+        {
+          "value": "0c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Honduras"
+        },
+        {
+          "value": "0e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ungern"
+        },
+        {
+          "value": "104df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Island"
+        },
+        {
+          "value": "124df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Indien"
+        },
+        {
+          "value": "144df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Indonesien"
+        },
+        {
+          "value": "164df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Iran"
+        },
+        {
+          "value": "184df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Irak"
+        },
+        {
+          "value": "1a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Irland"
+        },
+        {
+          "value": "1c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Israel"
+        },
+        {
+          "value": "1e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Italien"
+        },
+        {
+          "value": "ca4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Elfenbenskusten"
+        },
+        {
+          "value": "204df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jamaica"
+        },
+        {
+          "value": "224df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Japan"
+        },
+        {
+          "value": "244df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jordanien"
+        },
+        {
+          "value": "264df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kazakstan"
+        },
+        {
+          "value": "284df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kenya"
+        },
+        {
+          "value": "2a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kiribati"
+        },
+        {
+          "value": "2c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kosovo"
+        },
+        {
+          "value": "2e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kuwait"
+        },
+        {
+          "value": "304df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kirgizistan"
+        },
+        {
+          "value": "324df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Laos"
+        },
+        {
+          "value": "344df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Lettland"
+        },
+        {
+          "value": "364df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Libanon"
+        },
+        {
+          "value": "384df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Lesotho"
+        },
+        {
+          "value": "3a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Liberia"
+        },
+        {
+          "value": "3c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Libyen"
+        },
+        {
+          "value": "3e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Liechtenstein"
+        },
+        {
+          "value": "404df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Litauen"
+        },
+        {
+          "value": "424df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Luxemburg"
+        },
+        {
+          "value": "444df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Makedonien"
+        },
+        {
+          "value": "464df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Madagaskar"
+        },
+        {
+          "value": "484df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Malawi"
+        },
+        {
+          "value": "4a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Malaysia"
+        },
+        {
+          "value": "4c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Maldiverna"
+        },
+        {
+          "value": "4e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mali"
+        },
+        {
+          "value": "504df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Malta"
+        },
+        {
+          "value": "524df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Marshall"
+        },
+        {
+          "value": "544df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mauretanien"
+        },
+        {
+          "value": "564df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mauritius"
+        },
+        {
+          "value": "584df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mexico"
+        },
+        {
+          "value": "5a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mikronesien"
+        },
+        {
+          "value": "5c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Moldavien"
+        },
+        {
+          "value": "5e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Monaco"
+        },
+        {
+          "value": "604df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mongoliet"
+        },
+        {
+          "value": "624df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Montenegro"
+        },
+        {
+          "value": "644df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Marocko"
+        },
+        {
+          "value": "664df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Moçambique"
+        },
+        {
+          "value": "684df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Myanmar"
+        },
+        {
+          "value": "6a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Namibia"
+        },
+        {
+          "value": "6c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nauru"
+        },
+        {
+          "value": "6e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nepal"
+        },
+        {
+          "value": "704df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nederländerna"
+        },
+        {
+          "value": "724df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Neutral zon"
+        },
+        {
+          "value": "744df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nya Zeeland"
+        },
+        {
+          "value": "764df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nicaragua"
+        },
+        {
+          "value": "784df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Niger"
+        },
+        {
+          "value": "7a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nigeria"
+        },
+        {
+          "value": "7c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Niue"
+        },
+        {
+          "value": "7e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nordkorea"
+        },
+        {
+          "value": "804df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Norge"
+        },
+        {
+          "value": "824df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ej angivet"
+        },
+        {
+          "value": "844df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Oman"
+        },
+        {
+          "value": "864df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Pakistan"
+        },
+        {
+          "value": "884df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Palau"
+        },
+        {
+          "value": "8a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Palestina"
+        },
+        {
+          "value": "8c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Panama"
+        },
+        {
+          "value": "8e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Papua"
+        },
+        {
+          "value": "904df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Paraguay"
+        },
+        {
+          "value": "924df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Peru"
+        },
+        {
+          "value": "944df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Filippinerna"
+        },
+        {
+          "value": "964df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Polen"
+        },
+        {
+          "value": "984df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Portugal"
+        },
+        {
+          "value": "9a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Qatar"
+        },
+        {
+          "value": "9c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Rumänien"
+        },
+        {
+          "value": "9e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ryssland"
+        },
+        {
+          "value": "a04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Rwanda"
+        },
+        {
+          "value": "a24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saint Kitts"
+        },
+        {
+          "value": "a44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saint Lucia"
+        },
+        {
+          "value": "a64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saint Vincent"
+        },
+        {
+          "value": "a84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Samoa"
+        },
+        {
+          "value": "aa4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "San Marino"
+        },
+        {
+          "value": "ac4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "São Tomé"
+        },
+        {
+          "value": "ae4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saudiarabien"
+        },
+        {
+          "value": "b04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Senegal"
+        },
+        {
+          "value": "b24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Serbien"
+        },
+        {
+          "value": "b44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Serbien och Montenegro (används inte längre)"
+        },
+        {
+          "value": "b64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Seychellerna"
+        },
+        {
+          "value": "b84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sierra Leone"
+        },
+        {
+          "value": "ba4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Singapore"
+        },
+        {
+          "value": "bc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Slovakien"
+        },
+        {
+          "value": "be4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Slovenien"
+        },
+        {
+          "value": "c04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Solomon"
+        },
+        {
+          "value": "c24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Somalia"
+        },
+        {
+          "value": "c44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sydafrika"
+        },
+        {
+          "value": "c64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sydkorea"
+        },
+        {
+          "value": "c84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sydsudan"
+        },
+        {
+          "value": "ca4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sovjetunionen (URSS)"
+        },
+        {
+          "value": "cc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Spanien"
+        },
+        {
+          "value": "ce4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sri Lanka"
+        },
+        {
+          "value": "d04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Statslös"
+        },
+        {
+          "value": "d24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sudan"
+        },
+        {
+          "value": "d44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Surinam"
+        },
+        {
+          "value": "d64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Swaziland"
+        },
+        {
+          "value": "d84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sverige"
+        },
+        {
+          "value": "da4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Schweiz"
+        },
+        {
+          "value": "dc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Syrien"
+        },
+        {
+          "value": "de4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Taiwan"
+        },
+        {
+          "value": "e04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tadzjikistan"
+        },
+        {
+          "value": "e24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tanzania"
+        },
+        {
+          "value": "e44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Thailand"
+        },
+        {
+          "value": "e64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Östtimor"
+        },
+        {
+          "value": "e84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Togo"
+        },
+        {
+          "value": "ea4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tonga"
+        },
+        {
+          "value": "ec4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Trinidad och Tobago"
+        },
+        {
+          "value": "ee4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tunisien"
+        },
+        {
+          "value": "f04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Turkiet"
+        },
+        {
+          "value": "f24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Turkmenistan"
+        },
+        {
+          "value": "f44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tuvalu"
+        },
+        {
+          "value": "f64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Uganda"
+        },
+        {
+          "value": "f84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ukraina"
+        },
+        {
+          "value": "fa4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Förenade Arabemiraten"
+        },
+        {
+          "value": "fc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Storbritannien"
+        },
+        {
+          "value": "fe4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "USA"
+        },
+        {
+          "value": "004ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Okänd"
+        },
+        {
+          "value": "024ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Uruguay"
+        },
+        {
+          "value": "054ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Uzbekistan"
+        },
+        {
+          "value": "074ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Vanuatu"
+        },
+        {
+          "value": "094ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Venezuela"
+        },
+        {
+          "value": "0b4ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Vietnam"
+        },
+        {
+          "value": "0d4ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Västsahara"
+        },
+        {
+          "value": "0f4ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jemen"
+        },
+        {
+          "value": "114ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jugoslavien (används inte längre)"
+        },
+        {
+          "value": "134ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Zambia"
+        },
+        {
+          "value": "154ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Zimbabwe"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Land",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "land_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requestercountry",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "764cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Afghanistan"
+        },
+        {
+          "value": "784cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Albanien"
+        },
+        {
+          "value": "7a4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Algeriet"
+        },
+        {
+          "value": "7c4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Andorra"
+        },
+        {
+          "value": "7e4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Angola"
+        },
+        {
+          "value": "804cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Antigua"
+        },
+        {
+          "value": "824cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Argentina"
+        },
+        {
+          "value": "844cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Armenien"
+        },
+        {
+          "value": "864cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Australien"
+        },
+        {
+          "value": "884cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Österrike"
+        },
+        {
+          "value": "8a4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Azerbajdzjan"
+        },
+        {
+          "value": "8c4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bahamas"
+        },
+        {
+          "value": "8e4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bahrain"
+        },
+        {
+          "value": "904cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bangladesh"
+        },
+        {
+          "value": "924cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Barbados"
+        },
+        {
+          "value": "944cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Vitryssland"
+        },
+        {
+          "value": "964cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Belgien"
+        },
+        {
+          "value": "984cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Belize"
+        },
+        {
+          "value": "9a4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Benin"
+        },
+        {
+          "value": "9c4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bhutan"
+        },
+        {
+          "value": "9e4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bolivia"
+        },
+        {
+          "value": "a04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bosnien-Hercegovina"
+        },
+        {
+          "value": "a24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Botswana"
+        },
+        {
+          "value": "a44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Brasilien"
+        },
+        {
+          "value": "a64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Brunei"
+        },
+        {
+          "value": "a84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Bulgarien"
+        },
+        {
+          "value": "aa4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Burkina Faso"
+        },
+        {
+          "value": "ac4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Burundi"
+        },
+        {
+          "value": "ae4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kambodja"
+        },
+        {
+          "value": "b04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kamerun"
+        },
+        {
+          "value": "b24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kanada"
+        },
+        {
+          "value": "b44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kap Verde"
+        },
+        {
+          "value": "b64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Centralafrikanska republiken"
+        },
+        {
+          "value": "b84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tchad"
+        },
+        {
+          "value": "ba4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Chile"
+        },
+        {
+          "value": "bc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kina"
+        },
+        {
+          "value": "be4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Colombia"
+        },
+        {
+          "value": "c04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Komorerna"
+        },
+        {
+          "value": "c24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kongo - Brazzaville"
+        },
+        {
+          "value": "c44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kongo - Kinshasa"
+        },
+        {
+          "value": "c64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kock"
+        },
+        {
+          "value": "c84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Costa Rica"
+        },
+        {
+          "value": "cc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kroatien"
+        },
+        {
+          "value": "ce4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kuba"
+        },
+        {
+          "value": "d04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Cypern"
+        },
+        {
+          "value": "d24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tjeckien"
+        },
+        {
+          "value": "d44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Danmark"
+        },
+        {
+          "value": "d64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Djibouti"
+        },
+        {
+          "value": "d84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Dominica"
+        },
+        {
+          "value": "da4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Dominikanska republiken"
+        },
+        {
+          "value": "dc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Östtimor (används inte längre)"
+        },
+        {
+          "value": "de4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ecuador"
+        },
+        {
+          "value": "e04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Egypten"
+        },
+        {
+          "value": "e24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "El Salvador"
+        },
+        {
+          "value": "e44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ekvatorialguinea"
+        },
+        {
+          "value": "e64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Eritrea"
+        },
+        {
+          "value": "e84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Estland"
+        },
+        {
+          "value": "ea4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Etiopien"
+        },
+        {
+          "value": "ec4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Fiji"
+        },
+        {
+          "value": "ee4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Finland"
+        },
+        {
+          "value": "f04cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Frankrike"
+        },
+        {
+          "value": "f24cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Gabon"
+        },
+        {
+          "value": "f44cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Gambia"
+        },
+        {
+          "value": "f64cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Georgien"
+        },
+        {
+          "value": "f84cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tyskland"
+        },
+        {
+          "value": "fa4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ghana"
+        },
+        {
+          "value": "fc4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Grekland"
+        },
+        {
+          "value": "fe4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Grenada"
+        },
+        {
+          "value": "004df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guatemala"
+        },
+        {
+          "value": "024df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guinea"
+        },
+        {
+          "value": "044df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guinea-Bissau"
+        },
+        {
+          "value": "064df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Guyana"
+        },
+        {
+          "value": "084df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Haiti"
+        },
+        {
+          "value": "0a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Heliga stolen"
+        },
+        {
+          "value": "0c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Honduras"
+        },
+        {
+          "value": "0e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ungern"
+        },
+        {
+          "value": "104df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Island"
+        },
+        {
+          "value": "124df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Indien"
+        },
+        {
+          "value": "144df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Indonesien"
+        },
+        {
+          "value": "164df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Iran"
+        },
+        {
+          "value": "184df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Irak"
+        },
+        {
+          "value": "1a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Irland"
+        },
+        {
+          "value": "1c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Israel"
+        },
+        {
+          "value": "1e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Italien"
+        },
+        {
+          "value": "ca4cf3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Elfenbenskusten"
+        },
+        {
+          "value": "204df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jamaica"
+        },
+        {
+          "value": "224df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Japan"
+        },
+        {
+          "value": "244df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jordanien"
+        },
+        {
+          "value": "264df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kazakstan"
+        },
+        {
+          "value": "284df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kenya"
+        },
+        {
+          "value": "2a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kiribati"
+        },
+        {
+          "value": "2c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kosovo"
+        },
+        {
+          "value": "2e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kuwait"
+        },
+        {
+          "value": "304df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Kirgizistan"
+        },
+        {
+          "value": "324df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Laos"
+        },
+        {
+          "value": "344df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Lettland"
+        },
+        {
+          "value": "364df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Libanon"
+        },
+        {
+          "value": "384df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Lesotho"
+        },
+        {
+          "value": "3a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Liberia"
+        },
+        {
+          "value": "3c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Libyen"
+        },
+        {
+          "value": "3e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Liechtenstein"
+        },
+        {
+          "value": "404df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Litauen"
+        },
+        {
+          "value": "424df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Luxemburg"
+        },
+        {
+          "value": "444df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Makedonien"
+        },
+        {
+          "value": "464df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Madagaskar"
+        },
+        {
+          "value": "484df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Malawi"
+        },
+        {
+          "value": "4a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Malaysia"
+        },
+        {
+          "value": "4c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Maldiverna"
+        },
+        {
+          "value": "4e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mali"
+        },
+        {
+          "value": "504df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Malta"
+        },
+        {
+          "value": "524df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Marshall"
+        },
+        {
+          "value": "544df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mauretanien"
+        },
+        {
+          "value": "564df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mauritius"
+        },
+        {
+          "value": "584df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mexico"
+        },
+        {
+          "value": "5a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mikronesien"
+        },
+        {
+          "value": "5c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Moldavien"
+        },
+        {
+          "value": "5e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Monaco"
+        },
+        {
+          "value": "604df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Mongoliet"
+        },
+        {
+          "value": "624df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Montenegro"
+        },
+        {
+          "value": "644df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Marocko"
+        },
+        {
+          "value": "664df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Moçambique"
+        },
+        {
+          "value": "684df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Myanmar"
+        },
+        {
+          "value": "6a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Namibia"
+        },
+        {
+          "value": "6c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nauru"
+        },
+        {
+          "value": "6e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nepal"
+        },
+        {
+          "value": "704df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nederländerna"
+        },
+        {
+          "value": "724df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Neutral zon"
+        },
+        {
+          "value": "744df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nya Zeeland"
+        },
+        {
+          "value": "764df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nicaragua"
+        },
+        {
+          "value": "784df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Niger"
+        },
+        {
+          "value": "7a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nigeria"
+        },
+        {
+          "value": "7c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Niue"
+        },
+        {
+          "value": "7e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Nordkorea"
+        },
+        {
+          "value": "804df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Norge"
+        },
+        {
+          "value": "824df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ej angivet"
+        },
+        {
+          "value": "844df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Oman"
+        },
+        {
+          "value": "864df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Pakistan"
+        },
+        {
+          "value": "884df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Palau"
+        },
+        {
+          "value": "8a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Palestina"
+        },
+        {
+          "value": "8c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Panama"
+        },
+        {
+          "value": "8e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Papua"
+        },
+        {
+          "value": "904df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Paraguay"
+        },
+        {
+          "value": "924df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Peru"
+        },
+        {
+          "value": "944df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Filippinerna"
+        },
+        {
+          "value": "964df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Polen"
+        },
+        {
+          "value": "984df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Portugal"
+        },
+        {
+          "value": "9a4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Qatar"
+        },
+        {
+          "value": "9c4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Rumänien"
+        },
+        {
+          "value": "9e4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ryssland"
+        },
+        {
+          "value": "a04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Rwanda"
+        },
+        {
+          "value": "a24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saint Kitts"
+        },
+        {
+          "value": "a44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saint Lucia"
+        },
+        {
+          "value": "a64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saint Vincent"
+        },
+        {
+          "value": "a84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Samoa"
+        },
+        {
+          "value": "aa4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "San Marino"
+        },
+        {
+          "value": "ac4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "São Tomé"
+        },
+        {
+          "value": "ae4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Saudiarabien"
+        },
+        {
+          "value": "b04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Senegal"
+        },
+        {
+          "value": "b24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Serbien"
+        },
+        {
+          "value": "b44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Serbien och Montenegro (används inte längre)"
+        },
+        {
+          "value": "b64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Seychellerna"
+        },
+        {
+          "value": "b84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sierra Leone"
+        },
+        {
+          "value": "ba4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Singapore"
+        },
+        {
+          "value": "bc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Slovakien"
+        },
+        {
+          "value": "be4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Slovenien"
+        },
+        {
+          "value": "c04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Solomon"
+        },
+        {
+          "value": "c24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Somalia"
+        },
+        {
+          "value": "c44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sydafrika"
+        },
+        {
+          "value": "c64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sydkorea"
+        },
+        {
+          "value": "c84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sydsudan"
+        },
+        {
+          "value": "ca4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sovjetunionen (URSS)"
+        },
+        {
+          "value": "cc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Spanien"
+        },
+        {
+          "value": "ce4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sri Lanka"
+        },
+        {
+          "value": "d04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Statslös"
+        },
+        {
+          "value": "d24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sudan"
+        },
+        {
+          "value": "d44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Surinam"
+        },
+        {
+          "value": "d64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Swaziland"
+        },
+        {
+          "value": "d84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Sverige"
+        },
+        {
+          "value": "da4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Schweiz"
+        },
+        {
+          "value": "dc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Syrien"
+        },
+        {
+          "value": "de4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Taiwan"
+        },
+        {
+          "value": "e04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tadzjikistan"
+        },
+        {
+          "value": "e24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tanzania"
+        },
+        {
+          "value": "e44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Thailand"
+        },
+        {
+          "value": "e64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Östtimor"
+        },
+        {
+          "value": "e84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Togo"
+        },
+        {
+          "value": "ea4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tonga"
+        },
+        {
+          "value": "ec4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Trinidad och Tobago"
+        },
+        {
+          "value": "ee4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tunisien"
+        },
+        {
+          "value": "f04df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Turkiet"
+        },
+        {
+          "value": "f24df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Turkmenistan"
+        },
+        {
+          "value": "f44df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Tuvalu"
+        },
+        {
+          "value": "f64df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Uganda"
+        },
+        {
+          "value": "f84df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Ukraina"
+        },
+        {
+          "value": "fa4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Förenade Arabemiraten"
+        },
+        {
+          "value": "fc4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Storbritannien"
+        },
+        {
+          "value": "fe4df3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "USA"
+        },
+        {
+          "value": "004ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Okänd"
+        },
+        {
+          "value": "024ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Uruguay"
+        },
+        {
+          "value": "054ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Uzbekistan"
+        },
+        {
+          "value": "074ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Vanuatu"
+        },
+        {
+          "value": "094ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Venezuela"
+        },
+        {
+          "value": "0b4ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Vietnam"
+        },
+        {
+          "value": "0d4ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Västsahara"
+        },
+        {
+          "value": "0f4ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jemen"
+        },
+        {
+          "value": "114ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Jugoslavien (används inte längre)"
+        },
+        {
+          "value": "134ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Zambia"
+        },
+        {
+          "value": "154ef3b3-27c0-ea11-a812-000d3a6549f6",
+          "label": "Zimbabwe"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Land",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_onsker_a_bli_kontaktet_via",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesterpreferredcontactmethodcode",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "370410000",
+          "label": "Telefon"
+        },
+        {
+          "value": "370410001",
+          "label": "E-Post"
+        },
+        {
+          "value": "370410002",
+          "label": "SMS"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg ønsker å bli kontaktet via",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_onsker_a_bli_kontaktet_via_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_preferredcontactmethodcode",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "370410000",
+          "label": "Telefon"
+        },
+        {
+          "value": "370410001",
+          "label": "E-Post"
+        },
+        {
+          "value": "370410002",
+          "label": "SMS"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Jeg ønsker å bli kontaktet via",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_foretrekker_at_vi_snakker_pa",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_preferredlanguagecode",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "370410002",
+          "label": "Norsk"
+        },
+        {
+          "value": "370410001",
+          "label": "Engelsk"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Jeg foretrekker at vi snakker på",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_foretrekker_at_vi_snakker_pa_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesterpreferredlanguagecode",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "370410002",
+          "label": "Norsk"
+        },
+        {
+          "value": "370410001",
+          "label": "Engelsk"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg foretrekker at vi snakker på",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "telephone_country_code",
+      "formId": null,
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telephone country code",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "list_of_countries",
+      "formId": "iti-1__country-listbox",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "List of countries",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "telefonnummer",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactaddress1mobilephone",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "Telefonnummer",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "telephone_country_code_2",
+      "formId": null,
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telephone country code",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "list_of_countries_2",
+      "formId": "iti-0__country-listbox",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "List of countries",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "telefon",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesterphone1",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefon",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactaddress1email",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Den gjelder meg = Den gjelder en annen person (jeg er kontaktperson)",
+        "dependsOn": null,
+        "values": [
+          "Den gjelder en annen person (jeg er kontaktperson)"
+        ]
+      },
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post_2",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requesteremail",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "hvordan_fant_du_oss",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_discoverymethodid",
+      "required": true,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "e2b66e3b-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Brosjyre"
+        },
+        {
+          "value": "0420ac41-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Venn eller familie"
+        },
+        {
+          "value": "b2f87a48-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Migrasjonsmyndighet"
+        },
+        {
+          "value": "cdbb934f-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Annet"
+        },
+        {
+          "value": "53c1af55-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Radio"
+        },
+        {
+          "value": "a57ebd5b-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Red Cross"
+        },
+        {
+          "value": "4e821762-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Sosiale medier"
+        },
+        {
+          "value": "23b05968-82eb-ee11-a1fe-000d3a831a62",
+          "label": "Sosialtjeneste"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvordan fant du oss?",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_forstar_at_rode_kors_behandler_informasjonen",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_dataprotectionstorepersonaldata",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg forstår at Røde Kors behandler informasjonen jeg har gitt i samsvar med organisasjonens rutiner for personvern.",
+      "type": "consent",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "origin_of_request",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_origincode",
+      "required": true,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velge"
+        },
+        {
+          "value": "370410000",
+          "label": "Phone call"
+        },
+        {
+          "value": "370410001",
+          "label": "Email"
+        },
+        {
+          "value": "850550000",
+          "label": "WhatsApp"
+        },
+        {
+          "value": "370410003",
+          "label": "Contact webform"
+        },
+        {
+          "value": "370410002",
+          "label": "Call back form"
+        },
+        {
+          "value": "370410004",
+          "label": "Onsite visit"
+        },
+        {
+          "value": "370410005",
+          "label": "Case Import"
+        },
+        {
+          "value": "850550001",
+          "label": "Quick Registration Form"
+        },
+        {
+          "value": "100000001",
+          "label": "Postal mail"
+        },
+        {
+          "value": "370410006",
+          "label": "Referral"
+        },
+        {
+          "value": "850550002",
+          "label": "Offline Registration App"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Origin of Request",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "contact_country_iso",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactcountryiso",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Contact Country Iso",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "requester_countryiso",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requestercountryiso",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Requester CountryIso",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00_contentcontainer_entityformcontrol_3b24d44",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_sourcedate",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "date_of_enquiry",
+      "formId": "core_sourcedate_datepicker_description",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Date of Enquiry",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "anonymous",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_isanonymous",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Anonymous",
+      "type": "checkbox",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "source_is_contact_form",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_sourceiscontactform",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Source is Contact Form",
+      "type": "checkbox",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "website_url",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_websiteurl",
+      "required": false,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Website URL",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "enter_the_code_from_the_image",
+      "formId": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$captcha$CaptchaTextBox",
+      "required": false,
+      "choices": null,
+      "maxLength": 7,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Enter the code from the image",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "description",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Description",
+      "type": "text",
+      "seenBy": [
+        "snapshot"
+      ]
+    },
+    {
+      "name": "consent_to_store_personal_data",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Consent to store personal data",
+      "type": "checkbox",
+      "seenBy": [
+        "snapshot"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "__RequestVerificationToken",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__VIEWSTATE",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView_EntityName",
+      "value": "core_precase",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView_EntityID",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView_EntityState",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView_EntityStatus",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_servicetypeid_entityname",
+      "value": "core_servicetype",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_contactcountryid_entityname",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_requestercountry_entityname",
+      "value": "core_country",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$core_discoverymethodid_entityname",
+      "value": "core_discoverymethod",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00_ContentContainer_EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView_captcha_ClientState",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__VIEWSTATEGENERATOR",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__VIEWSTATEENCRYPTED",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__EVENTVALIDATION",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

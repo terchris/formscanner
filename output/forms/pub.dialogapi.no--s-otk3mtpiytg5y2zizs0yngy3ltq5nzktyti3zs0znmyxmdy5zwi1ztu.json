@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "key": "pub.dialogapi.no--s-otk3mtpiytg5y2zizs0yngy3ltq5nzktyti3zs0znmyxmdy5zwi1ztu",
+  "formUrl": "https://pub.dialogapi.no/s/OTk3MTpiYTg5Y2ZiZS0yNGY3LTQ5NzktYTI3ZS0zNmYxMDY5ZWI1ZTU",
+  "rows": [
+    25
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/lokalforeninger/telemark/om-telemark-rode-kors/abonnere-nyhetsbrev/"
+  ],
+  "platform": "dialogapi",
+  "platformFormId": null,
+  "title": "Velkommen til Status!",
+  "read": {
+    "at": "2026-12-09T20:51:04.156Z",
+    "finalUrl": "https://pub.dialogapi.no/s/OTk3MTpiYTg5Y2ZiZS0yNGY3LTQ5NzktYTI3ZS0zNmYxMDY5ZWI1ZTU",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Registrer\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_postadresse",
+      "formId": "subscriber_emails_attributes[][email]",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-postadresse *",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "ja_jeg_onsker_a_motta_informasjon_pa_e_post",
+      "formId": "custom_fields[SAMTYKKEEPOST]",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Ja jeg ønsker å motta informasjon på e-post",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

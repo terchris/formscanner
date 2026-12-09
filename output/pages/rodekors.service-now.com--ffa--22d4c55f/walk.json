@@ -1,0 +1,2064 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "test-value-refused",
+    "detail": "the step did not move on after the test values were typed",
+    "step": 2
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "radio_button_across_d064a4551b17b010a78ca75ee54bcb7d_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "employed_in_school",
+            "label": "Ansatt i det lokale hjelpeapparat"
+          },
+          {
+            "value": "volunteer_in_organisation",
+            "label": "Frivillig i organisasjon/lag"
+          },
+          {
+            "value": "employed_in_organisation",
+            "label": "Ansatt i organisasjon/lag"
+          },
+          {
+            "value": "individual",
+            "label": "Som privatperson"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_98e4e8551b17b010a78ca75ee54bcb25_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_0a55a0951b17b010a78ca75ee54bcbfb_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_01a560951b17b010a78ca75ee54bcb40_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_f2e564951b17b010a78ca75ee54bcb47_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_d064a4551b17b010a78ca75ee54bcb7d_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "employed_in_school",
+            "label": "Ansatt i det lokale hjelpeapparat"
+          },
+          {
+            "value": "volunteer_in_organisation",
+            "label": "Frivillig i organisasjon/lag"
+          },
+          {
+            "value": "employed_in_organisation",
+            "label": "Ansatt i organisasjon/lag"
+          },
+          {
+            "value": "individual",
+            "label": "Som privatperson"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": {
+          "text": "Required -I hvilken rolle sender du inn søknad til Ferie for alle? = Ansatt i det lokale hjelpeapparat",
+          "dependsOn": null,
+          "values": [
+            "Ansatt i det lokale hjelpeapparat"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_98e4e8551b17b010a78ca75ee54bcb25_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": {
+          "text": "Required -Har familien minst ett barn mellom 6 og 13 år? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -Har familien minst ett barn mellom 6 og 13 år?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_0a55a0951b17b010a78ca75ee54bcbfb_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": {
+          "text": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_01a560951b17b010a78ca75ee54bcb40_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": {
+          "text": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_f2e564951b17b010a78ca75ee54bcb47_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": {
+          "text": "Required -Skal familien delta på andre tilsvarende aktiviteter? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -Skal familien delta på andre tilsvarende aktiviteter?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "main_firstname",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Fornavn",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "main_lastname",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Etternavn",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "main_age",
+        "required": false,
+        "choices": [
+          {
+            "value": "",
+            "label": "-- None --"
+          },
+          {
+            "value": "19",
+            "label": "19"
+          },
+          {
+            "value": "20",
+            "label": "20"
+          },
+          {
+            "value": "21",
+            "label": "21"
+          },
+          {
+            "value": "22",
+            "label": "22"
+          },
+          {
+            "value": "23",
+            "label": "23"
+          },
+          {
+            "value": "24",
+            "label": "24"
+          },
+          {
+            "value": "25",
+            "label": "25"
+          },
+          {
+            "value": "26",
+            "label": "26"
+          },
+          {
+            "value": "27",
+            "label": "27"
+          },
+          {
+            "value": "28",
+            "label": "28"
+          },
+          {
+            "value": "29",
+            "label": "29"
+          },
+          {
+            "value": "30",
+            "label": "30"
+          },
+          {
+            "value": "31",
+            "label": "31"
+          },
+          {
+            "value": "32",
+            "label": "32"
+          },
+          {
+            "value": "33",
+            "label": "33"
+          },
+          {
+            "value": "34",
+            "label": "34"
+          },
+          {
+            "value": "35",
+            "label": "35"
+          },
+          {
+            "value": "36",
+            "label": "36"
+          },
+          {
+            "value": "37",
+            "label": "37"
+          },
+          {
+            "value": "38",
+            "label": "38"
+          },
+          {
+            "value": "39",
+            "label": "39"
+          },
+          {
+            "value": "40",
+            "label": "40"
+          },
+          {
+            "value": "41",
+            "label": "41"
+          },
+          {
+            "value": "42",
+            "label": "42"
+          },
+          {
+            "value": "43",
+            "label": "43"
+          },
+          {
+            "value": "44",
+            "label": "44"
+          },
+          {
+            "value": "45",
+            "label": "45"
+          },
+          {
+            "value": "46",
+            "label": "46"
+          },
+          {
+            "value": "47",
+            "label": "47"
+          },
+          {
+            "value": "48",
+            "label": "48"
+          },
+          {
+            "value": "49",
+            "label": "49"
+          },
+          {
+            "value": "50",
+            "label": "50"
+          },
+          {
+            "value": "51",
+            "label": "51"
+          },
+          {
+            "value": "52",
+            "label": "52"
+          },
+          {
+            "value": "53",
+            "label": "53"
+          },
+          {
+            "value": "54",
+            "label": "54"
+          },
+          {
+            "value": "55",
+            "label": "55"
+          },
+          {
+            "value": "56",
+            "label": "56"
+          },
+          {
+            "value": "57",
+            "label": "57"
+          },
+          {
+            "value": "58",
+            "label": "58"
+          },
+          {
+            "value": "59",
+            "label": "59"
+          },
+          {
+            "value": "60",
+            "label": "60"
+          },
+          {
+            "value": "61",
+            "label": "61"
+          },
+          {
+            "value": "62",
+            "label": "62"
+          },
+          {
+            "value": "63",
+            "label": "63"
+          },
+          {
+            "value": "64",
+            "label": "64"
+          },
+          {
+            "value": "65",
+            "label": "65"
+          },
+          {
+            "value": "66",
+            "label": "66"
+          },
+          {
+            "value": "67",
+            "label": "67"
+          },
+          {
+            "value": "68",
+            "label": "68"
+          },
+          {
+            "value": "69",
+            "label": "69"
+          },
+          {
+            "value": "70",
+            "label": "70"
+          },
+          {
+            "value": "71",
+            "label": "71"
+          },
+          {
+            "value": "72",
+            "label": "72"
+          },
+          {
+            "value": "73",
+            "label": "73"
+          },
+          {
+            "value": "74",
+            "label": "74"
+          },
+          {
+            "value": "75",
+            "label": "75"
+          },
+          {
+            "value": "76",
+            "label": "76"
+          },
+          {
+            "value": "77",
+            "label": "77"
+          },
+          {
+            "value": "78",
+            "label": "78"
+          },
+          {
+            "value": "79",
+            "label": "79"
+          },
+          {
+            "value": "80",
+            "label": "80"
+          },
+          {
+            "value": "81",
+            "label": "81"
+          },
+          {
+            "value": "82",
+            "label": "82"
+          },
+          {
+            "value": "83",
+            "label": "83"
+          },
+          {
+            "value": "84",
+            "label": "84"
+          },
+          {
+            "value": "85",
+            "label": "85"
+          },
+          {
+            "value": "86",
+            "label": "86"
+          },
+          {
+            "value": "87",
+            "label": "87"
+          },
+          {
+            "value": "88",
+            "label": "88"
+          },
+          {
+            "value": "89",
+            "label": "89"
+          },
+          {
+            "value": "90",
+            "label": "90"
+          },
+          {
+            "value": "91",
+            "label": "91"
+          },
+          {
+            "value": "92",
+            "label": "92"
+          },
+          {
+            "value": "93",
+            "label": "93"
+          },
+          {
+            "value": "94",
+            "label": "94"
+          },
+          {
+            "value": "95",
+            "label": "95"
+          },
+          {
+            "value": "96",
+            "label": "96"
+          },
+          {
+            "value": "97",
+            "label": "97"
+          },
+          {
+            "value": "98",
+            "label": "98"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Alder",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_8c0d241d1b17b010a78ca75ee54bcb07_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "he",
+            "label": "Mann"
+          },
+          {
+            "value": "she",
+            "label": "Kvinne"
+          },
+          {
+            "value": "they",
+            "label": "Ikke-binær"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -Kjønn",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_dad329f31b419110c133f585464bcbee_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_db64a1371b419110c133f585464bcb0f_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": true,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "e_post",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "E-post",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "e_post2",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Gjenta e-postadressen",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "phone",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Telefon",
+        "type": "tel",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "zip",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Postnummer",
+        "type": "postcode",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "post_location",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Sted",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "address",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Adresse",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "firstname_1",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Fornavn",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "age_1",
+        "required": false,
+        "choices": [
+          {
+            "value": "Ingen",
+            "label": "-- Ingen --"
+          },
+          {
+            "value": "0",
+            "label": "0"
+          },
+          {
+            "value": "1",
+            "label": "1"
+          },
+          {
+            "value": "2",
+            "label": "2"
+          },
+          {
+            "value": "3",
+            "label": "3"
+          },
+          {
+            "value": "4",
+            "label": "4"
+          },
+          {
+            "value": "5",
+            "label": "5"
+          },
+          {
+            "value": "6",
+            "label": "6"
+          },
+          {
+            "value": "7",
+            "label": "7"
+          },
+          {
+            "value": "8",
+            "label": "8"
+          },
+          {
+            "value": "9",
+            "label": "9"
+          },
+          {
+            "value": "10",
+            "label": "10"
+          },
+          {
+            "value": "11",
+            "label": "11"
+          },
+          {
+            "value": "12",
+            "label": "12"
+          },
+          {
+            "value": "13",
+            "label": "13"
+          },
+          {
+            "value": "14",
+            "label": "14"
+          },
+          {
+            "value": "15",
+            "label": "15"
+          },
+          {
+            "value": "16",
+            "label": "16"
+          },
+          {
+            "value": "17",
+            "label": "17"
+          },
+          {
+            "value": "18",
+            "label": "18"
+          },
+          {
+            "value": "19",
+            "label": "19"
+          },
+          {
+            "value": "20",
+            "label": "20"
+          },
+          {
+            "value": "21",
+            "label": "21"
+          },
+          {
+            "value": "22",
+            "label": "22"
+          },
+          {
+            "value": "23",
+            "label": "23"
+          },
+          {
+            "value": "24",
+            "label": "24"
+          },
+          {
+            "value": "25",
+            "label": "25"
+          },
+          {
+            "value": "26",
+            "label": "26"
+          },
+          {
+            "value": "27",
+            "label": "27"
+          },
+          {
+            "value": "28",
+            "label": "28"
+          },
+          {
+            "value": "29",
+            "label": "29"
+          },
+          {
+            "value": "30",
+            "label": "30"
+          },
+          {
+            "value": "31",
+            "label": "31"
+          },
+          {
+            "value": "32",
+            "label": "32"
+          },
+          {
+            "value": "33",
+            "label": "33"
+          },
+          {
+            "value": "34",
+            "label": "34"
+          },
+          {
+            "value": "35",
+            "label": "35"
+          },
+          {
+            "value": "36",
+            "label": "36"
+          },
+          {
+            "value": "37",
+            "label": "37"
+          },
+          {
+            "value": "38",
+            "label": "38"
+          },
+          {
+            "value": "39",
+            "label": "39"
+          },
+          {
+            "value": "40",
+            "label": "40"
+          },
+          {
+            "value": "41",
+            "label": "41"
+          },
+          {
+            "value": "42",
+            "label": "42"
+          },
+          {
+            "value": "43",
+            "label": "43"
+          },
+          {
+            "value": "44",
+            "label": "44"
+          },
+          {
+            "value": "45",
+            "label": "45"
+          },
+          {
+            "value": "46",
+            "label": "46"
+          },
+          {
+            "value": "47",
+            "label": "47"
+          },
+          {
+            "value": "48",
+            "label": "48"
+          },
+          {
+            "value": "49",
+            "label": "49"
+          },
+          {
+            "value": "50",
+            "label": "50"
+          },
+          {
+            "value": "51",
+            "label": "51"
+          },
+          {
+            "value": "52",
+            "label": "52"
+          },
+          {
+            "value": "53",
+            "label": "53"
+          },
+          {
+            "value": "54",
+            "label": "54"
+          },
+          {
+            "value": "55",
+            "label": "55"
+          },
+          {
+            "value": "56",
+            "label": "56"
+          },
+          {
+            "value": "57",
+            "label": "57"
+          },
+          {
+            "value": "58",
+            "label": "58"
+          },
+          {
+            "value": "59",
+            "label": "59"
+          },
+          {
+            "value": "60",
+            "label": "60"
+          },
+          {
+            "value": "61",
+            "label": "61"
+          },
+          {
+            "value": "62",
+            "label": "62"
+          },
+          {
+            "value": "63",
+            "label": "63"
+          },
+          {
+            "value": "64",
+            "label": "64"
+          },
+          {
+            "value": "65",
+            "label": "65"
+          },
+          {
+            "value": "66",
+            "label": "66"
+          },
+          {
+            "value": "67",
+            "label": "67"
+          },
+          {
+            "value": "68",
+            "label": "68"
+          },
+          {
+            "value": "69",
+            "label": "69"
+          },
+          {
+            "value": "70",
+            "label": "70"
+          },
+          {
+            "value": "71",
+            "label": "71"
+          },
+          {
+            "value": "72",
+            "label": "72"
+          },
+          {
+            "value": "73",
+            "label": "73"
+          },
+          {
+            "value": "74",
+            "label": "74"
+          },
+          {
+            "value": "75",
+            "label": "75"
+          },
+          {
+            "value": "76",
+            "label": "76"
+          },
+          {
+            "value": "77",
+            "label": "77"
+          },
+          {
+            "value": "78",
+            "label": "78"
+          },
+          {
+            "value": "79",
+            "label": "79"
+          },
+          {
+            "value": "80",
+            "label": "80"
+          },
+          {
+            "value": "81",
+            "label": "81"
+          },
+          {
+            "value": "82",
+            "label": "82"
+          },
+          {
+            "value": "83",
+            "label": "83"
+          },
+          {
+            "value": "84",
+            "label": "84"
+          },
+          {
+            "value": "85",
+            "label": "85"
+          },
+          {
+            "value": "86",
+            "label": "86"
+          },
+          {
+            "value": "87",
+            "label": "87"
+          },
+          {
+            "value": "88",
+            "label": "88"
+          },
+          {
+            "value": "89",
+            "label": "89"
+          },
+          {
+            "value": "90",
+            "label": "90"
+          },
+          {
+            "value": "91",
+            "label": "91"
+          },
+          {
+            "value": "92",
+            "label": "92"
+          },
+          {
+            "value": "93",
+            "label": "93"
+          },
+          {
+            "value": "94",
+            "label": "94"
+          },
+          {
+            "value": "95",
+            "label": "95"
+          },
+          {
+            "value": "96",
+            "label": "96"
+          },
+          {
+            "value": "97",
+            "label": "97"
+          },
+          {
+            "value": "98",
+            "label": "98"
+          },
+          {
+            "value": "99",
+            "label": "99"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Alder:",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "genderinput_1",
+        "required": false,
+        "choices": [
+          {
+            "value": "he",
+            "label": "Mann"
+          },
+          {
+            "value": "she",
+            "label": "Kvinne"
+          },
+          {
+            "value": "they",
+            "label": "Ikke-binær"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Mann",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "relationinput_1",
+        "required": false,
+        "choices": [
+          {
+            "value": "child",
+            "label": "Barn"
+          },
+          {
+            "value": "partner",
+            "label": "Partner"
+          },
+          {
+            "value": "other",
+            "label": "Annet"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Barn",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "physicalinput_1",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Ja",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "mentalinput_1",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Ja",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_8c0d241d1b17b010a78ca75ee54bcb07_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "he",
+            "label": "Mann"
+          },
+          {
+            "value": "she",
+            "label": "Kvinne"
+          },
+          {
+            "value": "they",
+            "label": "Ikke-binær"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Required -Kjønn = Mann",
+          "dependsOn": null,
+          "values": [
+            "Mann"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -Kjønn",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_dad329f31b419110c133f585464bcbee_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "main_physical_dis_text",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "radio_button_across_db64a1371b419110c133f585464bcb0f_97e2a8d11b17b010a78ca75ee54bcb00",
+        "required": false,
+        "choices": [
+          {
+            "value": "Yes",
+            "label": "Ja"
+          },
+          {
+            "value": "No",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "main_mental_dis_text",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "phys_1",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Ja = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ment_1",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Ja = Ja",
+          "dependsOn": null,
+          "values": [
+            "Ja"
+          ]
+        },
+        "disagreements": [],
+        "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "value": "Ansatt i det lokale hjelpeapparat"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "value": "Frivillig i organisasjon/lag"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "value": "Ansatt i organisasjon/lag"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "value": "Som privatperson"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+      "value": "Ja"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+      "value": "Ja"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+      "value": "Ja"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+      "value": "Ja"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "value": "Frivillig i organisasjon/lag"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "value": "Ansatt i organisasjon/lag"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "value": "Som privatperson"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required filled -Har familien minst ett barn mellom 6 og 13 år?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required filled -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required filled -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Required filled -Skal familien delta på andre tilsvarende aktiviteter?",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required -Kjønn",
+      "value": "Mann"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required -Kjønn",
+      "value": "Kvinne"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required -Kjønn",
+      "value": "Ikke-binær"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "value": "Ja"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "value": "Ja"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Mann",
+      "value": "Mann"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Mann",
+      "value": "Kvinne"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Mann",
+      "value": "Ikke-binær"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Barn",
+      "value": "Barn"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Barn",
+      "value": "Partner"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Barn",
+      "value": "Annet"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Ja",
+      "value": "Ja"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Ja",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Ja",
+      "value": "Ja"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Ja",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required filled -Kjønn",
+      "value": "Kvinne"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required filled -Kjønn",
+      "value": "Ikke-binær"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "genderinput_1",
+      "value": "Kvinne"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "genderinput_1",
+      "value": "Ikke-binær"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "relationinput_1",
+      "value": "Partner"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "relationinput_1",
+      "value": "Annet"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "physicalinput_1",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "mentalinput_1",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Fornavn",
+      "value": "Formscanner"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Etternavn",
+      "value": "Test"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger",
+      "value": "Formscanner Test"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+      "value": "Formscanner Test"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "E-post",
+      "value": "formscanner-test@example.invalid"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Gjenta e-postadressen",
+      "value": "formscanner-test@example.invalid"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Telefon",
+      "value": "00000000"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Postnummer",
+      "value": "0001"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Adresse",
+      "value": "Testveien 1"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Alder",
+      "value": "19"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Bydel",
+      "value": "Alna"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer",
+      "value": "Formscanner Test"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+      "value": "Formscanner Test"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    }
+  ],
+  "notes": []
+}

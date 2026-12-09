@@ -155,3 +155,11 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# formscanner: output/pages/ and output/runs/ are committed, every token replaced
+# by a marker before a page is written (D10); test/output-clean.test.ts refuses
+# any left. A run's log is for a person to read and is never committed.
+output/log/
+# Each walk step's rendered HTML: large, and remade by every run; the walk's
+# .aria.yaml snapshots and walk.json are committed (Terje, 2026-12-09).
+output/pages/*/walk-*.html

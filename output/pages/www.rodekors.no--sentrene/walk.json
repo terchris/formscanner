@@ -1,0 +1,347 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send inn\", a final submit",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "__field_43762",
+        "required": true,
+        "choices": [
+          {
+            "value": "",
+            "label": "Velg sted"
+          },
+          {
+            "value": "Eidene",
+            "label": "Eidene"
+          },
+          {
+            "value": "Haraldvigen",
+            "label": "Haraldvigen"
+          },
+          {
+            "value": "Merket",
+            "label": "Merket"
+          },
+          {
+            "value": "Administrasjonen",
+            "label": "Administrasjonen"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Velg senter",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_43785",
+        "required": true,
+        "choices": [
+          {
+            "value": "",
+            "label": "Velg"
+          },
+          {
+            "value": "Konferanse/møter",
+            "label": "Konferanse/møter"
+          },
+          {
+            "value": "Bryllup",
+            "label": "Bryllup"
+          },
+          {
+            "value": "Selskap",
+            "label": "Selskap"
+          },
+          {
+            "value": "Catering",
+            "label": "Catering"
+          },
+          {
+            "value": "Tilrettelagte leire",
+            "label": "Tilrettelagte leire"
+          },
+          {
+            "value": "Helgeavlastning",
+            "label": "Helgeavlastning"
+          },
+          {
+            "value": "Leirskole",
+            "label": "Leirskole"
+          },
+          {
+            "value": "Feriekoloni",
+            "label": "Feriekoloni"
+          },
+          {
+            "value": "Andre typer opphold",
+            "label": "Andre typer opphold"
+          },
+          {
+            "value": "Annet",
+            "label": "Annet"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Hva det gjelder",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_50820",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Antall personer",
+        "type": "number",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_50821",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Start",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_50821",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Slutt",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_36173",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Navn",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_36184",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Telefon",
+        "type": "number",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_36183",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "E-post",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_36178",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Personlig melding",
+        "type": "textarea",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "__field_49230",
+        "required": false,
+        "choices": [
+          {
+            "value": "Jeg samtykker",
+            "label": "Jeg samtykker"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": null,
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "__field_49230",
+      "value": "Jeg samtykker"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Velg senter",
+      "value": "Eidene"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Velg senter",
+      "value": "Haraldvigen"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Velg senter",
+      "value": "Merket"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Velg senter",
+      "value": "Administrasjonen"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Konferanse/møter"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Bryllup"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Selskap"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Catering"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Tilrettelagte leire"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Helgeavlastning"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Leirskole"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Feriekoloni"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Andre typer opphold"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva det gjelder",
+      "value": "Annet"
+    }
+  ],
+  "notes": []
+}

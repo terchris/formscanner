@@ -1,0 +1,3198 @@
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar" [selected]
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar" [selected]
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar" [selected]
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars" [selected]
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April" [selected]
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai" [selected]
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni" [selected]
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli" [selected]
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August" [selected]
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September" [selected]
+      - option "Oktober"
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober" [selected]
+      - option "November"
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November" [selected]
+      - option "Desember"
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.rodekors.no/bli-medlem/medlem-giro/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Bli medlem i din lokalforening"':
+      - /url: /bli-medlem/
+  - heading "Bli medlem – betal med faktura" [level=1]
+  - figure
+  - paragraph: Her kan du melde deg inn og betale med giro eller e-faktura – enten for deg selv, for familien, eller for barn og unge.
+  - paragraph: Når du har meldt inn deg selv eller andre – får du tilsendt e-faktura i nettbanken din innen noen dager. Dersom du ikke har aktivert e-faktura, mottar du giro i posten.
+  - paragraph:
+    - strong: Fyll ut skjemaet nedenfor for å bli medlem.
+  - paragraph: Takk for at du bidrar til å gjøre en forskjell i nærmiljøet ❤️
+  - heading "Bli medlem nå!" [level=2]
+  - group "Navn og adresse":
+    - text: Navn og adresse
+    - paragraph: Felter markert med * er obligatoriske
+    - text: Fornavn *
+    - textbox "Fornavn *"
+    - text: Etternavn *
+    - textbox "Etternavn *"
+    - text: Adresse *
+    - textbox "Adresse *"
+    - text: Postnr (4 sifre) *
+    - textbox "Postnr (4 sifre) *"
+    - text: Sted *
+    - textbox "Sted *"
+  - group "Medlemsskap og pris":
+    - text: Medlemsskap og pris
+    - paragraph: Når er du født?
+    - text: Dag
+    - combobox "Dag":
+      - option "1" [selected]
+      - option "2"
+      - option "3"
+      - option "4"
+      - option "5"
+      - option "6"
+      - option "7"
+      - option "8"
+      - option "9"
+      - option "10"
+      - option "11"
+      - option "12"
+      - option "13"
+      - option "14"
+      - option "15"
+      - option "16"
+      - option "17"
+      - option "18"
+      - option "19"
+      - option "20"
+      - option "21"
+      - option "22"
+      - option "23"
+      - option "24"
+      - option "25"
+      - option "26"
+      - option "27"
+      - option "28"
+      - option "29"
+      - option "30"
+      - option "31"
+    - text: Måned
+    - combobox "Måned":
+      - option "Januar"
+      - option "Februar"
+      - option "Mars"
+      - option "April"
+      - option "Mai"
+      - option "Juni"
+      - option "Juli"
+      - option "August"
+      - option "September"
+      - option "Oktober"
+      - option "November"
+      - option "Desember" [selected]
+    - text: År (4 sifre) *
+    - textbox "År (4 sifre) *"
+  - group "Kontaktinformasjon":
+    - text: Kontaktinformasjon Telefon (8 sifre) *
+    - textbox "Telefon (8 sifre) *"
+    - text: E-post
+    - textbox "E-post"
+  - paragraph:
+    - text: Les mer om Røde Kors
+    - link "personvernregler her":
+      - /url: /om/personvern/
+  - button "Bli medlem"
+  - paragraph
+  - heading "Har du andre spørsmål?" [level=2]
+  - paragraph:
+    - text: Kontakt Medlem- og giverservice her
+    - link "rodekors.no/kundeservice":
+      - /url: https://www.mittrodekors.no/kontaktoss/
+    - text: ", eller på telefon 22 05 40 00 (mandag – fredag kl. 09.00–15.00)"
+  - paragraph: Vi hjelper deg gjerne!
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

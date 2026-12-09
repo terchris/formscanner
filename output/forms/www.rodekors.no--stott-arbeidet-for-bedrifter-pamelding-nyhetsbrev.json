@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--stott-arbeidet-for-bedrifter-pamelding-nyhetsbrev",
+  "formUrl": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/pamelding-nyhetsbrev/",
+  "rows": [
+    18
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/for-bedrifter/pamelding-nyhetsbrev/"
+  ],
+  "platform": "rodekors-script",
+  "platformFormId": null,
+  "title": "P&#229;melding nyhetsbrev - Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:49:46.105Z",
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/pamelding-nyhetsbrev/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Registrer meg\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "lastname",
+      "required": true,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "firmanavn",
+      "formId": "parentcustomeridname",
+      "required": true,
+      "choices": null,
+      "maxLength": 160,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Firmanavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "stillingstittel",
+      "formId": "jobtitle",
+      "required": true,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Stillingstittel",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "emailaddress1",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[^@\\s\\\\\"<>\\)\\(\\[\\]:;,.]+(([.]{1}[^@\\s\\\\\"<>\\)\\(\\[\\]:;,.]+)+?|)@([^@\\s\\\\\"<>\\)\\(\\[\\]\\+:;,\\.\\-]+(((\\.|\\+|-|--)[^@\\s\\\\\"<>\\)\\(\\[\\]+:;,.\\-]+)+?|)([.][^0-9@\\s\\\\\"<>\\)\\(\\[\\]+:;,.\\-]+)+?)",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "ja_jeg_vil_motta_nyhetsbrev_fra_rode_kors_naerin",
+      "formId": "msdynmkt_topicid;channels;optinwhenchecked",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Ja, jeg vil motta nyhetsbrev fra Røde Kors Næringsliv",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "kontakttype",
+      "formId": "nrx_contacttype",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Plassholdertekst"
+        },
+        {
+          "value": "875880000",
+          "label": "Privatperson"
+        },
+        {
+          "value": "875880001",
+          "label": "Næringslivskontakt"
+        },
+        {
+          "value": "875880999",
+          "label": "Ikke definert"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kontakttype",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "fid",
+      "value": "84805",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

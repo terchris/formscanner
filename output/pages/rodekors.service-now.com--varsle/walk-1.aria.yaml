@@ -1,0 +1,149 @@
+### frame https://rodekors.service-now.com/varsle
+- banner:
+  - link "Skip to page content":
+    - /url: javascript:void(0)
+  - navigation:
+    - link "Go to homepage":
+      - /url: "?id=index_varsling"
+    - link "Log in":
+      - /url: ""
+    - menubar "Language":
+      - menuitem "Language"
+- main:
+  - heading "Varsling" [level=1]
+  - button ""
+  - button ""
+  - heading "I want to report non-compliance at the Norwegian Red Cross" [level=1]
+  - paragraph: If you have experienced, observed or learnt of an instance of non-compliance, we want you to report it to us so that we can take action.
+  - paragraph: Non-compliance means a breach of law, internal rules, ethical norms or other instances of non-compliance.
+  - paragraph:
+    - text: Reporting is regulated under
+    - link "Chapter 2A Norwegian Working Environment Act (Arbeidsmiljøloven)":
+      - /url: https://lovdata.no/lov/2005-06-17-62/%C2%A72a-1
+    - text: .
+  - paragraph: Everyone can report non-compliance at the Norwegian Red Cross.
+  - button "Read more about the Norwegian Red Cross' reporting processes"
+  - button "Report Sheet"
+  - heading "What does it mean to report?" [level=3]
+  - paragraph: Reporting non-compliance means speaking up if you feel something isn’t compliant.
+  - paragraph: It’s important to speak up about incidents so that the Red Cross is aware of what’s going on and can take action to comply.
+  - paragraph: You can get help with making a report. This might be from another volunteer, a colleague, a union representative or the health and safety representative.
+  - paragraph
+  - paragraph:
+    - strong: What do I do before reporting non-compliance?
+  - paragraph: Reporting non-compliance can be lonely. Don’t keep your concerns to yourself, talk to someone you trust.
+  - paragraph: If you are an employee or volunteer with the Norwegian Red Cross, you should hold a dialogue internally before using the reporting channel. It’s important to clear up any misunderstandings that might occur and that might help clarify the matter without the need to take things further.
+  - paragraph: Before you make a report, you should check whether the matter should be handled elsewhere within the Norwegian Red Cross and not via the reporting channel. This could be with the Local Board, the Chair of the Board or someone else from the Norwegian Red Cross’ organisational structure.
+  - paragraph
+  - paragraph:
+    - strong: Right to respond
+  - paragraph: You should be aware that the Norwegian Red Cross has an obligation to examine the matter from all sides and to listen to both the person making the report and the person who has been reported.
+  - paragraph: If you don’t know who you should report to, use this reporting channel and HR will assist you.
+  - paragraph
+  - paragraph:
+    - strong: Who handles my report?
+  - paragraph: When we handle your case, we follow the Norwegian Red Cross’ organisational structure.
+  - paragraph: When you submit a case, it is the Norwegian Red Cross’ HR team that reads through it first. HR assesses the case and decides on next steps.
+  - paragraph: If the case relates to volunteering it is sent to the local district manager who decides on next steps locally.
+  - paragraph: Reports from anyone who is not a member or employee of the Norwegian Red Cross are responded to by the relevant department of the Norwegian Red Cross based on the content of the report.
+  - paragraph: As a rule, HR is not involved in the further handling of the case. All cases must nevertheless be handled in accordance with the Norwegian Red Cross’ reporting process, regardless of where they are being handled.
+  - paragraph: It is important that all parties do their best not to escalate the situation, and instead to clarify any misunderstandings before assessing the report.
+  - paragraph
+  - paragraph:
+    - strong: A complaint is not the same as a report
+  - paragraph: There is a difference between a complaint and a report. A complaint must not be handled through this reporting channel.
+  - paragraph: If you are unhappy with something, this is not normally the place to tell us about this. You fill in a report sheet if non-compliance has occurred, such as a breach of law, rules, ethical guidelines or other reprehensible action.
+  - paragraph: You fill in a report sheet if non-compliance has occurred, such as a breach of law, rules, ethical guidelines or other reprehensible action.
+  - heading "How do I make a report and who do I submit it to?" [level=3]
+  - paragraph: You make a report by filling in the report sheet with information on the non-compliance.
+  - paragraph: You can also make a report verbally but we recommend that you use this report sheet.
+  - paragraph: If you are an employee and wish to make a report verbally, you can talk to your line manager, union representative, health and safety representative or HR manager at the Norwegian Red Cross. If you are a volunteer, you should make verbal reports to your volunteer line manager.
+  - paragraph
+  - paragraph:
+    - strong: Confidentiality
+  - paragraph: All incidents that are reported will be handled confidentially and in line with the applicable regulatory framework. Confidentially means that the Norwegian Red Cross will not involve more people than is strictly necessary for handling your case.
+  - paragraph: It is also important to note that this confidentiality is limited by the parties’ right to defend themselves against a report – response. Confidentiality is not the same as an obligation to observe secrecy.
+  - paragraph
+  - paragraph:
+    - strong: Can I remain anonymous?
+  - paragraph: You can remain anonymous when making a report if you so wish. The Norwegian Red Cross recommends that you provide your name. This is because investigations and enquiries will be conducted into the incident which will be easier for all parties involved if the person affected provides their name and contact details. The identity of the person making the report will only be disclosed to the person(s) receiving the report, unless otherwise agreed with the person making the report.
+  - paragraph: If you make a report anonymously, we will not be able to find out what your name is. Please note that making a report anonymously may limit our ability to follow up or clarify the content of your report. Anonymous reporting can also limit our ability to give you feedback on how we have followed up on and handled your case.
+  - paragraph: In some cases, this anonymity cannot be guaranteed, for example if the recipient of the report is made aware that a breach of law has been committed, such as harassment, sexual harassment, or sexual assault. Anonymity must also be waived in those cases where the person who has been reported has the right to respond to the serious claims being brought against them (response).
+  - paragraph
+  - paragraph: The HR team respond to reports from employees, whilst the local branches respond to reports from volunteers. Once the case is closed, you will be informed of the outcome of your report if you submitted it together with your contact details.
+  - paragraph: You will not receive details on the handling of your case or how we follow up on your case with respect to other parties where we are not permitted to give such information to third parties.
+  - paragraph
+  - heading "What happens after I make a report?" [level=3]
+  - paragraph:
+    - strong: Handling the case
+  - paragraph: When you submit a report, you will receive a confirmation. You will be informed of how long your case will take to process within 14 days. This is to give us the time to conduct a short investigation into the case and find out who should handle it.
+  - paragraph: HR reads the case first and determines next steps. If the case relates to a district or volunteering it will be passed on to the manager of the relevant district. Your case worker will let you know if they need more information from you to proceed with the case.
+  - paragraph: We will organise a meeting if required.
+  - paragraph: The report will be documented and all documentation stored in our systems in line with the regulatory framework. When you make a report, the Norwegian Red Cross is obliged to conduct an investigation upon receipt. The HR Team at the Norwegian Red Cross will decide how to proceed with investigating the report.
+  - paragraph: While handling the case, the Norwegian Red Cross must observe the appropriate principles of confidentiality, impartiality and response for all parties involved, both the person making the report and the person who has been reported.
+  - paragraph: If the report concerns serious, criminal offences, and if it is possible that the claim is founded, the Norwegian Red Cross will pass the case on to the police.
+  - paragraph
+  - paragraph:
+    - strong: Ban on retaliation
+  - paragraph:
+    - text: As a worker, your working environment must be completely safe and secure at all times. This applies even if you make a report. You should be able to carry out your duties for the Norwegian Red Cross as normal, receive the same salary and not worry about being excluded or harassed because you have made a report. This is your protection against retaliation. It is important that you collect evidence and documentation if you are subjected to negative actions after making a report. You can read more about how to document retaliation on the
+    - link "Norwegian Labour Inspection Authority website":
+      - /url: https://www.arbeidstilsynet.no/tema/varsling/Slik-kan-du-varsle-om-kritikkverdige-forhold/
+    - text: .
+  - paragraph: Making a report does not constitute material grounds for dismissal.
+  - paragraph: If you experience retaliation after making a report, we want to know about it.
+  - paragraph
+  - paragraph:
+    - strong: Rejecting cases
+  - paragraph: If you are employed by the Norwegian Red Cross, you will be notified if it is deemed that your report does not constitute reportable non-compliance according to the Working Environment Act.
+  - paragraph: The report will then be handled as an inquiry which will be resolved according to the Norwegian Red Cross’ organisational structure, often by your line manager.
+  - heading "What should a report include?" [level=3]
+  - paragraph: No matter whether you’re making your report in writing or verbally, it should state who you are, what you want to report and who is responsible for the issue you are raising. A report should contain clear and concrete information on the non-compliance. An accurate and objective description is important.
+  - paragraph
+  - paragraph: "These are the questions you should answer when making a report:"
+  - list:
+    - listitem: What has happened? Has there been a breach of law or of the Norwegian Red Cross’ written ethics guidelines?
+    - listitem: Who is involved?
+    - listitem: Where did this happen? Where was this discovered?
+    - listitem: When did this happen?
+    - listitem: Has this happened several times?
+    - listitem: Were there witnesses?
+  - paragraph: Include concrete examples and documentation/other evidence if there is any. Give the full name and contact details of everyone mentioned in the report where possible.
+  - paragraph: If the case has been reported to the police, this must be stated in the report.
+  - paragraph: If you gradually become aware of more information or if you wish to amend or add something to your case, you can reopen your report and amend it right up until the case is closed.
+  - paragraph
+  - heading "What can I report?" [level=3]
+  - paragraph: You can report any non-compliance that you yourself have experienced, seen or been told about.
+  - paragraph: You can speak up about anything you think is serious or not so good.
+  - paragraph:
+    - strong: If in doubt about whether or not you should report something, then report it.
+    - text: .
+  - paragraph: It’s impossible to provide an exhaustive list of what constitutes non-compliance since every case is unique. Below are a few examples and explanations of what constitutes reportable non-compliance.
+  - group:
+    - strong: Harassment and bullying
+  - group:
+    - strong: Sexual harassment
+  - group:
+    - strong: Sexual assault
+  - group:
+    - strong: Discrimination
+  - group:
+    - strong: Use of social media contrary to principles
+  - group:
+    - strong: Negative organisational culture
+  - group:
+    - strong: Financial misconduct
+  - group:
+    - strong: Alcohol or other intoxicants
+  - group:
+    - strong: Use of weapons
+  - group:
+    - strong: Breach of personal data protection
+  - paragraph
+  - list:
+    - button "I want to report non-compliance at the Norwegian Red Cross"
+    - button "What does it mean to report?"
+    - button "How do I make a report and who do I submit it to?"
+    - button "What happens after I make a report?"
+    - button "What should a report include?"
+    - button "What can I report?"

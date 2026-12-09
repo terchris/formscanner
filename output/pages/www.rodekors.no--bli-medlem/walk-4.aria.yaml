@@ -1,0 +1,222 @@
+### branch Meg selv → Ung100 kr
+### frame https://www.rodekors.no/bli-medlem/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Røde Kors startsiden"':
+      - /url: /
+  - heading "Bli medlem i din lokalforening" [level=1]
+  - 'figure "Mange barn og unge føler seg utenfor. De ønsker å være med venner og kunne delta på aktiviteter som ikke koster penger. Foto: JCP PRAD."':
+    - img "viser bilder av røde kors frivillige i forskjellige situasjoner med deltakere"
+    - text: "Mange barn og unge føler seg utenfor. De ønsker å være med venner og kunne delta på aktiviteter som ikke koster penger. Foto: JCP PRAD."
+  - paragraph: Der du bor, er det barn og voksne som trenger en utstrakt hånd. Mange er mye alene, mens andre trenger bistand når uhellet er ute. Sammen kan vi hjelpe flere. Bli medlem nå og støtt ditt nærmiljø!
+  - paragraph: Som medlem støtter du din lokale Røde Kors-forening og bidrar økonomisk til vårt viktige arbeid der du bor. I tillegg har du stemmerett på årsmøter i din lokalforening og får tilsendt nyhetsbrev og Røde Kors-magasinet.
+  - region:
+    - heading "Bli medlem her. Hvem skal meldes inn?" [level=2]
+    - list:
+      - listitem:
+        - button "Meg selv"
+      - listitem:
+        - link "Familie eller andre":
+          - /url: /bli-medlem/medlem-giro/
+  - heading "Medlemspriser:" [level=2]
+  - list:
+    - listitem [level=2]:
+      - strong: "Voksen:"
+      - text: 300 kroner per år
+    - listitem [level=2]:
+      - strong: "Ungdom (13-30 år):"
+      - text: 100 kroner per år
+    - listitem [level=2]:
+      - strong: "Barn (0-13):"
+      - text: 60 kroner per år
+    - listitem [level=2]:
+      - strong: "Familiemedlemskap:"
+      - text: 600 kroner per år
+    - listitem [level=2]:
+      - strong: "Livsvarig medlemskap:"
+      - text: 15.000 kroner. Ta kontakt med medlem- og giverservice på
+      - link "medlem@redcross.no":
+        - /url: mailto:medlem@redcross.no
+      - text: eller telefon 22054000.
+      - emphasis
+  - paragraph: Ved overgang fra barn til ungdom (fra og med 13 år) og fra ungdom til voksen (fra og med 31 år), vil det skje en automatisk endring av medlemskapet.
+  - 'figure "Som medlem støtter du vårt arbeid lokalt. Hjelpekorpset rykker ut på kort varsel for å bistå når noen går seg bort, blir skadet eller opplever andre krisesituasjoner. Foto: Katrine Lunke"':
+    - img "Frivillige fra hjelpekorps Heiser en skadet opp en fjellvegg"
+    - text: "Som medlem støtter du vårt arbeid lokalt. Hjelpekorpset rykker ut på kort varsel for å bistå når noen går seg bort, blir skadet eller opplever andre krisesituasjoner. Foto: Katrine Lunke"
+  - heading "Som medlem i din lokalforening…" [level=2]
+  - list:
+    - listitem: Støtter du din lokalforening økonomisk en gang i året.
+    - listitem: Bidrar du til at vi kan gjøre mer for flere i ditt nærmiljø.
+    - listitem: Får du tilsendt nyhetsbrev og Røde Kors-magasinet.
+    - listitem: Kan du være med å påvirke arbeidet der du bor.
+    - listitem: Får du forslags- og stemmerett på årsmøtet i din lokalforening
+    - listitem: Får du mulighet til å ha tillitsverv.
+  - heading "Med din hjelp kan vi gjøre mer for flere" [level=2]
+  - 'figure "Øyvind er frivillig i Røde Kors og flyktningguide for Daniel. Foto: Katrine Lunke"':
+    - img "En frivillig fra Røde Kors og flyktningguide"
+    - text: "Øyvind er frivillig i Røde Kors og flyktningguide for Daniel. Foto: Katrine Lunke"
+  - paragraph: Selv om våre frivillige stiller opp, koster det penger å drive de ulike aktivitetene. Vi trenger for eksempel utstyr til hjelpekorpset, lokaler til sosiale møteplasser, materiell til norskkurs og PC til leksehjelpere. Derfor er det økonomiske bidraget fra medlemmer som deg så viktig. Takk for at du støtter din lokalforening. Sammen kan vi gjøre mer for menneskene i området der du bor.
+  - heading "Hvilke aktiviteter bidrar du til lokalt?" [level=2]
+  - paragraph: Våre aktiviteter og tilbud varierer noe fra sted til sted i landet, og er basert på behovet i ditt nærmiljø og størrelsen på din lokalforening. Hjelpekorpset og besøkstjenesten er eksempler på to aktiviteter vi har over store deler av landet, mens Fellesverket, våre aktivitetshus for ungdom, tilbys i storbyene.
+  - 'figure "Mange eldre og yngre ønsker å være mer sammen med andre mennesker. Det betyr mye at en besøksvenn kommer for å prate over en kaffekopp, gå turer og gjøre andre sosiale aktiviteter sammen. Foto: Røde Kors"':
+    - img "Frivillig i samtale under sosiale aktiviteter"
+    - text: "Mange eldre og yngre ønsker å være mer sammen med andre mennesker. Det betyr mye at en besøksvenn kommer for å prate over en kaffekopp, gå turer og gjøre andre sosiale aktiviteter sammen. Foto: Røde Kors"
+  - paragraph:
+    - link "Les mer om hva din lokalforening gjør her.":
+      - /url: /lokalforeninger/
+  - heading "Spørsmål og svar om medlemskap" [level=2]
+  - button "Hva er forskjellen på å være medlem, frivillig og fast giver? +"
+  - button "Fornyes medlemskontingenten automatisk? +"
+  - button "Hvordan kan jeg betale medlemskontingenten? +"
+  - button "Kan jeg være medlem i flere lokalforeninger? +"
+  - button "Gjelder medlemskapet for et kalenderår eller fra dato til dato? +"
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

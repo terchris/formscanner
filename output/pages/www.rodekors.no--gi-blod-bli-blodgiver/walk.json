@@ -1,0 +1,386 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"REGISTRER DEG SOM BLODGIVER! (a link to https://www.rodekors.no/gi-blod/bli-blodgiver/registrering/, not followed)\", a final submit",
+    "step": 11
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 3,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 4,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 5,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 6,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 7,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 8,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 9,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 10,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 11,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "1",
+        "required": true,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Veier du 50 kg eller mer?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "2",
+        "required": true,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Er du mellom 18 og 60 år?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "3",
+        "required": true,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 3,
+        "condition": null,
+        "disagreements": [],
+        "label": "Har du norsk personnummer og legitimasjon?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "4",
+        "required": true,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 4,
+        "condition": null,
+        "disagreements": [],
+        "label": "Behersker du norsk språk muntlig og skriftlig?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "5",
+        "required": true,
+        "choices": [
+          {
+            "value": "Nei",
+            "label": "Nei"
+          },
+          {
+            "value": "Ja",
+            "label": "Ja"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 5,
+        "condition": null,
+        "disagreements": [],
+        "label": "Er du i risikogruppe for HIV, hepatitt eller andre sykdommer som kan overføres med blod?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "6",
+        "required": true,
+        "choices": [
+          {
+            "value": "Nei",
+            "label": "Nei"
+          },
+          {
+            "value": "Ja",
+            "label": "Ja"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 6,
+        "condition": null,
+        "disagreements": [],
+        "label": "Har du noen gang hatt alvorlig allergisk reaksjon som har resultert i legebesøk eller sykehusinnleggelse?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "7",
+        "required": true,
+        "choices": [
+          {
+            "value": "Nei",
+            "label": "Nei"
+          },
+          {
+            "value": "Ja",
+            "label": "Ja"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 7,
+        "condition": null,
+        "disagreements": [],
+        "label": "Har du en kronisk sykdom?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "8",
+        "required": true,
+        "choices": [
+          {
+            "value": "Nei",
+            "label": "Nei"
+          },
+          {
+            "value": "Ja",
+            "label": "Ja"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 8,
+        "condition": null,
+        "disagreements": [],
+        "label": "Har du hatt kreft?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "9",
+        "required": true,
+        "choices": [
+          {
+            "value": "Nei",
+            "label": "Nei"
+          },
+          {
+            "value": "Ja",
+            "label": "Ja"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 9,
+        "condition": null,
+        "disagreements": [],
+        "label": "Har du piercing i slimhinner (nese, tunge, kjønnsdeler)?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "10",
+        "required": true,
+        "choices": [
+          {
+            "value": "Nei",
+            "label": "Nei"
+          },
+          {
+            "value": "Ja\n\n",
+            "label": "Ja"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 10,
+        "condition": null,
+        "disagreements": [],
+        "label": "Har du oppholdt deg i over 5 år tilsammen i Afrika sør for Sahara, eller er født i Amerika sør for USA, eller har en mor født i Amerika sør for USA?",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Veier du 50 kg eller mer?",
+      "value": "Ja"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Er du mellom 18 og 60 år?",
+      "value": "Ja"
+    },
+    {
+      "step": 3,
+      "what": "pressed",
+      "target": "Har du norsk personnummer og legitimasjon?",
+      "value": "Ja"
+    },
+    {
+      "step": 4,
+      "what": "pressed",
+      "target": "Behersker du norsk språk muntlig og skriftlig?",
+      "value": "Ja"
+    },
+    {
+      "step": 5,
+      "what": "pressed",
+      "target": "Er du i risikogruppe for HIV, hepatitt eller andre sykdommer som kan overføres med blod?",
+      "value": "Nei"
+    },
+    {
+      "step": 6,
+      "what": "pressed",
+      "target": "Har du noen gang hatt alvorlig allergisk reaksjon som har resultert i legebesøk eller sykehusinnleggelse?",
+      "value": "Nei"
+    },
+    {
+      "step": 7,
+      "what": "pressed",
+      "target": "Har du en kronisk sykdom?",
+      "value": "Nei"
+    },
+    {
+      "step": 8,
+      "what": "pressed",
+      "target": "Har du hatt kreft?",
+      "value": "Nei"
+    },
+    {
+      "step": 9,
+      "what": "pressed",
+      "target": "Har du piercing i slimhinner (nese, tunge, kjønnsdeler)?",
+      "value": "Nei"
+    },
+    {
+      "step": 10,
+      "what": "pressed",
+      "target": "Har du oppholdt deg i over 5 år tilsammen i Afrika sør for Sahara, eller er født i Amerika sør for USA, eller har en mor født i Amerika sør for USA?",
+      "value": "Nei"
+    }
+  ],
+  "notes": []
+}

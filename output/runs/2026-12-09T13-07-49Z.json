@@ -1,0 +1,396 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T13:07:49.383Z",
+  "finished": "2026-12-09T13:09:25.232Z",
+  "forms": [
+    {
+      "key": "rodekors.service-now.com--ffa--22d4c55f",
+      "formUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+      "at": "2026-12-09T13:07:49.471Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+      "platform": "servicenow",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://rodekors.service-now.com/ffa",
+          "controls": 96
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html"
+      ],
+      "scrubbed": {
+        "tokens": 8,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/widget/65b15f181b23f410a78ca75ee54bcb73",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "unsure",
+          "detail": "the step did not move on, and there was nothing left to fill",
+          "step": 1
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i det lokale hjelpeapparat"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Frivillig i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Som privatperson"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--stott-arbeidet-testamentariske-gaver",
+      "formUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+      "at": "2026-12-09T13:08:49.024Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+      "platform": "episerver-forms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+          "controls": 18
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        },
+        {
+          "url": "https://www.youtube.com/embed/WnKAtZnaNP4",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html"
+      ],
+      "scrubbed": {
+        "tokens": 2,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://t.lawly.io/matomo.php",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://www.youtube.com/youtubei/v1/log_event",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Send\", a final submit",
+          "step": 1
+        },
+        "actions": [],
+        "notes": []
+      },
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--bli-medlem",
+      "formUrl": "https://www.rodekors.no/bli-medlem/",
+      "at": "2026-12-09T13:09:01.398Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/bli-medlem/",
+      "platform": "rodekors-script",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/bli-medlem/",
+          "controls": 9
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-1.html",
+        "walk-2.html"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "unsure",
+          "detail": "the step shows no form controls and no way on",
+          "step": 2
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "/^Meg selv$/i"
+          }
+        ],
+        "notes": [
+          "not opened: the other \"who is it for\" choices (a second branch needs a second visit; one visit per run)"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "key": "rodekors.webinargeek.com--forstehjelpskurs",
+      "formUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "at": "2026-12-09T13:09:16.049Z",
+      "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "platform": "webinargeek",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://rodekors.webinargeek.com/forstehjelpskurs",
+          "controls": 1
+        }
+      ],
+      "shadowRoots": 2,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-1.html",
+        "walk-2.html"
+      ],
+      "scrubbed": {
+        "tokens": 2,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://o4507763401424896.ingest.de.sentry.io/api/4507782132531280/envelope/",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "complete",
+        "stoppedAt": null,
+        "actions": [
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Fortsett registreringen"
+          },
+          {
+            "step": 1,
+            "what": "typed",
+            "target": "E-post",
+            "value": "formscanner-test@example.invalid"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Fortsett registreringen"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

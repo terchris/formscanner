@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "key": "pub.dialogapi.no--s-mji0mty6yji3mgy5otktnzk4my00ywuwlwewzdktnti2zge1yme0zgyz",
+  "formUrl": "https://pub.dialogapi.no/s/MjI0MTY6YjI3MGY5OTktNzk4My00YWUwLWEwZDktNTI2ZGE1YmE0ZGYz",
+  "rows": [
+    21,
+    30
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/forstehjelp/tema/nyhetsbrev-forstehjelp/"
+  ],
+  "platform": "dialogapi",
+  "platformFormId": null,
+  "title": "Påmelding til Førstehjelpsinfo",
+  "read": {
+    "at": "2026-12-09T20:50:24.527Z",
+    "finalUrl": "https://pub.dialogapi.no/s/MjI0MTY6YjI3MGY5OTktNzk4My00YWUwLWEwZDktNTI2ZGE1YmE0ZGYz",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Registrer\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "e_postadresse",
+      "formId": "subscriber_emails_attributes[][email]",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-postadresse *",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn *",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "lastname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn *",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnummer",
+      "formId": "zip",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Postnummer",
+      "type": "postcode",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "ja_jeg_onsker_a_motta_informasjon_pa_e_post",
+      "formId": "custom_fields[SAMTYKKEEPOST]",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Ja, jeg ønsker å motta informasjon på e-post",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

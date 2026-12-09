@@ -1,0 +1,39 @@
+### frame https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0
+- img "Nyhetsbrevbanner"
+- heading "Vi vil gjerne holde deg oppdatert" [level=2]
+- paragraph: Vi vil gjerne sende deg markedsføring og nyttig informasjon om bruk og gjenbruk av klær, om tøyinnsamlingen vår og om arbeidet til Røde Kors.
+- paragraph: Legger du inn kontaktinformasjon i skjemaet under sender vi deg slik informasjon fire til seks ganger i året. For at du skal få nyhetsbrevet trenger vi ditt samtykke. Samtykket gir du ved å hake av i boksen lenger ned på siden.
+- paragraph:
+  - text: "Slik behandler vi dine personopplysninger:"
+  - link "https://www.rodekors.no/tekstil-personvern.":
+    - /url: https://www.rodekors.no/tekstil-personvern
+- text: Fornavn*
+- textbox "Fornavn*":
+  - /placeholder: ""
+- text: Etternavn*
+- textbox "Etternavn*":
+  - /placeholder: ""
+- text: E-post*
+- textbox "E-post*":
+  - /placeholder: ""
+- paragraph:
+  - text: Jeg samtykker til at Røde Kors Tøy og tekstil AS bruker min e-postadresse til å sende meg nyhetsbrev med markedsføring og informasjon om bruk og gjenbruk av klær, om tøyinnsamling og om arbeidet til Røde Kors. Jeg samtykker også til at Røde Kors Tøy og tekstil AS behandler personopplysningene mine i tråd med
+  - link "personvernerklæringen":
+    - /url: https://www.rodekors.no/tekstil-personvern
+  - text: .
+- list:
+  - listitem:
+    - checkbox "Jeg godtar å motta markedsføring og informasjon fra Røde Kors Tøy og tekstil AS, og samtykker til at selskapet kan lagre og behandle mine personopplysninger.*"
+    - paragraph: Jeg godtar å motta markedsføring og informasjon fra Røde Kors Tøy og tekstil AS, og samtykker til at selskapet kan lagre og behandle mine personopplysninger.
+    - text: "*"
+- paragraph:
+  - text: Du kan enkelt trekke tilbake samtykket i nyhetsbrevet du mottar, eller ved å sende en
+  - link "e-post":
+    - /url: mailto:tekstil@redcross.no
+  - text: .
+- paragraph: ♻♻♻
+- button "Send"
+### frame nullblank
+
+### frame nullblank
+

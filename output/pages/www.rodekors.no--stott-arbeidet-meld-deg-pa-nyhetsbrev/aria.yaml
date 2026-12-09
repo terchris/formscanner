@@ -1,0 +1,183 @@
+### frame https://www.rodekors.no/stott-arbeidet/meld-deg-pa-nyhetsbrev/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Støtt arbeidet vårt!"':
+      - /url: /stott-arbeidet/
+  - heading "Takk for at du vil engasjere deg!" [level=1]
+  - paragraph: Få månedlige oppdateringer om Røde Kors direkte til deg.
+  - heading "Motta informasjon" [level=2]
+  - paragraph: Felt med * må fylles inn.
+  - text: Fornavn*
+  - textbox "Fornavn*"
+  - text: Etternavn *
+  - textbox "Etternavn *"
+  - text: Telefon*
+  - spinbutton "Telefon*"
+  - text: E-post *
+  - textbox "E-post *"
+  - paragraph:
+    - subscript:
+      - text: Jeg har lest
+      - link "personvernerklæringen":
+        - /url: /om/personvern/
+      - text: og samtykker til at Røde Kors behandler mine opplysninger.
+  - group:
+    - radio "Ja takk, jeg vil motta informasjon på e-post og sms."
+    - text: Ja takk, jeg vil motta informasjon på e-post og sms.
+  - button "Send"
+  - paragraph: "Hva du kan forvente å motta:"
+  - list:
+    - listitem: Inspirerende historier og nyttige råd
+    - listitem: Oppdateringer om vårt arbeid og hvordan du kan bidra
+    - listitem: Informasjon om kommende kampanjer og arrangementer
+  - paragraph: Du kan når som helst melde deg av.
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

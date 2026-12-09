@@ -1,0 +1,151 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "a request that looks like a submission was stopped: POST https://fundy.cloud/core/api/v1/payment/process",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "frequency",
+        "required": true,
+        "choices": [
+          {
+            "value": "single",
+            "label": "Engangsbeløp"
+          },
+          {
+            "value": "recurring",
+            "label": "Hver måned"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Engangsbeløp",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "_amount_single",
+        "required": false,
+        "choices": [
+          {
+            "value": "200",
+            "label": "200 kr"
+          },
+          {
+            "value": "300",
+            "label": "300 kr"
+          },
+          {
+            "value": "500",
+            "label": "500 kr"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Velg ønsket beløp",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "_amount_custom",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": "[0-9]*",
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Valgfritt beløp",
+        "type": "amount",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "_amount_recurring",
+        "required": false,
+        "choices": [
+          {
+            "value": "200",
+            "label": "200 kr"
+          },
+          {
+            "value": "300",
+            "label": "300 kr"
+          },
+          {
+            "value": "500",
+            "label": "500 kr"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": {
+          "text": "Engangsbeløp = Hver måned",
+          "dependsOn": null,
+          "values": [
+            "Hver måned"
+          ]
+        },
+        "disagreements": [],
+        "label": "Velg ønsket beløp",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "opened",
+      "target": "/^Gi med Vipps$/i"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "[Gi med AvtaleGiro] Engangsbeløp",
+      "value": "Engangsbeløp"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "[Gi med AvtaleGiro] Engangsbeløp",
+      "value": "Hver måned"
+    }
+  ],
+  "notes": [
+    "the opener \"/^Gi med AvtaleGiro$/i\" was not on the page",
+    "branch Gi med AvtaleGiro: stopped at step 1 (final-submit): the step's way on is \"Gi med Vipps\", a final submit"
+  ]
+}

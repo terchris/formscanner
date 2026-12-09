@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "key": "rodekors.webinargeek.com--psykososialt-forstehjelpskurs-1-time",
+  "formUrl": "https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time",
+  "rows": [
+    28
+  ],
+  "linkedFrom": [],
+  "platform": "webinargeek",
+  "platformFormId": null,
+  "title": "Psykososialt førstehjelpskurs - 1 time",
+  "read": {
+    "at": "2026-12-09T20:51:28.917Z",
+    "finalUrl": "https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time",
+    "httpStatus": 200,
+    "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "unsure",
+        "detail": "the step did not move on, and there was nothing left to fill",
+        "step": 3
+      }
+    },
+    "typedTestValues": true
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 3,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "tilgjengelige_er",
+      "formId": null,
+      "required": false,
+      "choices": [
+        {
+          "value": null,
+          "label": "torsdag 10 desember 2026 - 20.00 CET"
+        },
+        {
+          "value": null,
+          "label": "fredag 11 desember 2026 - 13.00 CET"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Tilgjengelige datoer",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "email",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn*",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "surname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn*",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "telefon_valgfritt",
+      "formId": "phone",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefon (valgfritt)",
+      "type": "tel",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "velg_en",
+      "formId": "episode605581",
+      "required": false,
+      "choices": [
+        {
+          "value": "7026179",
+          "label": "torsdag 10 desember 2026 - 20.00 CET"
+        },
+        {
+          "value": "7026194",
+          "label": "fredag 11 desember 2026 - 13.00 CET"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": null,
+      "disagreements": [],
+      "label": "Velg en dato",
+      "type": "select",
+      "seenBy": [
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": [
+    {
+      "what": "step 3 and after",
+      "reason": "the walk stopped: unsure: the step did not move on, and there was nothing left to fill"
+    },
+    {
+      "what": "the rest of the walk",
+      "reason": "Step 3 is a choice of date drawn as unnamed custom radios; after a date is chosen, *Neste* does not move. The other two courses, built alike, go through to *Bekreft registrering*."
+    }
+  ]
+}

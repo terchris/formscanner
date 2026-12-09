@@ -1,0 +1,292 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T12:13:26.608Z",
+  "finished": "2026-12-09T12:14:39.002Z",
+  "forms": [
+    {
+      "key": "forms.office.com--pages-responsepage.aspx--42ac3fb7",
+      "formUrl": "https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "at": "2026-12-09T12:13:28.623Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [
+        "https://forms.office.com/Pages/ResponsePage.aspx"
+      ],
+      "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u')"
+      },
+      "files": [
+        "raw.html"
+      ],
+      "scrubbed": {
+        "tokens": 3,
+        "nonces": 15
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": [
+        "page.evaluate: ReferenceError: __name is not defined"
+      ]
+    },
+    {
+      "key": "www.rodekors.no--stott-arbeidet-testamentariske-gaver",
+      "formUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+      "at": "2026-12-09T12:13:42.109Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+      "platform": "episerver-forms",
+      "followedLink": null,
+      "frames": [],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html"
+      ],
+      "scrubbed": {
+        "tokens": 1,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://t.lawly.io/matomo.php",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://www.youtube.com/youtubei/v1/log_event",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": [
+        "page.evaluate: ReferenceError: __name is not defined"
+      ]
+    },
+    {
+      "key": "www.rodekors.no--stott-arbeidet-rode-kors-giver",
+      "formUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+      "at": "2026-12-09T12:13:54.575Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+      "platform": "rodekors-script",
+      "followedLink": null,
+      "frames": [],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": [
+        "page.evaluate: ReferenceError: __name is not defined"
+      ]
+    },
+    {
+      "key": "139679522.hs-sites-eu1.com--pamelding-nyhetsbrev-0",
+      "formUrl": "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0",
+      "at": "2026-12-09T12:14:06.329Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0",
+      "platform": "hubspot",
+      "followedLink": null,
+      "frames": [],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms-eu1.hsforms.com/embed/v3/form/139679522/26e90439-54d1-4356-a067-f8f2a69cc016/json"
+      },
+      "files": [
+        "raw.html"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0
+      },
+      "requestsNotGet": [],
+      "errors": [
+        "page.evaluate: ReferenceError: __name is not defined"
+      ]
+    },
+    {
+      "key": "folkerett.typeform.com--nyhetsbrev",
+      "formUrl": "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no",
+      "at": "2026-12-09T12:14:19.082Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no",
+      "platform": "typeform",
+      "followedLink": null,
+      "frames": [],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "page-data",
+        "url": "https://folkerett.typeform.com/nyhetsbrev"
+      },
+      "files": [
+        "raw.html"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://folkerett.typeform.com/forms/zLj5JJgU/insights/performance/view-form-open",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://tracking.typeform.com/v1/track",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://tracking.typeform.com/v1/track",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://tracking.typeform.com/v1/track",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://tracking.typeform.com/v1/track",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://tracking.typeform.com/v1/track",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": [
+        "page.evaluate: ReferenceError: __name is not defined"
+      ]
+    },
+    {
+      "key": "rodekors.service-now.com--varsle",
+      "formUrl": "https://rodekors.service-now.com/varsle",
+      "at": "2026-12-09T12:14:32.184Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.service-now.com/varsle?id=kb_article_with_cat_item&sys_id=64e33f501b0c4d10a78ca75ee54bcb36&className=yellow-card",
+      "platform": "servicenow",
+      "followedLink": "the link under \"I want to report non-compliance at the Norwegian Red Cross\"",
+      "frames": [],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html"
+      ],
+      "scrubbed": {
+        "tokens": 4,
+        "nonces": 0
+      },
+      "requestsNotGet": [],
+      "errors": [
+        "page.evaluate: ReferenceError: __name is not defined"
+      ]
+    }
+  ]
+}

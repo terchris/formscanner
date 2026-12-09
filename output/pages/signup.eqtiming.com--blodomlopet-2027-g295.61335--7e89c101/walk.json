@@ -1,0 +1,41 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "unsure",
+    "detail": "the step shows no form controls and no way on",
+    "step": 2
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [],
+    "hiddenFields": [],
+    "notes": [
+      "not opened: \"Meld på\" for the four other classes (not walked)",
+      "the opener \"/Handlekurv/i\" was not on the page"
+    ]
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "opened",
+      "target": "/^Meld på$/i"
+    }
+  ],
+  "notes": [
+    "not opened: \"Meld på\" for the four other classes (not walked)",
+    "the opener \"/Handlekurv/i\" was not on the page"
+  ]
+}

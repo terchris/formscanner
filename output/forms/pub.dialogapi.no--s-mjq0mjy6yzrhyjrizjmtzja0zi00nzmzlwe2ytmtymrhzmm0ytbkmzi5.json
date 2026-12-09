@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "key": "pub.dialogapi.no--s-mjq0mjy6yzrhyjrizjmtzja0zi00nzmzlwe2ytmtymrhzmm0ytbkmzi5",
+  "formUrl": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU3Iw7GH4mgYs_iUl5znQ_aem_tzQ0_QwTX9tqwn6zMwWf2A",
+  "rows": [
+    24
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/lokalforeninger/hordaland/om/ukeposten/"
+  ],
+  "platform": "dialogapi",
+  "platformFormId": null,
+  "title": "Påmelding til Ukeposten fra Hordaland Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:50:51.624Z",
+    "finalUrl": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU3Iw7GH4mgYs_iUl5znQ_aem_tzQ0_QwTX9tqwn6zMwWf2A",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Registrer\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "e_postadresse",
+      "formId": "subscriber_emails_attributes[][email]",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-postadresse *",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "mobil",
+      "formId": "subscriber_phones_attributes[][phone]",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[0-9]",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Mobil",
+      "type": "number",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "lastname",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

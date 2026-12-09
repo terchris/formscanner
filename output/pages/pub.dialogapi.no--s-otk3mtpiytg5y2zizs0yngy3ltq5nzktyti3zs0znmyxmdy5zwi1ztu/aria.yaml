@@ -1,0 +1,26 @@
+### frame https://pub.dialogapi.no/s/OTk3MTpiYTg5Y2ZiZS0yNGY3LTQ5NzktYTI3ZS0zNmYxMDY5ZWI1ZTU
+- main:
+  - heading "Velkommen til Status!" [level=1]
+  - text: Registrer deg her og motta vårt nyhetsbrev Fornavn
+  - textbox "Fornavn"
+  - text: E-postadresse *
+  - textbox "E-postadresse *"
+  - checkbox "Ja jeg ønsker å motta informasjon på e-post"
+  - text: Ja jeg ønsker å motta informasjon på e-post Se vår personvernerklæring her
+  - button "Registrer"
+### frame https://www.recaptcha.net/recaptcha/api2/anchor
+- text: beskyttet av
+- strong: reCAPTCHA
+### frame nullblank
+
+### frame nullblank
+
+### frame https://www.recaptcha.net/recaptcha/api2/bframe
+- dialog:
+  - text: Velg alle bilder som viser
+  - strong: biler
+  - text: Klikk på Bekreft når det ikke er noen igjen
+  - button "Få en ny utfordring"
+  - button "Få en lydutfordring"
+  - button "Hjelp"
+  - button "Bekreft"

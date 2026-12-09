@@ -1,0 +1,288 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"(a submit button with no text)\", a final submit",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "search-input-home",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Søk her..",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_firstname",
+        "required": true,
+        "choices": null,
+        "maxLength": 100,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Fornavn",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_lastname",
+        "required": true,
+        "choices": null,
+        "maxLength": 100,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Etternavn",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_phonenumber",
+        "required": true,
+        "choices": null,
+        "maxLength": 100,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Telefonnummer",
+        "type": "tel",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$emailaddress",
+        "required": true,
+        "choices": null,
+        "maxLength": 100,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "E-post",
+        "type": "email",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$title",
+        "required": true,
+        "choices": null,
+        "maxLength": 200,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Sakstittel",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_domainroute",
+        "required": true,
+        "choices": [
+          {
+            "value": "",
+            "label": "Velg"
+          },
+          {
+            "value": "875880000",
+            "label": "Medlemskap og giveravtale"
+          },
+          {
+            "value": "875880001",
+            "label": "Donasjoner, betaling og skattefradrag"
+          },
+          {
+            "value": "875880002",
+            "label": "Digitale tjenester for frivillige"
+          },
+          {
+            "value": "875880003",
+            "label": "Andre spørsmål for deg som frivillig"
+          },
+          {
+            "value": "875880004",
+            "label": "Innspill og behov til frivilligtjenester"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Hva gjelder henvendelsen din?",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$description",
+        "required": true,
+        "choices": null,
+        "maxLength": 2000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Beskrivelse",
+        "type": "textarea",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "LEGG VED EN FIL",
+        "type": "file",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_digitalsolution",
+        "required": false,
+        "choices": [
+          {
+            "value": "",
+            "label": "Velg"
+          },
+          {
+            "value": "875880000",
+            "label": "Læringsplattformen"
+          },
+          {
+            "value": "875880001",
+            "label": "Mitt Røde Kors"
+          },
+          {
+            "value": "875880002",
+            "label": "Frivilligadministrasjon"
+          },
+          {
+            "value": "875880003",
+            "label": "Felles ressursregister"
+          },
+          {
+            "value": "875880004",
+            "label": "Felles aksjonstøtteverktøy"
+          },
+          {
+            "value": "875880005",
+            "label": "SAR-rapportsystemet"
+          },
+          {
+            "value": "875880006",
+            "label": "KOVA"
+          },
+          {
+            "value": "875880007",
+            "label": "CIM"
+          },
+          {
+            "value": "875880008",
+            "label": "Annet"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": {
+          "text": "Hva gjelder henvendelsen din? = Innspill og behov til frivilligtjenester",
+          "dependsOn": null,
+          "values": [
+            "Innspill og behov til frivilligtjenester"
+          ]
+        },
+        "disagreements": [],
+        "label": "Frivilligtjeneste",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva gjelder henvendelsen din?",
+      "value": "Medlemskap og giveravtale"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva gjelder henvendelsen din?",
+      "value": "Donasjoner, betaling og skattefradrag"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva gjelder henvendelsen din?",
+      "value": "Digitale tjenester for frivillige"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva gjelder henvendelsen din?",
+      "value": "Andre spørsmål for deg som frivillig"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "Hva gjelder henvendelsen din?",
+      "value": "Innspill og behov til frivilligtjenester"
+    }
+  ],
+  "notes": []
+}

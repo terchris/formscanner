@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--stott-arbeidet-toy-og-tekstiler-hent-hjemme",
+  "formUrl": "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/",
+  "rows": [
+    20
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/"
+  ],
+  "platform": "rodekors-script",
+  "platformFormId": null,
+  "title": "Vi henter gjerne kl&#230;rne du ikke bruker - Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:50:11.251Z",
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Fortsett med\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "adresse",
+      "formId": "react-select-:R6d6:-input",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Adresse",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "felt",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "select",
+      "seenBy": [
+        "snapshot"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "fid",
+      "value": "21417",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "address",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

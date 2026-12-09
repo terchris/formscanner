@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "key": "rodekors.service-now.com--varsle",
+  "formUrl": "https://rodekors.service-now.com/varsle",
+  "rows": [
+    34
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/kontakt/varsling/"
+  ],
+  "platform": "servicenow",
+  "platformFormId": null,
+  "title": "Varsling - Varsling",
+  "read": {
+    "at": "2026-12-09T20:54:12.682Z",
+    "finalUrl": "https://rodekors.service-now.com/varsle?id=kb_article_with_cat_item&sys_id=64e33f501b0c4d10a78ca75ee54bcb36&className=yellow-card",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Report incident\", a final submit",
+        "step": 2
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "which_role_do_you_have",
+      "formId": "rolle",
+      "required": true,
+      "choices": [
+        {
+          "value": "string:ansatt",
+          "label": "Red Cross employee"
+        },
+        {
+          "value": "string:delegat",
+          "label": "Red Cross delegate"
+        },
+        {
+          "value": "string:frivillig",
+          "label": "Red Cross voluenteer"
+        },
+        {
+          "value": "string:publikum",
+          "label": "Public"
+        },
+        {
+          "value": "string:tillitsvalgt",
+          "label": "Red Cross elected representative"
+        },
+        {
+          "value": "string:tillitsvalgt_fagforening",
+          "label": "Red Cross elected union representative"
+        },
+        {
+          "value": "string:verneombud",
+          "label": "Safety representative"
+        },
+        {
+          "value": "string:samarbeidspartner",
+          "label": "Collaborating partner"
+        },
+        {
+          "value": "string:andre",
+          "label": "Others"
+        },
+        {
+          "value": "string:anonym",
+          "label": "Wish to be anonymous"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Which role do you have?",
+      "type": "select",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "what_kind_of_reprehensible_condition_are_you_war",
+      "formId": "type_kritikkverdig_forhold",
+      "required": true,
+      "choices": [
+        {
+          "value": "string:fare_liv_helse",
+          "label": "Danger to life or health"
+        },
+        {
+          "value": "string:klima_miljo",
+          "label": "Danger to climate and environment"
+        },
+        {
+          "value": "string:korrupsjon",
+          "label": "Corruption or other financial crime"
+        },
+        {
+          "value": "string:mobbing_trakassering",
+          "label": "Harassment and Bullying"
+        },
+        {
+          "value": "string:seksuell_trakassering",
+          "label": "Sexual harrasment or abuse"
+        },
+        {
+          "value": "string:myndighetsmisbruk",
+          "label": "Abuse of authority"
+        },
+        {
+          "value": "string:uforsvarlig_miljo_kultur",
+          "label": "Negative organizational culture"
+        },
+        {
+          "value": "string:personopplysningssikkerhet",
+          "label": "Breach of personal data protection"
+        },
+        {
+          "value": "string:annet",
+          "label": "Other"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "What kind of reprehensible condition are you warning about?",
+      "type": "select",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "when_did_the_incident_take_place",
+      "formId": "sp_formfield_",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "* When did the incident take place?",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "where_did_the_incident_take_place",
+      "formId": "sted_for_hendelse",
+      "required": true,
+      "choices": [
+        {
+          "value": "string:nasjonalkontor",
+          "label": "National office in Oslo"
+        },
+        {
+          "value": "string:distrikt",
+          "label": "District"
+        },
+        {
+          "value": "string:lokalforening",
+          "label": "Local organization"
+        },
+        {
+          "value": "string:annet",
+          "label": "Other"
+        },
+        {
+          "value": "string:land",
+          "label": "Country"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Where did the incident take place?",
+      "type": "select",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "description_of_the_reprehensible_condition",
+      "formId": "description",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Description of the reprehensible condition",
+      "type": "textarea",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "no",
+      "formId": "har_saken_blitt_politianmeldt",
+      "required": true,
+      "choices": [
+        {
+          "value": "0",
+          "label": "No"
+        },
+        {
+          "value": "1",
+          "label": "Yes"
+        },
+        {
+          "value": "2",
+          "label": "Don't know"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "No",
+      "type": "radio",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "upload",
+      "formId": "fileToUpload",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Upload...",
+      "type": "file",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "don_t_know",
+      "formId": "burde_saken_politianmeldes",
+      "required": true,
+      "choices": [
+        {
+          "value": "2",
+          "label": "Don't know"
+        },
+        {
+          "value": "1",
+          "label": "Yes"
+        },
+        {
+          "value": "0",
+          "label": "No"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "No = No",
+        "dependsOn": null,
+        "values": [
+          "No"
+        ]
+      },
+      "disagreements": [],
+      "label": "Don't know",
+      "type": "radio",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "who_reported_it_to_the_police",
+      "formId": "hvem_har_politianmeldt",
+      "required": true,
+      "choices": [
+        {
+          "value": "string:rode_kors",
+          "label": "Red Cross"
+        },
+        {
+          "value": "string:andre",
+          "label": "Other"
+        },
+        {
+          "value": "string:part",
+          "label": "Part"
+        },
+        {
+          "value": "string:vitne",
+          "label": "Witness"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "No = Yes",
+        "dependsOn": null,
+        "values": [
+          "Yes"
+        ]
+      },
+      "disagreements": [],
+      "label": "Who reported it to the police?",
+      "type": "select",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "name",
+      "formId": "varslers_navn",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Which role do you have? = Red Cross employee",
+        "dependsOn": null,
+        "values": [
+          "Red Cross employee"
+        ]
+      },
+      "disagreements": [],
+      "label": "Name",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "mobil",
+      "formId": "varslers_tlf",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[0-9]{8}",
+      "step": 2,
+      "condition": {
+        "text": "Which role do you have? = Red Cross employee",
+        "dependsOn": null,
+        "values": [
+          "Red Cross employee"
+        ]
+      },
+      "disagreements": [],
+      "label": "Mobil",
+      "type": "tel",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "email",
+      "formId": "varslers_epost",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Which role do you have? = Red Cross employee",
+        "dependsOn": null,
+        "values": [
+          "Red Cross employee"
+        ]
+      },
+      "disagreements": [],
+      "label": "Email",
+      "type": "email",
+      "seenBy": [
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

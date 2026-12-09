@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--stott-arbeidet-for-bedrifter",
+  "formUrl": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/",
+  "rows": [
+    15
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/for-bedrifter/"
+  ],
+  "platform": "rodekors-script",
+  "platformFormId": null,
+  "title": "Bedrift - Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:48:47.755Z",
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 2
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "felt_50_000_kr",
+      "formId": "amount",
+      "required": false,
+      "choices": [
+        {
+          "value": "50000",
+          "label": "50 000 kr"
+        },
+        {
+          "value": "100000",
+          "label": "100 000 kr"
+        },
+        {
+          "value": "150000",
+          "label": "150 000 kr"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "50 000 kr",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "eller_skriv_inn_belop_minimum_1_000_kroner",
+      "formId": null,
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[0-9]*",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Eller skriv inn beløp (minimum 1 000 kroner)",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "navn_pa_bedriften",
+      "formId": "company-name",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Navn på bedriften*",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "fakturaadresse_postnummer",
+      "formId": "address",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fakturaadresse* Postnummer*",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "postalcode",
+      "formId": "postalCode",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "number",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "organisasjonsnummer",
+      "formId": "org-number",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Organisasjonsnummer*",
+      "type": "number",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn_innsender",
+      "formId": "contact-person-first-name",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn (innsender)*",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn_innsender_stillingstittel_innsender",
+      "formId": "contact-person-last-name",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn (innsender)* Stillingstittel (innsender)*",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "contact_person_job_title",
+      "formId": "contact-person-job-title",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "mobilnummer_8_siffer",
+      "formId": "phone-number",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Mobilnummer (8 siffer)*",
+      "type": "number",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "epost_kommentar",
+      "formId": "email",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Epost* Kommentar",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "maks_antall_tegn_250",
+      "formId": "comment",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Maks antall tegn 250",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "ved_a_huke_av_her_bekrefter_du_a_ha_lest_rode_ko",
+      "formId": "accept-terms",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Ved å huke av her bekrefter du å ha lest Røde Kors' etiske retningslinjer for bedriftsdonasjoner.",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "ja_bedriften_er_kvalifisert_omfattes_ikke_av_eks",
+      "formId": null,
+      "required": false,
+      "choices": [
+        {
+          "value": "ProduktAdferdOK",
+          "label": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene."
+        },
+        {
+          "value": "ProduktAdferdSjekkes",
+          "label": "Usikker, bedriften ønsker en dialog."
+        },
+        {
+          "value": "Diskvalifisert",
+          "label": "Nei, bedriften er ikke kvalifisert, omfattes av eksklusjonskriteriene."
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene.",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "ja_takk_jeg_onsker_a_vite_mer_om_hvordan_min_gav",
+      "formId": "consent-checkbox",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Ja, takk: Jeg ønsker å vite mer om hvordan min gave kan bli brukt og motta nyttig informasjon fra Røde Kors.",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "felt_1_000",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "1 000",
+      "type": "text",
+      "seenBy": [
+        "snapshot"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "fid",
+      "value": "72767",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

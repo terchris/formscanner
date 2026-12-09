@@ -1,0 +1,365 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T14:21:37.301Z",
+  "finished": "2026-12-09T14:23:26.722Z",
+  "forms": [
+    {
+      "key": "www.rodekors.no--stott-arbeidet-rode-kors-giver",
+      "formUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+      "at": "2026-12-09T14:21:37.394Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+      "platform": "rodekors-script",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+          "controls": 13
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 1,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-3.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-3.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 1,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/core/api/v1/payment/process",
+          "stopped": true,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/core/api/v1/payment/process",
+          "stopped": true,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/core/api/v1/payment/process",
+          "stopped": true,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [
+        "branch 2 (Gi med AvtaleGiro): a second load of the page (Q18)"
+      ],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "a request that looks like a submission was stopped: POST https://fundy.cloud/core/api/v1/payment/process",
+          "step": 1
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "/^Gi med Vipps$/i"
+          },
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "[Gi med AvtaleGiro] /^Gi med AvtaleGiro$/i"
+          }
+        ],
+        "notes": [
+          "branch Gi med AvtaleGiro: complete"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--stott-arbeidet-gi-en-gave-nodhjelp-til-sudan",
+      "formUrl": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+      "at": "2026-12-09T14:22:06.463Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+      "platform": "rodekors-script",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+          "controls": 15
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 1,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 1,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/core/api/v1/payment/process",
+          "stopped": true,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/core/api/v1/payment/process",
+          "stopped": true,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/core/api/v1/payment/process",
+          "stopped": true,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [
+        "branch 2 (Gi med AvtaleGiro): a second load of the page (Q18)"
+      ],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "a request that looks like a submission was stopped: POST https://fundy.cloud/core/api/v1/payment/process",
+          "step": 1
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "/^Gi med Vipps$/i"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "[Gi med AvtaleGiro] Engangsbeløp",
+            "value": "Engangsbeløp"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "[Gi med AvtaleGiro] Engangsbeløp",
+            "value": "Hver måned"
+          }
+        ],
+        "notes": [
+          "the opener \"/^Gi med AvtaleGiro$/i\" was not on the page",
+          "branch Gi med AvtaleGiro: complete"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--bli-medlem",
+      "formUrl": "https://www.rodekors.no/bli-medlem/",
+      "at": "2026-12-09T14:23:00.438Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/bli-medlem/",
+      "platform": "rodekors-script",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/bli-medlem/",
+          "controls": 9
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-3.aria.yaml",
+        "walk-4.aria.yaml",
+        "walk-5.aria.yaml",
+        "walk-6.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-3.html",
+        "walk-4.html",
+        "walk-5.html",
+        "walk-6.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [
+        "branch 2 (Meg selv → Ung100 kr): a second load of the page (Q18)"
+      ],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Betal med\nvipps\", a final submit",
+          "step": 3
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "/^Meg selv$/i"
+          },
+          {
+            "step": 2,
+            "what": "opened",
+            "target": "/^Voksen\\s*300 kr$/i"
+          },
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "[Meg selv → Ung100 kr] /^Meg selv$/i"
+          },
+          {
+            "step": 2,
+            "what": "opened",
+            "target": "[Meg selv → Ung100 kr] /^Ung\\b.*100 kr$/i"
+          }
+        ],
+        "notes": [
+          "branch Meg selv → Ung100 kr: stopped at step 3 (final-submit): the step's way on is \"Betal med\nvipps\", a final submit"
+        ]
+      },
+      "errors": []
+    }
+  ]
+}

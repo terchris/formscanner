@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--stott-arbeidet-underskriftskampanje-ferie-barn",
+  "formUrl": "https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/",
+  "rows": [
+    16
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/"
+  ],
+  "platform": "rodekors-script",
+  "platformFormId": null,
+  "title": "Ingen barn skal grue seg til ferien - Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:49:14.240Z",
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Signer her\", a final submit",
+        "step": 2
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": false,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "lastname",
+      "required": true,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "emailaddress1",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[^@\\s\\\\\"<>\\)\\(\\[\\]:;,.]+(([.]{1}[^@\\s\\\\\"<>\\)\\(\\[\\]:;,.]+)+?|)@([^@\\s\\\\\"<>\\)\\(\\[\\]\\+:;,\\.\\-]+(((\\.|\\+|-|--)[^@\\s\\\\\"<>\\)\\(\\[\\]+:;,.\\-]+)+?|)([.][^0-9@\\s\\\\\"<>\\)\\(\\[\\]+:;,.\\-]+)+?)",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "mobiltelefon",
+      "formId": "mobilephone",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "(\\+[\\(]?[0-9]{1,4}|[\\(]?00[0-9]{0,2}|[\\(]?011[0-9]?|[\\(]?010[0-9]?)[\\)]?([ \\-\\(\\)]*[0-9][ \\-\\(\\)]*){3,16}",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Mobiltelefon",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_vil_gjerne_ogsa_motta_nyhetsbrev_pa_e_post_o",
+      "formId": "msdynmkt_topicid;channels;optinwhenchecked",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg vil gjerne også motta nyhetsbrev på e-post og sms",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "fid",
+      "value": "85712",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

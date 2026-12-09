@@ -1,0 +1,1926 @@
+{
+  "schemaVersion": 1,
+  "key": "www.mittrodekors.no--innmelding",
+  "formUrl": "https://www.mittrodekors.no/innmelding/",
+  "rows": [
+    2,
+    26
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/bli-frivillig/",
+    "https://www.rodekors.no/lokalforeninger/sogn-og-fjordane/"
+  ],
+  "platform": "mittrodekors",
+  "platformFormId": null,
+  "title": "Innmelding | Mitt Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:41:08.616Z",
+    "finalUrl": "https://www.mittrodekors.no/innmelding/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send inn skjema\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "jeg_bekrefter_herved_a_ha_lest_og_forstatt_taush",
+      "formId": "chkNdaTop",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg bekrefter herved å ha lest og forstått taushetserklæringen for frivillige i Røde Kors. Les taushetserklæringen her",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_bekrefter_herved_a_ha_lest_og_forstatt_etikk",
+      "formId": "chkEthicsTop",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg bekrefter herved å ha lest og forstått etikkerklæringen for frivillige i Røde Kors. Les etikkerklæringen her",
+      "type": "checkbox",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_lastname",
+      "required": true,
+      "choices": null,
+      "maxLength": 50,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "ctl00_contentcontainer_entityformcontrol_07f863e",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_dateofbirth",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "fodsels",
+      "formId": "nrx_dateofbirth_datepicker_description",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fødselsdato",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "nrx_dateofbirth_dob_day",
+      "formId": "nrx_dateofbirth_dob_day",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "number",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "nrx_dateofbirth_dob_month",
+      "formId": "nrx_dateofbirth_dob_month",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "number",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "nrx_dateofbirth_dob_year",
+      "formId": "nrx_dateofbirth_dob_year",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "number",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_email",
+      "required": true,
+      "choices": null,
+      "maxLength": 254,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "mobilnummer",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_phonenumber",
+      "required": true,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Mobilnummer",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "adresse",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_streetaddress",
+      "required": true,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Adresse",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnummer",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_postcode",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Postnummer",
+      "type": "postcode",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "lokalforening",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_localbranch",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velg"
+        },
+        {
+          "value": "b8b9433e-f36b-1410-8386-0075fe1a24d4",
+          "label": "Aalesund Røde Kors"
+        },
+        {
+          "value": "a8d6614d-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Åfjord Røde Kors"
+        },
+        {
+          "value": "7f6f106d-3c4f-ef11-bfe3-000d3adc2e75",
+          "label": "Agder Røde Kors"
+        },
+        {
+          "value": "2b449569-3c4f-ef11-bfe3-0022489c8f4d",
+          "label": "Akershus Røde Kors"
+        },
+        {
+          "value": "04504222-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "ÅL RØDE KORS"
+        },
+        {
+          "value": "6800433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Ålen Røde Kors"
+        },
+        {
+          "value": "47e0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Alta Røde Kors"
+        },
+        {
+          "value": "eaa1d434-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "ÅLVIK RØDE KORS HJELPKORPS"
+        },
+        {
+          "value": "7af5b05a-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Andøy Røde Kors"
+        },
+        {
+          "value": "efde0d54-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Ankenes Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "2781433e-f36b-1410-8652-00bc2d36d957",
+          "label": "Årdal i Sogn Røde Kors Besøksteneste"
+        },
+        {
+          "value": "9bca423e-f36b-1410-861a-0053b4b1a699",
+          "label": "Arendal Røde Kors"
+        },
+        {
+          "value": "ba4c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Arna og Åsane Røde Kors"
+        },
+        {
+          "value": "2801433e-f36b-1410-8724-005ca794f14e",
+          "label": "Asker Røde Kors"
+        },
+        {
+          "value": "3661433e-f36b-1410-867f-00147deeab0b",
+          "label": "Askim og Hobøl Røde Kors"
+        },
+        {
+          "value": "a38bef31-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Askøy Røde Kors"
+        },
+        {
+          "value": "30e4783e-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Askvoll Røde Kors"
+        },
+        {
+          "value": "c54c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Aurland Røde Kors"
+        },
+        {
+          "value": "8245433e-f36b-1410-8aa3-0015803ad118",
+          "label": "Aurskog-Høland Røde Kors"
+        },
+        {
+          "value": "10e0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Austevoll Røde Kors"
+        },
+        {
+          "value": "8400433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Bærum Røde Kors"
+        },
+        {
+          "value": "aea6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Bagn Røde Kors"
+        },
+        {
+          "value": "81d14841-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Balestrand Røde Kors"
+        },
+        {
+          "value": "a45ac558-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Ballangen Røde Kors"
+        },
+        {
+          "value": "8cf5b05a-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Balsfjord Røde Kors Besøkstjeneste"
+        },
+        {
+          "value": "b245433e-f36b-1410-8aa3-0015803ad118",
+          "label": "Balsfjord Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "1dc58428-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Bamble Røde Kors"
+        },
+        {
+          "value": "b51f115f-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Bardu Røde Kors"
+        },
+        {
+          "value": "9090433e-f36b-1410-85f1-004e7625887e",
+          "label": "Båtsfjord Røde Kors"
+        },
+        {
+          "value": "5d04433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Beiarn Røde Kors"
+        },
+        {
+          "value": "24fe423e-f36b-1410-87a2-00ede2b87aeb",
+          "label": "Berg Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "8d01433e-f36b-1410-8154-00057b5b753e",
+          "label": "Bergen Røde Kors"
+        },
+        {
+          "value": "ae7d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Birtavarre Røde Kors"
+        },
+        {
+          "value": "1b1b433e-f36b-1410-819e-00ec7a607c87",
+          "label": "Bø og Sauherad Røde Kors"
+        },
+        {
+          "value": "91ca423e-f36b-1410-861a-0053b4b1a699",
+          "label": "Bø Røde Kors"
+        },
+        {
+          "value": "8d453d5a-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Bodø Røde Kors"
+        },
+        {
+          "value": "9845433e-f36b-1410-8aa3-0015803ad118",
+          "label": "Bokn Røde Kors"
+        },
+        {
+          "value": "87e5423e-f36b-1410-87eb-0003505e2bf6",
+          "label": "Bømlo Røde Kors"
+        },
+        {
+          "value": "9245433e-f36b-1410-8aa3-0015803ad118",
+          "label": "Brandbu Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "7315d645-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Brattvåg Røde Kors"
+        },
+        {
+          "value": "d480433e-f36b-1410-8753-00c915fe9811",
+          "label": "Brønnøysund Røde Kors"
+        },
+        {
+          "value": "6f9d0e13-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Brøttum og Omegn Røde Kors"
+        },
+        {
+          "value": "c2a6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Brumunddal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "b3d1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "Bryne Røde Kors"
+        },
+        {
+          "value": "2d449569-3c4f-ef11-bfe3-0022489c8f4d",
+          "label": "Buskerud Røde Kors"
+        },
+        {
+          "value": "6d46bf69-3c4f-ef11-bfe2-0022489bed2b",
+          "label": "Company accounts data"
+        },
+        {
+          "value": "4101433e-f36b-1410-8724-005ca794f14e",
+          "label": "Dale Røde Kors"
+        },
+        {
+          "value": "4181433e-f36b-1410-8652-00bc2d36d957",
+          "label": "Dønna Røde Kors"
+        },
+        {
+          "value": "7e7d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Dovre Røde Kors Lokalforening"
+        },
+        {
+          "value": "9178433e-f36b-1410-89eb-0041a74fdf78",
+          "label": "Drammen Røde Kors"
+        },
+        {
+          "value": "8201433e-f36b-1410-8154-00057b5b753e",
+          "label": "Drangedal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "c3f4423e-f36b-1410-87f4-005e396e48e1",
+          "label": "Drøbak/Frogn Røde Kors"
+        },
+        {
+          "value": "39fe423e-f36b-1410-87a2-00ede2b87aeb",
+          "label": "Dyrøy Røde Kors"
+        },
+        {
+          "value": "43b5d72c-3e4f-ef11-bfe3-000d3a698c31",
+          "label": "Egersund og Dalane Røde Kors"
+        },
+        {
+          "value": "6115d645-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Eid Røde Kors"
+        },
+        {
+          "value": "7490433e-f36b-1410-85f1-004e7625887e",
+          "label": "Eidfjord Røde Kors"
+        },
+        {
+          "value": "93699344-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Eidsdal Norddal Røde Kors"
+        },
+        {
+          "value": "93db423e-f36b-1410-8b69-005178f33b92",
+          "label": "Eidskog Røde Kors"
+        },
+        {
+          "value": "c9f4423e-f36b-1410-87f4-005e396e48e1",
+          "label": "Eidsvoll og Hurdal Røde Kors"
+        },
+        {
+          "value": "f91a433e-f36b-1410-819e-00ec7a607c87",
+          "label": "Eksingedalen og Modalen Røde Kors"
+        },
+        {
+          "value": "eb142716-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Elverum Røde Kors"
+        },
+        {
+          "value": "cfe5423e-f36b-1410-8e1d-00df0f8f4ac2",
+          "label": "Enebakk Røde Kors"
+        },
+        {
+          "value": "2560fd37-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Etne Røde Kors"
+        },
+        {
+          "value": "0c152716-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Etnedal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "b4a57b6a-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Evje og Hornnes Røde Kors"
+        },
+        {
+          "value": "a5a64b3b-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Fana Røde Kors"
+        },
+        {
+          "value": "83f40cf0-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Fet Røde Kors"
+        },
+        {
+          "value": "4ef1c06b-3c4f-ef11-bfe3-000d3adb84eb",
+          "label": "Finnmark Røde Kors"
+        },
+        {
+          "value": "2efe423e-f36b-1410-87a2-00ede2b87aeb",
+          "label": "Finnsnes og Omegn Røde Kors"
+        },
+        {
+          "value": "f594433e-f36b-1410-857f-000f97192fcf",
+          "label": "Finse Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "61ae433e-f36b-1410-8353-00bf10fe3dae",
+          "label": "Fjaler Røde Kors"
+        },
+        {
+          "value": "b5db423e-f36b-1410-8b69-005178f33b92",
+          "label": "Fjell Røde Kors"
+        },
+        {
+          "value": "2b01433e-f36b-1410-8724-005ca794f14e",
+          "label": "Flå Røde Kors"
+        },
+        {
+          "value": "6b6bad53-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Flatanger Røde Kors"
+        },
+        {
+          "value": "c7a6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Flekkefjord Røde Kors"
+        },
+        {
+          "value": "03e0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Flesberg Røde Kors"
+        },
+        {
+          "value": "82d14841-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Florø Røde Kors"
+        },
+        {
+          "value": "d7e5423e-f36b-1410-8e1d-00df0f8f4ac2",
+          "label": "Folldal og Sollia Røde Kors"
+        },
+        {
+          "value": "9f45433e-f36b-1410-8aa3-0015803ad118",
+          "label": "Førde Røde Kors"
+        },
+        {
+          "value": "3926e7e6-3d4f-ef11-bfe2-000d3ad829f2",
+          "label": "FREDRIKSTAD RØDE KORS"
+        },
+        {
+          "value": "57833c12-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Furnes og Brumunddal Røde Kors"
+        },
+        {
+          "value": "e1a91139-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Fusa Røde Kors"
+        },
+        {
+          "value": "e42fc028-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Fyresdal Røde Kors"
+        },
+        {
+          "value": "ec6f1e3f-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Gaular Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "c1de214c-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Gauldal Røde Kors"
+        },
+        {
+          "value": "8870da18-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Gausdal Røde Kors Forening"
+        },
+        {
+          "value": "5d00433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Geilo Røde Kors"
+        },
+        {
+          "value": "6a5ac558-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Gildeskål Røde Kors"
+        },
+        {
+          "value": "4c61433e-f36b-1410-867f-00147deeab0b",
+          "label": "Gjerpen Røde Kors"
+        },
+        {
+          "value": "8db7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Gjøvik Røde Kors"
+        },
+        {
+          "value": "a83b1b58-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Glomfjord Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "d9055140-3e4f-ef11-bfe3-000d3a698c31",
+          "label": "Gloppen Røde Kors"
+        },
+        {
+          "value": "35bcd120-3e4f-ef11-bfe3-000d3a698c31",
+          "label": "Gol og Hemsedal Røde Kors"
+        },
+        {
+          "value": "4881433e-f36b-1410-8652-00bc2d36d957",
+          "label": "Gratangen Røde Kors"
+        },
+        {
+          "value": "b147dce8-3d4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Gressvik Røde Kors"
+        },
+        {
+          "value": "87fc423e-f36b-1410-88b0-00e862c99728",
+          "label": "Grimstad Røde Kors"
+        },
+        {
+          "value": "6e70da18-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Grindaheim Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "6701433e-f36b-1410-8724-005ca794f14e",
+          "label": "Grong Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "7dea423e-f36b-1410-8f37-00f5eb04e76c",
+          "label": "Gryllefjord Røde Kors"
+        },
+        {
+          "value": "e36f1e3f-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Gulen Røde Kors"
+        },
+        {
+          "value": "dfa6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Hadsel Røde Kors"
+        },
+        {
+          "value": "affbb36c-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Hægebostad Røde Kors"
+        },
+        {
+          "value": "4f00433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Halden Røde Kors"
+        },
+        {
+          "value": "7cb0e815-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Hamar Røde Kors"
+        },
+        {
+          "value": "dda6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Hamarøy Røde Kors"
+        },
+        {
+          "value": "78d03d60-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Hammerfest Røde Kors"
+        },
+        {
+          "value": "8a90433e-f36b-1410-85f1-004e7625887e",
+          "label": "Harstad Røde Kors"
+        },
+        {
+          "value": "8801433e-f36b-1410-8724-005ca794f14e",
+          "label": "Hasvik Røde Kors"
+        },
+        {
+          "value": "b74c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Haugesund Røde Kors"
+        },
+        {
+          "value": "3bfe423e-f36b-1410-87a2-00ede2b87aeb",
+          "label": "Havøysund Røde Kors"
+        },
+        {
+          "value": "9efc423e-f36b-1410-88b0-00e862c99728",
+          "label": "Hedalen Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "2c449569-3c4f-ef11-bfe3-0022489c8f4d",
+          "label": "Hedmark Røde Kors"
+        },
+        {
+          "value": "2e68bb4a-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Heim Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "3981433e-f36b-1410-8652-00bc2d36d957",
+          "label": "Herøy Røde Kors"
+        },
+        {
+          "value": "8f01433e-f36b-1410-8724-005ca794f14e",
+          "label": "Hisøy Røde Kors"
+        },
+        {
+          "value": "e1de214c-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Hitra-Frøya Røde Kors"
+        },
+        {
+          "value": "6a04433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Hjartdal Røde Kors"
+        },
+        {
+          "value": "ee94433e-f36b-1410-857f-000f97192fcf",
+          "label": "Hjelmeland Røde Kors"
+        },
+        {
+          "value": "eb94433e-f36b-1410-857f-000f97192fcf",
+          "label": "Holmestrand Røde Kors"
+        },
+        {
+          "value": "e845bf69-3c4f-ef11-bfe2-0022489bed2b",
+          "label": "Hordaland Røde Kors"
+        },
+        {
+          "value": "af4c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Høre/Vestre Slidre Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "c2606526-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Horten Røde Kors"
+        },
+        {
+          "value": "f2e5423e-f36b-1410-8e1d-00df0f8f4ac2",
+          "label": "Hovet og Hol Røde Kors"
+        },
+        {
+          "value": "0095433e-f36b-1410-857f-000f97192fcf",
+          "label": "Høyanger Røde Kors"
+        },
+        {
+          "value": "a6f0821e-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Hurum og Røyken Røde Kors"
+        },
+        {
+          "value": "c2db423e-f36b-1410-8b69-005178f33b92",
+          "label": "Hustadvika Røde Kors"
+        },
+        {
+          "value": "cb94433e-f36b-1410-857f-000f97192fcf",
+          "label": "Hvaler Røde Kors"
+        },
+        {
+          "value": "021b433e-f36b-1410-819e-00ec7a607c87",
+          "label": "HYLLESTAD RØDE KORS"
+        },
+        {
+          "value": "8090433e-f36b-1410-85f1-004e7625887e",
+          "label": "Ibestad Røde Kors"
+        },
+        {
+          "value": "e46d5352-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Inderøy Røde Kors"
+        },
+        {
+          "value": "1ff9ec1b-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Jevnaker Røde Kors"
+        },
+        {
+          "value": "c9a05441-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Jølster Røde Kors"
+        },
+        {
+          "value": "9b01433e-f36b-1410-8154-00057b5b753e",
+          "label": "Kàràsjoga/Karasjok Røde Kors"
+        },
+        {
+          "value": "9478433e-f36b-1410-89eb-0041a74fdf78",
+          "label": "Karmøy Røde Kors"
+        },
+        {
+          "value": "6204433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Kautokeino Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "6461433e-f36b-1410-867f-00147deeab0b",
+          "label": "Kinsarvik Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "73f65266-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Kjøllefjord Røde Kors"
+        },
+        {
+          "value": "41e0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Kolvereid Røde Kors"
+        },
+        {
+          "value": "e3e5423e-f36b-1410-8e1d-00df0f8f4ac2",
+          "label": "Kongsberg Røde Kors"
+        },
+        {
+          "value": "5a833c12-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Kongsvinger Røde Kors"
+        },
+        {
+          "value": "c3f8c62e-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Kragerø Røde Kors"
+        },
+        {
+          "value": "03a38a6b-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Kristiansand Røde Kors"
+        },
+        {
+          "value": "60c06447-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Kristiansund og Omegn Røde Kors"
+        },
+        {
+          "value": "a7f0821e-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Krødsherad Røde Kors"
+        },
+        {
+          "value": "73ea423e-f36b-1410-8f37-00f5eb04e76c",
+          "label": "Kvæfjord Røde Kors"
+        },
+        {
+          "value": "cd73c42e-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Kverneland Røde Kors"
+        },
+        {
+          "value": "b47d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Kvinesdal Røde Kors"
+        },
+        {
+          "value": "a0b7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Kvinnherad Røde Kors"
+        },
+        {
+          "value": "7c90433e-f36b-1410-85f1-004e7625887e",
+          "label": "Lærdal Røde Kors"
+        },
+        {
+          "value": "7a00433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Lakselv Røde Kors"
+        },
+        {
+          "value": "241b433e-f36b-1410-819e-00ec7a607c87",
+          "label": "Laksevåg Røde Kors"
+        },
+        {
+          "value": "08245947-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Langevåg Røde Kors"
+        },
+        {
+          "value": "f3df423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Langfjord Røde Kors"
+        },
+        {
+          "value": "bc2fc028-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Lardal Røde Kors Lokalforening"
+        },
+        {
+          "value": "4261433e-f36b-1410-867f-00147deeab0b",
+          "label": "Larvik Røde Kors"
+        },
+        {
+          "value": "81c6c65f-3e4f-ef11-bfe3-000d3a698c31",
+          "label": "Lavangen Røde Kors"
+        },
+        {
+          "value": "e4a8ea3d-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Leikanger Røde Kors"
+        },
+        {
+          "value": "ba575257-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Leiranger Røde Kors"
+        },
+        {
+          "value": "83ce3418-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Lesja Røde Kors"
+        },
+        {
+          "value": "99d1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "Levanger Røde Kors"
+        },
+        {
+          "value": "a2db423e-f36b-1410-8b69-005178f33b92",
+          "label": "Lier Røde Kors"
+        },
+        {
+          "value": "5d01433e-f36b-1410-8724-005ca794f14e",
+          "label": "Lierne Røde Kors"
+        },
+        {
+          "value": "20f9ec1b-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Lillehammer Røde Kors Lokalforeningen"
+        },
+        {
+          "value": "5a06f167-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Lillesand Røde Kors"
+        },
+        {
+          "value": "c1a57b6a-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Lindesnes Røde Kors"
+        },
+        {
+          "value": "9390433e-f36b-1410-85f1-004e7625887e",
+          "label": "Lista Røde Kors"
+        },
+        {
+          "value": "85575257-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Lødingen Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "cb490919-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Lom og Bøverdalen Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "1cfe423e-f36b-1410-87a2-00ede2b87aeb",
+          "label": "Longyearbyen Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "259240f3-3d4f-ef11-bfe3-000d3adc2e75",
+          "label": "Lørenskog Røde Kors"
+        },
+        {
+          "value": "5600433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Løten Røde Kors"
+        },
+        {
+          "value": "7801433e-f36b-1410-8154-00057b5b753e",
+          "label": "Lunner Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "dcf4423e-f36b-1410-87f4-005e396e48e1",
+          "label": "Luster Røde Kors"
+        },
+        {
+          "value": "5081433e-f36b-1410-8652-00bc2d36d957",
+          "label": "Lyngdal Røde Kors"
+        },
+        {
+          "value": "7a01433e-f36b-1410-8724-005ca794f14e",
+          "label": "Lyngen Røde Kors"
+        },
+        {
+          "value": "b22dc950-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Malm Røde Kors"
+        },
+        {
+          "value": "0f1b433e-f36b-1410-819e-00ec7a607c87",
+          "label": "Målselv Røde Kors"
+        },
+        {
+          "value": "e3f4423e-f36b-1410-87f4-005e396e48e1",
+          "label": "Malvik Røde Kors"
+        },
+        {
+          "value": "d694433e-f36b-1410-857f-000f97192fcf",
+          "label": "Marker Røde Kors"
+        },
+        {
+          "value": "9eb9433e-f36b-1410-8386-0075fe1a24d4",
+          "label": "Mehamn Røde Kors"
+        },
+        {
+          "value": "61be704d-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Meldal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "c7db423e-f36b-1410-8b69-005178f33b92",
+          "label": "Melhus Røde Kors"
+        },
+        {
+          "value": "b9b7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Meråker Røde Kors"
+        },
+        {
+          "value": "6bbcd120-3e4f-ef11-bfe3-000d3a698c31",
+          "label": "Modum Røde Kors"
+        },
+        {
+          "value": "61c06447-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Molde Røde Kors"
+        },
+        {
+          "value": "d162a168-3c4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Møre og Romsdal Røde Kors"
+        },
+        {
+          "value": "f76d5352-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Moskenes Røde Kors"
+        },
+        {
+          "value": "3e26e7e6-3d4f-ef11-bfe2-000d3ad829f2",
+          "label": "Moss Røde Kors"
+        },
+        {
+          "value": "41e80851-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Mostadmark Røde Kors"
+        },
+        {
+          "value": "a24c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Mysen og Omegn Røde Kors"
+        },
+        {
+          "value": "c373c42e-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Nærbø Røde Kors"
+        },
+        {
+          "value": "aa2dc950-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Namdalseid Røde Kors"
+        },
+        {
+          "value": "1b379b51-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Namsos Røde Kors"
+        },
+        {
+          "value": "dd5055fc-3d4f-ef11-bfe2-0022489bed2b",
+          "label": "Nannestad og Gjerdrum Røde Kors"
+        },
+        {
+          "value": "a204433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Narvik Røde Kors"
+        },
+        {
+          "value": "8704433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Naustdal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "3ab86822-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Nedre Eiker Røde Kors"
+        },
+        {
+          "value": "6501433e-f36b-1410-8154-00057b5b753e",
+          "label": "Nes Røde Kors"
+        },
+        {
+          "value": "b404433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Nes Røde Kors"
+        },
+        {
+          "value": "28b86822-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Nesbyen Røde Kors"
+        },
+        {
+          "value": "86b7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Nesodden Røde Kors"
+        },
+        {
+          "value": "70f65266-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Nesseby Røde Kors"
+        },
+        {
+          "value": "80810d2b-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Nissedal Røde Kors"
+        },
+        {
+          "value": "6b7d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Nittedal Røde Kors"
+        },
+        {
+          "value": "7204433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Nome Røde Kors"
+        },
+        {
+          "value": "8b78433e-f36b-1410-89eb-0041a74fdf78",
+          "label": "Nord Aurdal Rødekors Hjelpekorps"
+        },
+        {
+          "value": "6c00433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Nordfjord Røde Kors"
+        },
+        {
+          "value": "779b8459-3e4f-ef11-bfe3-000d3a698c31",
+          "label": "Nordfold Røde Kors"
+        },
+        {
+          "value": "2ce0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Nord-Fron Røde Kors"
+        },
+        {
+          "value": "5501433e-f36b-1410-8724-005ca794f14e",
+          "label": "Nordhordland Røde Kors"
+        },
+        {
+          "value": "4df1c06b-3c4f-ef11-bfe3-000d3adb84eb",
+          "label": "Nordland Røde Kors"
+        },
+        {
+          "value": "a80e4f1c-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Nordre Land Røde Kors"
+        },
+        {
+          "value": "db32ea62-3e4f-ef11-bfe2-6045bdde6071",
+          "label": "Nordreisa Røde Kors"
+        },
+        {
+          "value": "62449569-3c4f-ef11-bfe3-0022489c8f4d",
+          "label": "Nord-Trøndelag Røde Kors"
+        },
+        {
+          "value": "43f9ec1b-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Nore og Uvdal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "d2a91139-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Norheimsund Røde Kors"
+        },
+        {
+          "value": "bb75ba2c-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Notodden Røde Kors"
+        },
+        {
+          "value": "14c58428-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Nøtterøy Røde Kors"
+        },
+        {
+          "value": "8db0e815-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Odal Røde Kors"
+        },
+        {
+          "value": "8ad1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "Odda Røde Kors"
+        },
+        {
+          "value": "174d905d-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Øksnes Røde Kors"
+        },
+        {
+          "value": "cf4c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Olden Raude Kross"
+        },
+        {
+          "value": "e9de214c-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Oppdal Røde Kors"
+        },
+        {
+          "value": "adb9433e-f36b-1410-8386-0075fe1a24d4",
+          "label": "Oppegård Røde Kors"
+        },
+        {
+          "value": "738d8065-3c4f-ef11-bfe3-000d3adb84eb",
+          "label": "Oppland Røde Kors"
+        },
+        {
+          "value": "12fe423e-f36b-1410-87a2-00ede2b87aeb",
+          "label": "Orkland Røde Kors"
+        },
+        {
+          "value": "fa33804b-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Ørland Røde Kors"
+        },
+        {
+          "value": "39e0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Ørskog Røde Kors"
+        },
+        {
+          "value": "93d1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "Ørsta Røde Kors"
+        },
+        {
+          "value": "4d01433e-f36b-1410-8724-005ca794f14e",
+          "label": "Os Røde Kors"
+        },
+        {
+          "value": "52833c12-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Os Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "c845bf69-3c4f-ef11-bfe2-0022489bed2b",
+          "label": "Oslo Røde Kors"
+        },
+        {
+          "value": "14b72e10-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Oslo Røde Kors Vestre"
+        },
+        {
+          "value": "c5d7ca3a-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "OSTERØY RØDE KORS"
+        },
+        {
+          "value": "728d8065-3c4f-ef11-bfe3-000d3adb84eb",
+          "label": "Østfold Røde Kors"
+        },
+        {
+          "value": "8945433e-f36b-1410-8aa3-0015803ad118",
+          "label": "Østre Toten Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "6d01433e-f36b-1410-8154-00057b5b753e",
+          "label": "Otta Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "12379b51-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Overhalla Røde Kors"
+        },
+        {
+          "value": "737d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Øyer-Tretten Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "c35f433e-f36b-1410-89bf-00e482fefa46",
+          "label": "Øygarden Røde Kors"
+        },
+        {
+          "value": "afa64b3b-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Øystese Røde Kors"
+        },
+        {
+          "value": "78ce3418-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Øystre Slidre Røde Kors"
+        },
+        {
+          "value": "a5f1c82c-3e4f-ef11-bfe2-000d3ab3f749",
+          "label": "Porsgrunn Røde Kors"
+        },
+        {
+          "value": "198133e4-3d4f-ef11-bfe2-0022489bed2b",
+          "label": "Råde Røde Kors"
+        },
+        {
+          "value": "42b4b40f-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Rælingen Røde Kors"
+        },
+        {
+          "value": "2badbce5-3d4f-ef11-bfe3-0022489c8f4d",
+          "label": "Rakkestad Røde Kors"
+        },
+        {
+          "value": "203c1b58-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Rana Røde Kors"
+        },
+        {
+          "value": "8c04433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Rauma Røde Kors"
+        },
+        {
+          "value": "ae5f433e-f36b-1410-89bf-00e482fefa46",
+          "label": "Re Røde Kors"
+        },
+        {
+          "value": "e094433e-f36b-1410-857f-000f97192fcf",
+          "label": "Redalen Røde Kors"
+        },
+        {
+          "value": "1bb72e10-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Rendalen Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "b7d1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "RENNEBU RØDE KORS"
+        },
+        {
+          "value": "0a95433e-f36b-1410-857f-000f97192fcf",
+          "label": "Rindal Røde Kors"
+        },
+        {
+          "value": "0b152716-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Ringebu Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "7b01433e-f36b-1410-8154-00057b5b753e",
+          "label": "Ringerike og Hole Røde Kors"
+        },
+        {
+          "value": "151b433e-f36b-1410-819e-00ec7a607c87",
+          "label": "Ringsaker Røde Kors"
+        },
+        {
+          "value": "a4b9433e-f36b-1410-8386-0075fe1a24d4",
+          "label": "Risør Røde Kors"
+        },
+        {
+          "value": "7044214d-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Rissa Røde Kors"
+        },
+        {
+          "value": "877d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Rjukan og Tinn Røde Kors"
+        },
+        {
+          "value": "a3a6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "RK01"
+        },
+        {
+          "value": "7bf5b05a-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Røde Kors Fauske"
+        },
+        {
+          "value": "b3fbf825-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Røde Kors Øvre Eiker"
+        },
+        {
+          "value": "94b9433e-f36b-1410-8386-0075fe1a24d4",
+          "label": "Røde Kors Sortland"
+        },
+        {
+          "value": "eaaa6e66-3c4f-ef11-bfe3-000d3adc2e75",
+          "label": "Rogaland Røde Kors med Flekkefjord By"
+        },
+        {
+          "value": "adf6ef37-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Røldal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "a545433e-f36b-1410-8aa3-0015803ad118",
+          "label": "Røros Røde Kors"
+        },
+        {
+          "value": "a2d1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "Salangen Røde Kors"
+        },
+        {
+          "value": "81f5b05a-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Saltdal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "7361433e-f36b-1410-867f-00147deeab0b",
+          "label": "Saltdal Røde Kors Omsorg"
+        },
+        {
+          "value": "6d839331-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Samnanger Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "b9fbf825-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Sande Røde Kors"
+        },
+        {
+          "value": "b75f433e-f36b-1410-89bf-00e482fefa46",
+          "label": "Sandefjord Røde Kors"
+        },
+        {
+          "value": "d6f8c62e-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Sandnes Røde Kors"
+        },
+        {
+          "value": "349fa657-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Sandnessjøen Røde Kors"
+        },
+        {
+          "value": "7400433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Sandstrand Røde Kors"
+        },
+        {
+          "value": "516be9eb-3d4f-ef11-bfe3-0022489c8f4d",
+          "label": "Sarpsborg Røde Kors"
+        },
+        {
+          "value": "d8c60f33-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Sauda Røde Kors"
+        },
+        {
+          "value": "a7d6614d-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Selbu Røde Kors"
+        },
+        {
+          "value": "64c52d3f-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Selje Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "9ab7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Seljord Røde Kors"
+        },
+        {
+          "value": "eae5423e-f36b-1410-8e1d-00df0f8f4ac2",
+          "label": "Sigdal Røde Kors"
+        },
+        {
+          "value": "ccfbf825-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Siljan Røde Kors"
+        },
+        {
+          "value": "894d5cff-3d4f-ef11-bfe3-000d3adc2e75",
+          "label": "Skedsmo Røde Kors"
+        },
+        {
+          "value": "8cdb423e-f36b-1410-8b69-005178f33b92",
+          "label": "Ski Røde Kors"
+        },
+        {
+          "value": "3601433e-f36b-1410-8724-005ca794f14e",
+          "label": "Skien Røde Kors"
+        },
+        {
+          "value": "1628e3ed-3d4f-ef11-bfe3-000d3adb84eb",
+          "label": "Skiptvet Røde Kors"
+        },
+        {
+          "value": "98db423e-f36b-1410-8b69-005178f33b92",
+          "label": "Skjåk Røde Kors"
+        },
+        {
+          "value": "1095433e-f36b-1410-857f-000f97192fcf",
+          "label": "Skjånes Røde Kors"
+        },
+        {
+          "value": "9601433e-f36b-1410-8154-00057b5b753e",
+          "label": "Skjervøy Røde Kors Lokalforening"
+        },
+        {
+          "value": "d5a6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Skodje Røde Kors"
+        },
+        {
+          "value": "da4c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Skorovas Røde Kors"
+        },
+        {
+          "value": "e8f4423e-f36b-1410-87f4-005e396e48e1",
+          "label": "Snåsa Røde Kors"
+        },
+        {
+          "value": "d062a168-3c4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Sogn og Fjordane Røde Kors"
+        },
+        {
+          "value": "59ae433e-f36b-1410-8353-00bf10fe3dae",
+          "label": "Sogndal Røde Kors"
+        },
+        {
+          "value": "8ffc423e-f36b-1410-88b0-00e862c99728",
+          "label": "Søgne Røde Kors"
+        },
+        {
+          "value": "4a44214d-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "SOKNEDAL OG BUDAL RØDE KORS"
+        },
+        {
+          "value": "06f9c62e-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Sola Røde Kors"
+        },
+        {
+          "value": "689d0e13-3e4f-ef11-bfe3-000d3adb84eb",
+          "label": "Solør Røde Kors"
+        },
+        {
+          "value": "34bcd120-3e4f-ef11-bfe3-000d3a698c31",
+          "label": "Søndre Land Røde Kors"
+        },
+        {
+          "value": "3fddfc68-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Songdalen Røde Kors"
+        },
+        {
+          "value": "b70e4f1c-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Sør-Aurdal Røde Kors Omsorg"
+        },
+        {
+          "value": "b6a6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Sør-Fron Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "e933804b-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Sørøyane Røde Kors"
+        },
+        {
+          "value": "d262a168-3c4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Sør-Trøndelag Røde Kors"
+        },
+        {
+          "value": "72f65266-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Sør-Varanger Røde Kors"
+        },
+        {
+          "value": "62c06447-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Spjelkavik Røde Kors"
+        },
+        {
+          "value": "7fb7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Spydeberg Røde Kors"
+        },
+        {
+          "value": "95fc423e-f36b-1410-88b0-00e862c99728",
+          "label": "Stange Røde Kors"
+        },
+        {
+          "value": "cba6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Stavanger Røde Kors"
+        },
+        {
+          "value": "bfb9433e-f36b-1410-8386-0075fe1a24d4",
+          "label": "Steigen Røde Kors"
+        },
+        {
+          "value": "c2b7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Steinfjellet Røde Kors"
+        },
+        {
+          "value": "b32dc950-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Steinkjer Røde Kors"
+        },
+        {
+          "value": "8be80851-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Stjørdal Røde Kors"
+        },
+        {
+          "value": "7de5423e-f36b-1410-87eb-0003505e2bf6",
+          "label": "Stor Elvdal Røde Kors"
+        },
+        {
+          "value": "32e0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Stord Røde Kors"
+        },
+        {
+          "value": "6200433e-f36b-1410-87a4-0050daaf5fd0",
+          "label": "Stranda Røde Kors"
+        },
+        {
+          "value": "1db1c740-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Stryn Røde Kors"
+        },
+        {
+          "value": "b0d1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "Suldal Røde Kors"
+        },
+        {
+          "value": "6c01433e-f36b-1410-8724-005ca794f14e",
+          "label": "Sulitjelma Røde Kors"
+        },
+        {
+          "value": "18f9cc3a-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Sund Røde Kors"
+        },
+        {
+          "value": "071b433e-f36b-1410-819e-00ec7a607c87",
+          "label": "Sunndal Røde Kors"
+        },
+        {
+          "value": "e8df423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Surnadal Røde Kors"
+        },
+        {
+          "value": "b8a6433e-f36b-1410-8b2b-00f42bef5533",
+          "label": "Svelgen Røde Kors"
+        },
+        {
+          "value": "3a61433e-f36b-1410-867f-00147deeab0b",
+          "label": "Svelvik Røde Kors"
+        },
+        {
+          "value": "ac04433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Svolvær Røde Kors"
+        },
+        {
+          "value": "2f81433e-f36b-1410-8652-00bc2d36d957",
+          "label": "Sykkylven Røde Kors"
+        },
+        {
+          "value": "7861433e-f36b-1410-867f-00147deeab0b",
+          "label": "Talvik Røde Kors"
+        },
+        {
+          "value": "39f3be69-3c4f-ef11-bfe2-000d3ad829f2",
+          "label": "Telemark Røde Kors"
+        },
+        {
+          "value": "1be0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Tingvoll Røde Kors"
+        },
+        {
+          "value": "23e0423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Tjeldsund Røde Kors"
+        },
+        {
+          "value": "cb2fc028-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Tjøme og Hvasser Røde Kors"
+        },
+        {
+          "value": "b3b9433e-f36b-1410-8386-0075fe1a24d4",
+          "label": "Tokke Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "a94c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Tolga Røde Kors"
+        },
+        {
+          "value": "15c58428-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Tønsberg Røde Kors"
+        },
+        {
+          "value": "dedf423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Tresfjord og Vestnes Røde Kors"
+        },
+        {
+          "value": "bcd1423e-f36b-1410-8d03-00d74d2b5b3b",
+          "label": "Tromøy Røde Kors"
+        },
+        {
+          "value": "7b6f106d-3c4f-ef11-bfe3-000d3adc2e75",
+          "label": "Troms Røde Kors"
+        },
+        {
+          "value": "a2fc8a62-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Tromsø Røde Kors"
+        },
+        {
+          "value": "abb7433e-f36b-1410-8848-0003cc2b9fc8",
+          "label": "Trondheim Røde Kors"
+        },
+        {
+          "value": "4fb4b40f-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Trysil Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "8e9048fa-798c-ef11-ac20-000d3ab355b0",
+          "label": "Tvedestrand Røde Kors"
+        },
+        {
+          "value": "b4917a13-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Tynset Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "8d7d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Tysnes Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "d1df423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Tyssedal Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "49b4b40f-3e4f-ef11-bfe2-0022489bed2b",
+          "label": "Ullensaker Røde Kors"
+        },
+        {
+          "value": "cff4423e-f36b-1410-87f4-005e396e48e1",
+          "label": "Ulvik Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "b8fc8a62-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Vadsø Røde Kors"
+        },
+        {
+          "value": "7525cb19-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Vågå Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "91e5423e-f36b-1410-87eb-0003505e2bf6",
+          "label": "Vågsøy Røde Kors"
+        },
+        {
+          "value": "5a61433e-f36b-1410-867f-00147deeab0b",
+          "label": "Vaksdal Røde Kors"
+        },
+        {
+          "value": "0a152716-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Vang Røde Kors"
+        },
+        {
+          "value": "eb1b2645-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Vanylven Røde Kors"
+        },
+        {
+          "value": "fbdf423e-f36b-1410-8069-00e6459bf7b5",
+          "label": "Vardø Røde Kors"
+        },
+        {
+          "value": "6e1b8944-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Vatne/Tennfjord Røde Kors"
+        },
+        {
+          "value": "a35f433e-f36b-1410-89bf-00e482fefa46",
+          "label": "Vats Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "f7b33c5c-3e4f-ef11-bfe2-6045bdde6071",
+          "label": "Vefsn Røde Kors"
+        },
+        {
+          "value": "4e3b935e-3e4f-ef11-bfe2-000d3ad829f2",
+          "label": "Vega Røde Kors"
+        },
+        {
+          "value": "bb220a6a-3e4f-ef11-bfe2-6045bdde6071",
+          "label": "Vennesla Røde Kors"
+        },
+        {
+          "value": "d96d5352-3e4f-ef11-bfe2-0022489ca611",
+          "label": "Verdal Røde Kors"
+        },
+        {
+          "value": "12b72e10-3e4f-ef11-bfe3-000d3ab7c6cf",
+          "label": "Vestby og Ås Røde Kors"
+        },
+        {
+          "value": "2e449569-3c4f-ef11-bfe3-0022489c8f4d",
+          "label": "Vestfold Røde Kors"
+        },
+        {
+          "value": "f73b1b58-3e4f-ef11-bfe3-0022489c8f4d",
+          "label": "Vestvågøy Røde Kors"
+        },
+        {
+          "value": "6961433e-f36b-1410-867f-00147deeab0b",
+          "label": "Vik Røde Kors"
+        },
+        {
+          "value": "8578433e-f36b-1410-89eb-0041a74fdf78",
+          "label": "Vikane Røde Kors"
+        },
+        {
+          "value": "9504433e-f36b-1410-8940-00d3f7304be1",
+          "label": "Vikna Røde Kors"
+        },
+        {
+          "value": "898bef31-3e4f-ef11-bfe3-000d3adc2e75",
+          "label": "Vindafjord Røde Kors Lokalforening"
+        },
+        {
+          "value": "abdb423e-f36b-1410-8b69-005178f33b92",
+          "label": "Vinje/Haukeli Røde Kors Hjelpekorps"
+        },
+        {
+          "value": "a07d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Volda Røde Kors"
+        },
+        {
+          "value": "957d433e-f36b-1410-80e5-00c311037f97",
+          "label": "Voss Røde Kors Lokalforening"
+        },
+        {
+          "value": "bf4c433e-f36b-1410-8f03-00d219350c8b",
+          "label": "Vossestrand Røde Kors Hjelpekorps"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Lokalforening",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "erklaeringer_lest_nei",
+      "formId": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_declarationsread",
+      "required": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": "Erklæringer lest Nei"
+        },
+        {
+          "value": "1",
+          "label": "Erklæringer lest Ja"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Erklæringer lest Nei",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "felt",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "number",
+      "seenBy": [
+        "snapshot"
+      ]
+    },
+    {
+      "name": "felt_2",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "number",
+      "seenBy": [
+        "snapshot"
+      ]
+    },
+    {
+      "name": "felt_3",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": null,
+      "type": "number",
+      "seenBy": [
+        "snapshot"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "__VIEWSTATE",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView_EntityName",
+      "value": "nrx_volunteerapplication",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView_EntityID",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView_EntityState",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView_EntityStatus",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_07f863eadc8eee118178000d3ab0a196$EntityFormControl_07f863eadc8eee118178000d3ab0a196_EntityFormView$nrx_localbranch_entityname",
+      "value": "businessunit",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__VIEWSTATEGENERATOR",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__VIEWSTATEENCRYPTED",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__EVENTVALIDATION",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

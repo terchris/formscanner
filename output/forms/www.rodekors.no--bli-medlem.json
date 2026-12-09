@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--bli-medlem",
+  "formUrl": "https://www.rodekors.no/bli-medlem/",
+  "rows": [
+    13
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/bli-medlem/"
+  ],
+  "platform": "rodekors-script",
+  "platformFormId": null,
+  "title": "Bli medlem i din lokalforening - Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:47:46.512Z",
+    "finalUrl": "https://www.rodekors.no/bli-medlem/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Betal med\nvipps\", a final submit",
+        "step": 3
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "bli_medlem_her_hvem_skal_meldes_inn",
+      "formId": null,
+      "label": "Bli medlem her. Hvem skal meldes inn?",
+      "type": "radio",
+      "required": true,
+      "step": 1,
+      "choices": [
+        {
+          "value": null,
+          "label": "Meg selv"
+        },
+        {
+          "value": null,
+          "label": "Familie eller andre"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "condition": null,
+      "seenBy": [
+        "walk"
+      ],
+      "disagreements": []
+    },
+    {
+      "name": "velg_medlemskap",
+      "formId": null,
+      "label": "Velg medlemskap",
+      "type": "radio",
+      "required": true,
+      "step": 2,
+      "choices": [
+        {
+          "value": null,
+          "label": "Voksen 300 kr"
+        },
+        {
+          "value": null,
+          "label": "Ung (13-30 år) 100 kr"
+        },
+        {
+          "value": null,
+          "label": "Andre"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "condition": null,
+      "seenBy": [
+        "walk"
+      ],
+      "disagreements": []
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "fid",
+      "value": "76644",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

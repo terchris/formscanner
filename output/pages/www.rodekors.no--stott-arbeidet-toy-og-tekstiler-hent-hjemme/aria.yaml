@@ -1,0 +1,221 @@
+### frame https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - figure "Bestill henting av klærne du ikke bruker lenger.":
+    - img "Kvinne holder klær i hånda som hun ønsker å gi bort"
+    - text: Bestill henting av klærne du ikke bruker lenger.
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Gi bort klær til Røde Kors"':
+      - /url: /stott-arbeidet/toy-og-tekstiler/
+  - heading "Vi henter gjerne klærne du ikke bruker" [level=1]
+  - paragraph: Det er enkelt å gi klær, sko, tilbehør og tekstiler til Røde Kors. Helthjem henter tøy hjemme hos folk over store deler av landet. Du trenger ikke være tilgjengelig ved henting.
+  - iframe
+  - iframe
+  - heading "Trenger du hjelp?" [level=2]
+  - paragraph:
+    - text: Budene til Helthjem henter tøyet hjemme hos deg på vegne av oss i Røde Kors.
+    - link "Dersom posen din ikke har blitt hentet eller du har spørsmål, ta kontakt med kundeservice hos Helthjem.":
+      - /url: https://helthjem.no/kontakt-oss
+  - heading "Få inspirerende innhold om tøyinnsamling" [level=2]
+  - paragraph: Vi sender deg gjerne vårt nyhetsbrev med markedsføring og informasjon om klesforbruk, tøyinnsamling og Røde Kors' arbeid.
+  - paragraph:
+    - link "Ja, jeg vil gjerne motta nyhetsbrev":
+      - /url: https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0
+  - article:
+    - img "Klesstativ"
+    - heading "Slik kan du få orden i klesskapet" [level=3]:
+      - link "Slik kan du få orden i klesskapet":
+        - /url: /stott-arbeidet/toy-og-tekstiler/tips-toy-og-teksil/orden-i-klesskapet/
+  - article:
+    - heading "Dette skjer med tøyet du gir til Røde Kors" [level=3]:
+      - link "Dette skjer med tøyet du gir til Røde Kors":
+        - /url: /stott-arbeidet/toy-og-tekstiler/dette-skjer-med-toyet/
+  - heading "Mer informasjon og tips til deg som skal donere tøy hjemmefra" [level=2]
+  - button "Dette kan du gi til Røde Kors +"
+  - button "Legg tøyet i pose(r) +"
+  - button "Vekt per pose +"
+  - button "Skriv hentekoden på posen +"
+  - button "Her setter du posen for henting +"
+  - button "Slik endrer du dato for henting +"
+  - button "Når du har flere poser +"
+  - 'heading "Møt Hilde: Gir tøy til Røde Kors hjemmefra" [level=2]'
+  - figure:
+    - img "Kvinne holder Røde Kors-pose fylt med tøy"
+  - paragraph: Henting av tøy hjemme er en fantastisk løsning som gjør det enklere å ta bærekraftige valg i hverdagen. - Hilde Løvsletten, jobber i Helthjem og liker å holde orden i klesskapet.
+  - paragraph:
+    - link "Personvernerklæring Røde Kors Tøy og tekstil AS.":
+      - /url: /stott-arbeidet/toy-og-tekstiler/personvernerklaring-toy/
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.youtube.com/embed/c2c_V4qUheI
+- button "Spill av videoen"
+- button "Skjul avspillingskontrollene"
+- link "Lever tøy hjemmefra":
+  - /url: https://www.youtube.com/watch?v=c2c_V4qUheI
+- link "Røde Kors":
+  - /url: /channel/UCpXECg8Z047N-KZqjZOzOXg
+- button "thumbnail-image":
+  - img "thumbnail-image"
+- text: Røde Kors 4,1k abonnenter
+- button "Del"
+- link "Se på YouTube":
+  - /url: https://www.youtube.com/watch?v=c2c_V4qUheI
+  - text: Se på
+### frame https://tekstil.rodekors.no/
+- main:
+  - heading "Bestill hjemmehenting av brukt tøy" [level=1]
+  - text: Så hyggelig at du ønsker å gi klær, sko, tilbehør eller tekstiler til Røde Kors hjemmefra!
+  - group "Adresse":
+    - text: Adresse Skriv inn adressen din i feltet under for å se om Helthjem kan hente hos deg. Adresse
+    - combobox
+  - button "Fortsett med Vipps" [disabled]:
+    - text: Fortsett med
+    - img "Vipps"
+- alert

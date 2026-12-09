@@ -1,0 +1,532 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Report incident\", a final submit",
+    "step": 2
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "rolle",
+        "required": true,
+        "choices": [
+          {
+            "value": "string:ansatt",
+            "label": "Red Cross employee"
+          },
+          {
+            "value": "string:delegat",
+            "label": "Red Cross delegate"
+          },
+          {
+            "value": "string:frivillig",
+            "label": "Red Cross voluenteer"
+          },
+          {
+            "value": "string:publikum",
+            "label": "Public"
+          },
+          {
+            "value": "string:tillitsvalgt",
+            "label": "Red Cross elected representative"
+          },
+          {
+            "value": "string:tillitsvalgt_fagforening",
+            "label": "Red Cross elected union representative"
+          },
+          {
+            "value": "string:verneombud",
+            "label": "Safety representative"
+          },
+          {
+            "value": "string:samarbeidspartner",
+            "label": "Collaborating partner"
+          },
+          {
+            "value": "string:andre",
+            "label": "Others"
+          },
+          {
+            "value": "string:anonym",
+            "label": "Wish to be anonymous"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Which role do you have?",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "type_kritikkverdig_forhold",
+        "required": true,
+        "choices": [
+          {
+            "value": "string:fare_liv_helse",
+            "label": "Danger to life or health"
+          },
+          {
+            "value": "string:klima_miljo",
+            "label": "Danger to climate and environment"
+          },
+          {
+            "value": "string:korrupsjon",
+            "label": "Corruption or other financial crime"
+          },
+          {
+            "value": "string:mobbing_trakassering",
+            "label": "Harassment and Bullying"
+          },
+          {
+            "value": "string:seksuell_trakassering",
+            "label": "Sexual harrasment or abuse"
+          },
+          {
+            "value": "string:myndighetsmisbruk",
+            "label": "Abuse of authority"
+          },
+          {
+            "value": "string:uforsvarlig_miljo_kultur",
+            "label": "Negative organizational culture"
+          },
+          {
+            "value": "string:personopplysningssikkerhet",
+            "label": "Breach of personal data protection"
+          },
+          {
+            "value": "string:annet",
+            "label": "Other"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "What kind of reprehensible condition are you warning about?",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "sp_formfield_",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "* When did the incident take place?",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "sted_for_hendelse",
+        "required": true,
+        "choices": [
+          {
+            "value": "string:nasjonalkontor",
+            "label": "National office in Oslo"
+          },
+          {
+            "value": "string:distrikt",
+            "label": "District"
+          },
+          {
+            "value": "string:lokalforening",
+            "label": "Local organization"
+          },
+          {
+            "value": "string:annet",
+            "label": "Other"
+          },
+          {
+            "value": "string:land",
+            "label": "Country"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Where did the incident take place?",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "description",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Description of the reprehensible condition",
+        "type": "textarea",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "har_saken_blitt_politianmeldt",
+        "required": true,
+        "choices": [
+          {
+            "value": "0",
+            "label": "No"
+          },
+          {
+            "value": "1",
+            "label": "Yes"
+          },
+          {
+            "value": "2",
+            "label": "Don't know"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "No",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "fileToUpload",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Upload...",
+        "type": "file",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "burde_saken_politianmeldes",
+        "required": true,
+        "choices": [
+          {
+            "value": "2",
+            "label": "Don't know"
+          },
+          {
+            "value": "1",
+            "label": "Yes"
+          },
+          {
+            "value": "0",
+            "label": "No"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "No = No",
+          "dependsOn": null,
+          "values": [
+            "No"
+          ]
+        },
+        "disagreements": [],
+        "label": "Don't know",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "hvem_har_politianmeldt",
+        "required": true,
+        "choices": [
+          {
+            "value": "string:rode_kors",
+            "label": "Red Cross"
+          },
+          {
+            "value": "string:andre",
+            "label": "Other"
+          },
+          {
+            "value": "string:part",
+            "label": "Part"
+          },
+          {
+            "value": "string:vitne",
+            "label": "Witness"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "No = Yes",
+          "dependsOn": null,
+          "values": [
+            "Yes"
+          ]
+        },
+        "disagreements": [],
+        "label": "Who reported it to the police?",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "varslers_navn",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Which role do you have? = Red Cross employee",
+          "dependsOn": null,
+          "values": [
+            "Red Cross employee"
+          ]
+        },
+        "disagreements": [],
+        "label": "Name",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "varslers_tlf",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": "[0-9]{8}",
+        "step": 2,
+        "condition": {
+          "text": "Which role do you have? = Red Cross employee",
+          "dependsOn": null,
+          "values": [
+            "Red Cross employee"
+          ]
+        },
+        "disagreements": [],
+        "label": "Mobil",
+        "type": "tel",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "varslers_epost",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": {
+          "text": "Which role do you have? = Red Cross employee",
+          "dependsOn": null,
+          "values": [
+            "Red Cross employee"
+          ]
+        },
+        "disagreements": [],
+        "label": "Email",
+        "type": "email",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "opened",
+      "target": "/^Report Sheet$/i"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "No",
+      "value": "No"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "No",
+      "value": "Yes"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "No",
+      "value": "Don't know"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Red Cross employee"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Red Cross delegate"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Red Cross voluenteer"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Public"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Red Cross elected representative"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Red Cross elected union representative"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Safety representative"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Collaborating partner"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Others"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Which role do you have?",
+      "value": "Wish to be anonymous"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Danger to life or health"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Danger to climate and environment"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Corruption or other financial crime"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Harassment and Bullying"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Sexual harrasment or abuse"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Abuse of authority"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Negative organizational culture"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Breach of personal data protection"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "What kind of reprehensible condition are you warning about?",
+      "value": "Other"
+    }
+  ],
+  "notes": []
+}

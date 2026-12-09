@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "key": "forms.office.com--pages-responsepage.aspx--42ac3fb7",
+  "formUrl": "https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+  "rows": [
+    3
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/tilbudene/ferie-for-alle/bli-frivillig/"
+  ],
+  "platform": "msforms",
+  "platformFormId": "nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+  "title": "Meld din interesse som frivillig i Ferie for alle",
+  "read": {
+    "at": "2026-12-09T20:41:28.354Z",
+    "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "definition",
+      "html",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fylke",
+      "formId": "rd94acc9274194629afc084b4df2d5f4c",
+      "required": true,
+      "choices": [
+        {
+          "value": "Akershus",
+          "label": "Akershus"
+        },
+        {
+          "value": "Agder",
+          "label": "Agder"
+        },
+        {
+          "value": "Buskerud",
+          "label": "Buskerud"
+        },
+        {
+          "value": "Finnmark",
+          "label": "Finnmark"
+        },
+        {
+          "value": "Hedmark",
+          "label": "Hedmark"
+        },
+        {
+          "value": "Hordaland",
+          "label": "Hordaland"
+        },
+        {
+          "value": "Møre og Romsdal",
+          "label": "Møre og Romsdal"
+        },
+        {
+          "value": "Nordland",
+          "label": "Nordland"
+        },
+        {
+          "value": "Oppland",
+          "label": "Oppland"
+        },
+        {
+          "value": "Oslo",
+          "label": "Oslo"
+        },
+        {
+          "value": "Rogaland",
+          "label": "Rogaland"
+        },
+        {
+          "value": "Sogn og Fjordane",
+          "label": "Sogn og Fjordane"
+        },
+        {
+          "value": "Telemark",
+          "label": "Telemark"
+        },
+        {
+          "value": "Troms",
+          "label": "Troms"
+        },
+        {
+          "value": "Trøndelag",
+          "label": "Trøndelag"
+        },
+        {
+          "value": "Vestfold",
+          "label": "Vestfold"
+        },
+        {
+          "value": "Østfold",
+          "label": "Østfold"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fylke",
+      "type": "select",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "r69db178bcc604c9d8640a38d7b4bda04",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "r9d78c9aeb4b848e08818d3993cbde3d5",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "kjonn",
+      "formId": "r3a2a375df8364464ac410e6e4fa54eb0",
+      "required": true,
+      "choices": [
+        {
+          "value": "Mann",
+          "label": "Mann"
+        },
+        {
+          "value": "Kvinne",
+          "label": "Kvinne"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kjønn",
+      "type": "radio",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "adresse",
+      "formId": "r6564582040aa4dac997cefa0de4d242b",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Adresse",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "postnummer",
+      "formId": "rd6acca80114e4423919d8050317bcede",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Postnummer",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "poststed",
+      "formId": "r4f27ccaf373f4b45922f78698edc2e0b",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Poststed",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "fodsels",
+      "formId": "r44218a380e17409da29d78812d6d4b51",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fødselsdato",
+      "type": "date",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "e_postadresse",
+      "formId": "rd603bef93f684db59cb3dee2cf442f53",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-postadresse",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "mobilnummer",
+      "formId": "r7de9742872f44757aee9787cf086d54a",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Mobilnummer",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "sa_hyggelig_at_du_er_interessert_i_a_bli_frivill",
+      "formId": "r0dfcb010fa4f45138bfddee05b5e2043",
+      "required": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Så hyggelig at du er interessert i å bli frivillig i Ferie for alle Nordland!",
+      "type": "rating",
+      "seenBy": [
+        "definition"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

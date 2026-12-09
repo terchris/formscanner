@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "key": "rodekors.webinargeek.com--psykososial-egenberedskap",
+  "formUrl": "https://rodekors.webinargeek.com/psykososial-egenberedskap",
+  "rows": [
+    29
+  ],
+  "linkedFrom": [],
+  "platform": "webinargeek",
+  "platformFormId": null,
+  "title": "Psykososial egenberedskap",
+  "read": {
+    "at": "2026-12-09T20:52:05.333Z",
+    "finalUrl": "https://rodekors.webinargeek.com/psykososial-egenberedskap",
+    "httpStatus": 200,
+    "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Bekreft registrering\", a final submit",
+        "step": 3
+      }
+    },
+    "typedTestValues": true
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 3,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "e_post",
+      "formId": "email",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn*",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "surname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn*",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "telefon_valgfritt",
+      "formId": "phone",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefon (valgfritt)",
+      "type": "tel",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_godtar_at_rode_kors_lagrer_og_behandler_mine",
+      "formId": "consent_fields.0",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg godtar at Røde Kors lagrer og behandler mine opplysninger for å administrere deltakelse i det digitale kurset, i henhold til personvernerklæringen.*",
+      "type": "consent",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "valgfritt_jeg_samtykker_ogsa_til_a_bli_kontaktet",
+      "formId": "consent_fields.1",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": null,
+      "disagreements": [],
+      "label": "Valgfritt: Jeg samtykker også til å bli kontaktet om frivillighet og andre måter å støtte Røde Kors på. (valgfritt)",
+      "type": "consent",
+      "seenBy": [
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

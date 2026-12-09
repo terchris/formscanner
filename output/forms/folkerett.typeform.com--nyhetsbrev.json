@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "key": "folkerett.typeform.com--nyhetsbrev",
+  "formUrl": "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no",
+  "rows": [
+    22
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/tilbudene/skole/"
+  ],
+  "platform": "typeform",
+  "platformFormId": "zLj5JJgU",
+  "title": "Nyhetsbrev",
+  "read": {
+    "at": "2026-12-09T20:50:37.329Z",
+    "finalUrl": "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "definition",
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "a request that looks like a submission was stopped: POST https://folkerett.typeform.com/forms/zLj5JJgU/start-submission",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": "Ja takk, jeg mottar gjerne nyhetsbrev om undervisningsopplegg fra Røde Kors. (Skriv inn e-postadresse)",
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": "Hvilket trinn underviser du på (primært)?",
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "first_name",
+      "formId": "72ff6928-f5c5-4dbb-9243-65cc9d23b7ab",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "First name",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "email",
+      "formId": "ea2450d7-6c95-4b59-9c23-bc3dea7eb341",
+      "required": true,
+      "choices": null,
+      "maxLength": 256,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Email",
+      "type": "email",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "hvilket_trinn_underviser_du_pa_primaert",
+      "formId": "5f6e9bb8-363d-4f30-bf62-654135c5797e",
+      "required": false,
+      "choices": [
+        {
+          "value": "b526cddf-f2a5-4491-bd70-765fd46ae7b5",
+          "label": "1.-4. trinn"
+        },
+        {
+          "value": "ff1797a5-8c66-47a0-a123-6b2c9ca16934",
+          "label": "5.-7. trinn"
+        },
+        {
+          "value": "1b8820e9-8521-449c-b5cb-644b781bada7",
+          "label": "8.-10. trinn"
+        },
+        {
+          "value": "dfc2aad4-f3cb-43f8-9bf7-757941dce613",
+          "label": "11.-13. trinn"
+        },
+        {
+          "value": "a7b8cdde-8f51-4d76-97f4-0c1e0a7cc0c3",
+          "label": "Voksenoppæring"
+        },
+        {
+          "value": "c02ad374-ecd0-4055-9452-90179edc64a5",
+          "label": "Underviser ikke"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvilket trinn underviser du på (primært)?",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

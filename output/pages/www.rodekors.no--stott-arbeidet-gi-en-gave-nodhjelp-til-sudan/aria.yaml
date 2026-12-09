@@ -1,0 +1,223 @@
+### frame https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Støtt vårt nødhjelpsarbeid"':
+      - /url: /stott-arbeidet/gi-en-gave/
+  - heading "Sudan trenger din hjelp nå!" [level=1]
+  - paragraph: Krigen i Sudan er brutal, og situasjonen er kritisk. Med deg på laget kan Røde Kors hjelpe flere barn og voksne i nød. Din støtte vil bety mye for mange. Gir du litt, kan vi gi alt!
+  - paragraph
+  - 'figure "Familier blir tvunget på flukt. Det er mangel på rent vann, mat og helsehjelp. Foto: Mahmoud Omar / Sudan Røde Kors."':
+    - img "En kvinne holder et barn på armen i et tørt landskap, omringet av hvite telt."
+    - text: "Familier blir tvunget på flukt. Det er mangel på rent vann, mat og helsehjelp. Foto: Mahmoud Omar / Sudan Røde Kors."
+  - heading "Du kan hjelpe!" [level=2]
+  - paragraph: Din gave bidrar til å hjelpe de mest sårbare i land rammet av kriser, krig og konflikt.
+  - radio "Engangsbeløp" [checked]
+  - text: Engangsbeløp
+  - radio "Hver måned"
+  - text: Hver måned
+  - group "Velg ønsket beløp":
+    - text: Velg ønsket beløp
+    - radio "200 kr"
+    - text: 200 kr
+    - radio "300 kr" [checked]
+    - text: 300 kr
+    - radio "500 kr"
+    - text: 500 kr Valgfritt beløp
+    - textbox "Valgfritt beløp":
+      - /placeholder: Skriv inn et valgfritt beløp
+  - group
+  - text: Jeg godkjenner Røde Kors'
+  - link "personvernsregler":
+    - /url: https://www.rodekors.no/om/personvern/
+  - text: .
+  - button "Gi med Vipps"
+  - button "Gi med kort"
+  - link "Gi som bedrift":
+    - /url: https://www.rodekors.no/stott-arbeidet/for-bedrifter/sudan/
+  - paragraph:
+    - text: "Du kan også gi ved å bruke kontonummer:"
+    - strong: 8200.06.10190
+    - text: .
+  - paragraph: Tusen takk for din donasjon. Vi er svært takknemlige for all støtte til vårt arbeid. Pengene går til Røde Kors' nødhjelpsarbeid over hele verden, der behovet er størst.
+  - heading "Hvordan er situasjonen i Sudan?" [level=2]
+  - 'figure "Krigen i Sudan har utviklet seg til verdens største humanitære krise. Klimaendringer og ekstremvær som flom og tørke, forverrer situasjonen. Foto: Truls Brekke / Røde Kors."':
+    - img "Dame sitter ute i hjemmelaget telt i Sudan"
+    - text: "Krigen i Sudan har utviklet seg til verdens største humanitære krise. Klimaendringer og ekstremvær som flom og tørke, forverrer situasjonen. Foto: Truls Brekke / Røde Kors."
+  - paragraph: Krigen i Sudan er verdens største humanitære krise, men også den mest oversette. Mange mennesker er drept, skadet, tvunget på flukt og utsatt for seksuelle overgrep. Familier lever på randen av overlevelse. Millioner har mistet alt de eier, og vet ikke hvordan de skal holde barna sine i live. Det er mangel på rent vann, mat og helsehjelp. Barn og voksne er avhengig av nødhjelp for å overleve.
+  - heading "Hva gjør Røde Kors i Sudan?" [level=2]
+  - 'figure "På den mobile helseklinikken til Røde Kors utenfor Umdewein kan pasienter blant annet få medisinsk oppfølging, vaksiner og hjelp fra jordmor. Foto: Truls Brekke / Røde Kors."':
+    - img "dame i Sudan får helsehjelp"
+    - text: "På den mobile helseklinikken til Røde Kors utenfor Umdewein kan pasienter blant annet få medisinsk oppfølging, vaksiner og hjelp fra jordmor. Foto: Truls Brekke / Røde Kors."
+  - paragraph: "Vi gjør det vi kan for å hjelpe. Dette er noe av det Røde Kors-bevegelsen gjør i Sudan:"
+  - list:
+    - listitem: • Bidrar til å gjenopprette kontakten mellom familiemedlemmer
+    - listitem: • Gir helsehjelp gjennom helsesentre, mobile klinikker og kirurgiske enheter som behandler krigsskadde og gir rehabilitering til mennesker med livsvarige skader
+    - listitem: • Bidrar med helsefremmende arbeid og forebygging av kolera
+    - listitem: • Sykdomsovervåking for å hindre utbrudd av epidemier
+    - listitem: • Gir støtte til ofre for kjønnsbasert vold
+  - paragraph:
+    - link "Les mer om arbeidet i Sudan.":
+      - /url: /vart-arbeid/internasjonal/afrika/sudan/
+  - heading "Møt Ibrahim som har fått hjelp i Sudan:" [level=2]
+  - 'figure "Ibrahim overlevde mot alle odds. Foto: ICRC."':
+    - img "Ung gutt viser skadene i Sudan"
+    - text: "Ibrahim overlevde mot alle odds. Foto: ICRC."
+  - paragraph: Da granatene traff markedet trodde alle at Ibrahim var blant de døde. Ingen trodde han ville overleve med splintskader i magen og brystet. Han ble fraktet til Røde Kors' helseklinikk, hvor han ble operert. Heldigvis var operasjonen vellykket og han overlevde.
+  - heading "Hva går donasjonen min til?" [level=2]
+  - paragraph: Når du støtter Røde Kors’ nødhjelpsarbeid, går pengene til ulike deler av verden og der behovet er størst. Med din støtte kan flere barn og voksne få hjelp. Av donasjoner fra givere som deg går 90 prosent til å gjennomføre hjelpearbeidet. 6 prosent går til å skaffe nye midler og 4 prosent til administrasjon.
+  - heading "Eksempler på hva ditt bidrag går til" [level=3]
+  - text: 1 par krykker 150 kroner Hygienepakke til baby 260 kroner Medisiner og bandasjer 350 kroner
+  - link "Gi nå!":
+    - /url: /link/1f81ec448939401aa3898ee5907233b1.aspx#sudan
+    - text: Gi nå!
+    - img
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

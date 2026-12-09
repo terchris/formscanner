@@ -1,0 +1,42 @@
+### frame https://rodekors.webinargeek.com/forstehjelpskurs
+- img "Norges Røde Kors logo"
+- button "NB"
+- button "Bytt til mørkt tema"
+- img "Digitalt førstehjelpskurs header image"
+- text: Ikke lenger tilgjengelig
+- heading "Digitalt førstehjelpskurs" [level=1]
+- text: Webinaret er ikke tilgjengelig
+- heading "Om digitale førstehjelpskurs fra Røde Kors" [level=2]
+- paragraph: "Dette skal vi snakke om på kurset:"
+- list:
+  - listitem:
+    - paragraph: Egensikkerhet
+  - listitem:
+    - paragraph: Varsling
+  - listitem:
+    - paragraph: Frie luftveier
+  - listitem:
+    - paragraph: Hjerte- og lungeredning
+  - listitem:
+    - paragraph: Bruk av hjertestarter
+  - listitem:
+    - paragraph: Ulike skader og symptomer
+  - listitem:
+    - paragraph: Ta vare på deg selv som hjelper
+- paragraph:
+  - strong: Språk
+  - text: ": Norsk"
+- paragraph: Digitale førstehjelpskurs i regi av Norges Røde Kors er ment som en oppfriskning og bevisstgjøring av de enkle tiltakene som redder liv og begrenser skade. Digitale førstehjelpskurs bør ses på som et supplement til og ikke en fullgod erstatning for ordinære førstehjelpskurs hvor en er i samme rom som instruktøren.
+- paragraph:
+  - emphasis: Merk at disse kursene ikke er godkjent som årlig resertifiseing for yrker som krever dette, for eksempel elektrikere og enkelte typer helsepersonell.
+- heading "Organization highlight" [level=2]
+- img "Norges Røde Kors logo"
+- paragraph: Røde Kors er Norges største, frivillige humanitære organisasjon. Vi er en støtteaktør for norske myndigheter, og aktivitetene våre støtter og utfyller det offentlige tjenestetilbudet.
+- link "Facebook":
+  - /url: https://www.facebook.com/rodekors
+- img
+- heading "Dette webinaret er ikke lenger tilgjengelig." [level=2]
+- link "Driftet av":
+  - /url: https://www.webinargeek.com/try/made-with-webinargeek
+  - text: Driftet av
+  - img

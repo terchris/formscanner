@@ -1,0 +1,4267 @@
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required":
+      - img "Required": 
+    - text: Kjønn
+  - group "Required -Kjønn":
+    - radiogroup:
+      - radio "Mann"
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann"
+      - radio "Kvinne" [checked]
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann"
+      - radio "Kvinne"
+      - radio "Ikke-binær" [checked]
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei" [checked]
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required":
+      - img "Required": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei" [checked]
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne" [checked]
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann"
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær" [checked]
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn" [checked]
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner" [checked]
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn"
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet" [checked]
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn" [checked]
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja" [checked]
+  - text: Ja
+  - radio "Nei"
+  - text: Nei Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer"
+  - text:  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn" [checked]
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei" [checked]
+  - text: Nei  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei"
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn" [checked]
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja" [checked]
+  - text: Ja
+  - radio "Nei"
+  - text: Nei Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer"
+  - text:  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja" [checked]
+  - text: Ja
+  - radio "Nei"
+  - text: Nei Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer"
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - heading "Informasjon om den foresatte som skal fungere som kontaktperson på oppholdet" [level=1]
+  - group "Fornavn":
+    - button
+    - text: Fornavn
+  - textbox "Fornavn":
+    - /placeholder: ""
+  - group "Etternavn":
+    - button
+    - text: Etternavn
+  - textbox "Etternavn":
+    - /placeholder: ""
+  - group "Alder":
+    - button
+    - text: Alder
+  - combobox "Alder"
+  - group "Kjønn":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Kjønn
+  - group "Required filled -Kjønn":
+    - radiogroup:
+      - radio "Mann" [checked]
+      - radio "Kvinne"
+      - radio "Ikke-binær"
+  - group "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger":
+    - /placeholder: ""
+  - group "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - button "Required Filled":
+      - img "Required Filled": 
+    - text: Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - group "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?":
+    - radiogroup:
+      - radio "Ja" [checked]
+      - radio "Nei"
+  - group "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - button
+    - text: Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer":
+    - /placeholder: ""
+  - group "E-post":
+    - button
+    - text: E-post
+  - textbox "E-post":
+    - /placeholder: ""
+  - group "Gjenta e-postadressen":
+    - button
+    - text: Gjenta e-postadressen
+  - textbox "Gjenta e-postadressen":
+    - /placeholder: ""
+  - group "Telefon":
+    - button
+    - text: Telefon
+  - textbox "Telefon":
+    - /placeholder: ""
+  - group "Postnummer":
+    - button
+    - text: Postnummer
+  - textbox "Postnummer":
+    - /placeholder: ""
+  - group "Read only - Sted":
+    - button
+    - text: Sted
+  - textbox "Sted":
+    - /placeholder: ""
+  - group "Adresse":
+    - button
+    - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: ""
+  - paragraph:
+    - heading "Informasjon om familiemedlemmer som skal være med på oppholdet" [level=1]
+  - text:  Fornavn
+  - textbox "Fornavn"
+  - text: " Alder:"
+  - combobox "Alder:":
+    - option "-- Ingen --" [selected]
+    - option "0"
+    - option "1"
+    - option "2"
+    - option "3"
+    - option "4"
+    - option "5"
+    - option "6"
+    - option "7"
+    - option "8"
+    - option "9"
+    - option "10"
+    - option "11"
+    - option "12"
+    - option "13"
+    - option "14"
+    - option "15"
+    - option "16"
+    - option "17"
+    - option "18"
+    - option "19"
+    - option "20"
+    - option "21"
+    - option "22"
+    - option "23"
+    - option "24"
+    - option "25"
+    - option "26"
+    - option "27"
+    - option "28"
+    - option "29"
+    - option "30"
+    - option "31"
+    - option "32"
+    - option "33"
+    - option "34"
+    - option "35"
+    - option "36"
+    - option "37"
+    - option "38"
+    - option "39"
+    - option "40"
+    - option "41"
+    - option "42"
+    - option "43"
+    - option "44"
+    - option "45"
+    - option "46"
+    - option "47"
+    - option "48"
+    - option "49"
+    - option "50"
+    - option "51"
+    - option "52"
+    - option "53"
+    - option "54"
+    - option "55"
+    - option "56"
+    - option "57"
+    - option "58"
+    - option "59"
+    - option "60"
+    - option "61"
+    - option "62"
+    - option "63"
+    - option "64"
+    - option "65"
+    - option "66"
+    - option "67"
+    - option "68"
+    - option "69"
+    - option "70"
+    - option "71"
+    - option "72"
+    - option "73"
+    - option "74"
+    - option "75"
+    - option "76"
+    - option "77"
+    - option "78"
+    - option "79"
+    - option "80"
+    - option "81"
+    - option "82"
+    - option "83"
+    - option "84"
+    - option "85"
+    - option "86"
+    - option "87"
+    - option "88"
+    - option "89"
+    - option "90"
+    - option "91"
+    - option "92"
+    - option "93"
+    - option "94"
+    - option "95"
+    - option "96"
+    - option "97"
+    - option "98"
+    - option "99"
+  - text: " Kjønn:"
+  - radio "Mann" [checked]
+  - text: Mann
+  - radio "Kvinne"
+  - text: Kvinne
+  - radio "Ikke-binær"
+  - text: "Ikke-binær  Relasjon til foresatt:"
+  - radio "Barn" [checked]
+  - text: Barn
+  - radio "Partner"
+  - text: Partner
+  - radio "Annet"
+  - text: Annet  Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja" [checked]
+  - text: Ja
+  - radio "Nei"
+  - text: Nei Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer
+  - textbox "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer"
+  - text:  Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?
+  - radio "Ja"
+  - text: Ja
+  - radio "Nei" [checked]
+  - text: Nei
+  - button "Legg til flere familiemedlemmer"
+  - table:
+    - rowgroup:
+      - row "Tilbake Neste":
+        - cell:
+          - paragraph
+        - cell "Tilbake":
+          - button "Tilbake"
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 2 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status

@@ -1,0 +1,512 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send\", a final submit",
+    "step": 2
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "r2506640caf9e4990973f4b5c171fd01b",
+        "required": false,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "2. Etternavn Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "3. Fornavn Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "4. Tilhørighet lokalråd Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "5. Tilhørighet distrikt Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "6. Medlemsnummer Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "7. Din e-postadresse Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "8. Ditt mobilnummer Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "9. Korpsleders navn Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "10. Mobil til korpsleder Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "11. E-postadresse til korpleder Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "12. Organisasjonsnummer til din lokalforening (må ha dette for å kunne sende EHF-faktura!) Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "13. Navn på lokalforening (fakturamottakeren) Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "14. Adresse til lokalforening Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "15. Postnummer til lokalforening Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "16. Fakturamerking Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "17. Matallergier Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "18. Er det spesielle hensyn/forutsetninger vi skal ta til deg under kurset? (kun kurskoordinator, kursleder og faglig leder har tilgang til dette skjemaet. Opplysningene slettes etter endt kurs) Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r424bf6c0511d4ec3a0b883c50c0a4321",
+        "required": false,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "19. Kan du ta med egen nødnett-terminal? Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ree23625305334eb198fcb4be5c67be70",
+        "required": false,
+        "choices": [
+          {
+            "value": "Fly til Gardermoen - trenger transport videre til Merket",
+            "label": "Fly til Gardermoen - trenger transport videre til Merket"
+          },
+          {
+            "value": "Tog til Gol",
+            "label": "Tog til Gol"
+          },
+          {
+            "value": "Kjører egen bil",
+            "label": "Kjører egen bil"
+          },
+          {
+            "value": "Kjører korpsbil 5-seter",
+            "label": "Kjører korpsbil 5-seter"
+          },
+          {
+            "value": "Kjører korpsbil 9-seter",
+            "label": "Kjører korpsbil 9-seter"
+          },
+          {
+            "value": "",
+            "label": "Annet svar"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 1000,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Annet svar",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r217cd07aa4b34ac3b13f8f1cc8592e77",
+        "required": false,
+        "choices": [
+          {
+            "value": "Ja, jeg ønsker overnatting fra tirsdag",
+            "label": "Ja, jeg ønsker overnatting fra tirsdag"
+          },
+          {
+            "value": "Nei, jeg kommer til kursstart klokken 09.00 onsdag",
+            "label": "Nei, jeg kommer til kursstart klokken 09.00 onsdag"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "21. Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.? Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+      "value": "Ja"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "19. Kan du ta med egen nødnett-terminal? Enkeltvalg.",
+      "value": "Ja"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "19. Kan du ta med egen nødnett-terminal? Enkeltvalg.",
+      "value": "Nei"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+      "value": "Fly til Gardermoen - trenger transport videre til Merket"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+      "value": "Tog til Gol"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+      "value": "Kjører egen bil"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+      "value": "Kjører korpsbil 5-seter"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+      "value": "Kjører korpsbil 9-seter"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+      "value": "Annet svar"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "21. Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.? Enkeltvalg.",
+      "value": "Ja, jeg ønsker overnatting fra tirsdag"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "21. Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.? Enkeltvalg.",
+      "value": "Nei, jeg kommer til kursstart klokken 09.00 onsdag"
+    }
+  ],
+  "notes": []
+}

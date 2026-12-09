@@ -1,0 +1,36 @@
+### frame https://folkerett.typeform.com/nyhetsbrev
+- banner:
+  - progressbar "Form progress"
+- main:
+  - img "Røde kors liten"
+  - group "Question 1 of 2 Ja takk, jeg mottar gjerne nyhetsbrev om undervisningsopplegg fra Røde Kors. (Skriv inn e-postadresse)This question is required.":
+    - text: 1 Ja takk, jeg mottar gjerne nyhetsbrev om undervisningsopplegg fra Røde Kors. (Skriv inn e-postadresse)* First name
+    - textbox "Enter your first name":
+      - /placeholder: Jane
+    - text: Email*
+    - textbox "Enter your email address":
+      - /placeholder: name@example.com
+    - button "OK Next question": OK
+  - group "Question 2 of 2 Hvilket trinn underviser du på (primært)?":
+    - text: 2 Hvilket trinn underviser du på (primært)?
+    - group "Hvilket trinn underviser du på (primært)?":
+      - text: Hvilket trinn underviser du på (primært)?
+      - radiogroup:
+        - radio "1.-4. trinn" [checked]
+        - radio "5.-7. trinn"
+        - radio "8.-10. trinn"
+        - radio "11.-13. trinn"
+        - radio "Voksenoppæring"
+        - radio "Underviser ikke"
+    - button "Submit answers" [disabled]: Submit
+- contentinfo:
+  - navigation:
+    - button "Navigate to previous question" [disabled]:
+      - img
+    - button "Navigate to next question":
+      - img
+    - link "Powered by *Typeform* (opens in a new tab)":
+      - /url: https://www.typeform.com/explore/?utm_campaign=zLj5JJgU&utm_source=typeform.com-01EF41VZC7F2QEGGPQGQJTAFXM-professional&utm_medium=typeform&utm_content=typeform-footer&utm_term=EN
+      - img "Powered by Typeform"
+- status
+- status

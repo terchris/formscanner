@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/terchris/formscanner/output/schema/form.schema.json",
+  "title": "formscanner: one form",
+  "description": "Every field of one form, as formscanner read it. One file per FormURL in input/forms.csv: output/forms/<key>.json. The field names here are formscanner's own (D6); each field keeps the form's own id or name beside them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "key", "formUrl", "rows", "linkedFrom", "platform", "platformFormId", "title", "read", "steps", "fields", "hiddenFields", "notRead"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "key": {
+      "description": "The form key: host and whole path, plus a short hash when the query picks the form. Depends on the FormURL alone.",
+      "type": "string", "pattern": "^[a-z0-9.-]+--[a-z0-9.-]+(--[0-9a-f]{8})?$"
+    },
+    "formUrl": { "description": "As written in input/forms.csv.", "type": "string", "format": "uri" },
+    "rows": {
+      "description": "Line numbers in input/forms.csv this FormURL is on; the header is line 1.",
+      "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "integer", "minimum": 2 }
+    },
+    "linkedFrom": {
+      "description": "The Lenke (rk.no) values of those rows; empty ones left out.",
+      "type": "array", "items": { "type": "string", "format": "uri" }
+    },
+    "platform": {
+      "description": "What draws the form.",
+      "enum": ["episerver-forms", "rodekors-script", "rodekors-server", "mittrodekors", "dialogapi", "icrc", "msforms", "hubspot", "typeform", "servicenow", "webinargeek", "eqtiming", "other"]
+    },
+    "platformFormId": {
+      "description": "The form's id on its platform (Microsoft Forms id, HubSpot formId, Typeform id, ServiceNow sys_id), when there is one.",
+      "type": ["string", "null"]
+    },
+    "title": { "description": "The form's heading as a person sees it.", "type": ["string", "null"] },
+    "read": { "$ref": "#/$defs/read" },
+    "steps": {
+      "description": "The form's steps or sections in order. A form with no steps has one.",
+      "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/step" }
+    },
+    "fields": { "type": "array", "items": { "$ref": "#/$defs/field" } },
+    "hiddenFields": {
+      "description": "Fields the form sends by itself, never shown to a person.",
+      "type": "array", "items": { "$ref": "#/$defs/hiddenField" }
+    },
+    "notRead": {
+      "description": "What could not be read on this form, and why. Also listed in output/not-read.md.",
+      "type": "array", "items": { "$ref": "#/$defs/notRead" }
+    }
+  },
+  "$defs": {
+    "source": {
+      "description": "Where a value was read: the platform's own definition, the HTML, the accessibility snapshot, or the step walker.",
+      "enum": ["definition", "html", "snapshot", "walk"]
+    },
+    "read": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["at", "finalUrl", "httpStatus", "clientName", "sources", "walk", "typedTestValues"],
+      "properties": {
+        "at": { "description": "When the visit began.", "type": "string", "format": "date-time" },
+        "finalUrl": { "description": "Where the FormURL led after redirects and the one link of D8.", "type": "string", "format": "uri" },
+        "httpStatus": { "type": "integer" },
+        "clientName": { "type": "string" },
+        "sources": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/source" } },
+        "walk": { "$ref": "#/$defs/walk" },
+        "typedTestValues": {
+          "description": "True when the walker typed a test value into this form (D15). runs/<date>.json says which and where.",
+          "type": "boolean"
+        }
+      }
+    },
+    "walk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["result"],
+      "properties": {
+        "result": { "enum": ["complete", "stopped", "not-walked"] },
+        "stoppedAt": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["step", "reason", "detail"],
+          "properties": {
+            "step": { "type": "integer", "minimum": 1 },
+            "reason": {
+              "description": "D16's stops, and the walker's own.",
+              "enum": ["final-submit", "payment", "bankid", "bank", "login", "captcha", "test-value-refused", "unsure", "error"]
+            },
+            "detail": { "type": "string" }
+          }
+        }
+      },
+      "if": { "properties": { "result": { "const": "stopped" } } },
+      "then": { "properties": { "stoppedAt": true }, "required": ["stoppedAt"] },
+      "else": { "properties": { "stoppedAt": false } }
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["number", "title", "condition"],
+      "properties": {
+        "number": { "type": "integer", "minimum": 1 },
+        "title": { "type": ["string", "null"] },
+        "condition": { "$ref": "#/$defs/condition" }
+      }
+    },
+    "condition": {
+      "description": "What shows it. null: always shown.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text", "dependsOn", "values"],
+          "properties": {
+            "text": { "description": "The condition in words, as read.", "type": "string" },
+            "dependsOn": { "description": "The name of the field whose answer shows it, when known.", "type": ["string", "null"] },
+            "values": { "description": "The answers that show it.", "type": "array", "items": { "type": "string" } }
+          }
+        }
+      ]
+    },
+    "choice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "label"],
+      "properties": {
+        "value": { "description": "What the form sends, when known.", "type": ["string", "null"] },
+        "label": { "description": "What a person sees.", "type": "string" }
+      }
+    },
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "formId", "label", "type", "required", "choices", "maxLength", "pattern", "step", "condition", "seenBy", "disagreements"],
+      "properties": {
+        "name": {
+          "description": "formscanner's name for the field, unique in the form (D6).",
+          "type": "string", "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "formId": { "description": "The field id or name as the form has it; null when no source gave one.", "type": ["string", "null"] },
+        "label": { "description": "The Norwegian label a person sees.", "type": ["string", "null"] },
+        "type": {
+          "enum": ["text", "textarea", "email", "tel", "number", "date", "datetime", "postcode", "url", "select", "radio", "checkbox", "checkboxes", "consent", "rating", "file", "amount", "other"]
+        },
+        "required": { "description": "null when no source says.", "type": ["boolean", "null"] },
+        "choices": { "description": "For select, radio and checkboxes; null for the others.", "type": ["array", "null"], "items": { "$ref": "#/$defs/choice" } },
+        "maxLength": { "type": ["integer", "null"], "minimum": 1 },
+        "pattern": { "description": "A format the form checks, as the form gives it.", "type": ["string", "null"] },
+        "step": { "type": "integer", "minimum": 1 },
+        "condition": { "$ref": "#/$defs/condition" },
+        "seenBy": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/source" } },
+        "disagreements": {
+          "description": "Where two sources gave different values; both kept.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["property", "bySource"],
+            "properties": {
+              "property": { "type": "string" },
+              "bySource": {
+                "type": "object",
+                "minProperties": 2,
+                "propertyNames": { "$ref": "#/$defs/source" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "hiddenField": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "value", "tokenLike", "seenBy"],
+      "properties": {
+        "name": { "type": "string" },
+        "value": { "description": "null when token-like: a token's value is never kept.", "type": ["string", "null"] },
+        "tokenLike": { "type": "boolean" },
+        "seenBy": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/source" } }
+      },
+      "if": { "properties": { "tokenLike": { "const": true } } },
+      "then": { "properties": { "value": { "type": "null" } } }
+    },
+    "notRead": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["what", "reason"],
+      "properties": {
+        "what": { "description": "What was not read: a step, a field, the whole form.", "type": "string" },
+        "reason": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,329 @@
+### frame https://nor.reach.icrc.org/contact-form/
+- banner:
+  - link "Contoso Limited":
+    - /url: /contact-form?lang=nb
+    - img "Contoso Limited"
+  - img "Restoring Family Links"
+  - navigation "Language Navigation":
+    - list:
+      - listitem:
+        - img
+        - link "Norsk bokmål":
+          - /url: "#?lang=nb"
+- dialog:
+  - document:
+    - link "Contoso Limited":
+      - /url: /contact-form?lang=nb
+      - img "Contoso Limited"
+    - img "Restoring Family Links"
+    - img
+    - button "English"
+    - button "Norsk bokmål"
+- main:
+  - paragraph: Kontakt Norges Røde Kors – Restoring Family Links
+  - paragraph:
+    - text: "Ved å fylle ut dette skjemaet kan vi hjelpe deg videre med dine spørsmål. Velg først området du trenger hjelp med, og beskriv saken din i mer detalj. Vi trenger også navnet ditt og kontaktopplysninger. Det er viktig at du oppgir en e-postadresse eller et telefonnummer hvor vi kan nå deg. Du kan velge om du vil bli kontaktet på norsk eller engelsk. Når vi har mottatt henvendelsen din, vil vi kontakte deg så snart vi kan. For å få hjelp fra Norges Røde Kors må du bo i Norge. Hvis du er utenfor Norge, vennligst kontakt Røde Kors eller Røde Halvmåne i landet du befinner deg i. Finn korrekt kontaktinformasjon via denne lenken:"
+    - link "Family Links":
+      - /url: https://familylinks.icrc.org/index.php/directory
+      - strong: Family Links
+  - img "image 31-PhotoRoom 1"
+  - group "General":
+    - text: Hvordan kan vi hjelpe deg? *
+    - combobox "Hvordan kan vi hjelpe deg? *" [invalid]:
+      - option "Velge" [selected]
+      - option "Bekreftelse og dokumentasjon - Jeg trenger en bekreftelse på fengsling"
+      - option "Røde Kors melding - Jeg ønsker å sende en Røde Kors-melding til mine pårørende"
+      - option "Oppsporing - Jeg har mistet kontakten med familien min og trenger hjelp til å lete etter dem"
+      - option "Oppsporing 2. verdenskrig - Jeg søker etter informasjon om hva som skjedde med mine pårørende under andre verdenskrig."
+      - option "Annet"
+    - text: Beskriv hva du trenger hjelp med *
+    - textbox "Description"
+    - group:
+      - radiogroup:
+        - text: Gjelder denne forespørselen deg eller en annen person? Velg «Den gjelder meg» hvis forespørselen gjelder deg selv. Velg «Den gjelder en annen person» hvis du sender inn forespørselen på vegne av en annen person og vil være kontaktperson for kommunikasjon om forespørselen.
+        - radio "Den gjelder meg" [checked]
+        - text: Den gjelder meg
+        - radio "Den gjelder en annen person (jeg er kontaktperson)"
+        - text: Den gjelder en annen person (jeg er kontaktperson)
+    - text: Fornavn
+    - textbox "Fornavn"
+    - text: Etternavn
+    - textbox "Etternavn"
+    - text: Adresse
+    - textbox "Adresse"
+    - text: Fylke
+    - textbox "Fylke"
+    - text: Postnummer
+    - textbox "Postnummer"
+    - text: Sted
+    - textbox "Sted"
+    - text: Land
+    - combobox "Land":
+      - option "Velge"
+      - option "Afghanistan"
+      - option "Albanien"
+      - option "Algeriet"
+      - option "Andorra"
+      - option "Angola"
+      - option "Antigua"
+      - option "Argentina"
+      - option "Armenien"
+      - option "Australien"
+      - option "Österrike"
+      - option "Azerbajdzjan"
+      - option "Bahamas"
+      - option "Bahrain"
+      - option "Bangladesh"
+      - option "Barbados"
+      - option "Vitryssland"
+      - option "Belgien"
+      - option "Belize"
+      - option "Benin"
+      - option "Bhutan"
+      - option "Bolivia"
+      - option "Bosnien-Hercegovina"
+      - option "Botswana"
+      - option "Brasilien"
+      - option "Brunei"
+      - option "Bulgarien"
+      - option "Burkina Faso"
+      - option "Burundi"
+      - option "Kambodja"
+      - option "Kamerun"
+      - option "Kanada"
+      - option "Kap Verde"
+      - option "Centralafrikanska republiken"
+      - option "Tchad"
+      - option "Chile"
+      - option "Kina"
+      - option "Colombia"
+      - option "Komorerna"
+      - option "Kongo - Brazzaville"
+      - option "Kongo - Kinshasa"
+      - option "Kock"
+      - option "Costa Rica"
+      - option "Kroatien"
+      - option "Kuba"
+      - option "Cypern"
+      - option "Tjeckien"
+      - option "Danmark"
+      - option "Djibouti"
+      - option "Dominica"
+      - option "Dominikanska republiken"
+      - option "Östtimor (används inte längre)"
+      - option "Ecuador"
+      - option "Egypten"
+      - option "El Salvador"
+      - option "Ekvatorialguinea"
+      - option "Eritrea"
+      - option "Estland"
+      - option "Etiopien"
+      - option "Fiji"
+      - option "Finland"
+      - option "Frankrike"
+      - option "Gabon"
+      - option "Gambia"
+      - option "Georgien"
+      - option "Tyskland"
+      - option "Ghana"
+      - option "Grekland"
+      - option "Grenada"
+      - option "Guatemala"
+      - option "Guinea"
+      - option "Guinea-Bissau"
+      - option "Guyana"
+      - option "Haiti"
+      - option "Heliga stolen"
+      - option "Honduras"
+      - option "Ungern"
+      - option "Island"
+      - option "Indien"
+      - option "Indonesien"
+      - option "Iran"
+      - option "Irak"
+      - option "Irland"
+      - option "Israel"
+      - option "Italien"
+      - option "Elfenbenskusten"
+      - option "Jamaica"
+      - option "Japan"
+      - option "Jordanien"
+      - option "Kazakstan"
+      - option "Kenya"
+      - option "Kiribati"
+      - option "Kosovo"
+      - option "Kuwait"
+      - option "Kirgizistan"
+      - option "Laos"
+      - option "Lettland"
+      - option "Libanon"
+      - option "Lesotho"
+      - option "Liberia"
+      - option "Libyen"
+      - option "Liechtenstein"
+      - option "Litauen"
+      - option "Luxemburg"
+      - option "Makedonien"
+      - option "Madagaskar"
+      - option "Malawi"
+      - option "Malaysia"
+      - option "Maldiverna"
+      - option "Mali"
+      - option "Malta"
+      - option "Marshall"
+      - option "Mauretanien"
+      - option "Mauritius"
+      - option "Mexico"
+      - option "Mikronesien"
+      - option "Moldavien"
+      - option "Monaco"
+      - option "Mongoliet"
+      - option "Montenegro"
+      - option "Marocko"
+      - option "Moçambique"
+      - option "Myanmar"
+      - option "Namibia"
+      - option "Nauru"
+      - option "Nepal"
+      - option "Nederländerna"
+      - option "Neutral zon"
+      - option "Nya Zeeland"
+      - option "Nicaragua"
+      - option "Niger"
+      - option "Nigeria"
+      - option "Niue"
+      - option "Nordkorea"
+      - option "Norge" [selected]
+      - option "Ej angivet"
+      - option "Oman"
+      - option "Pakistan"
+      - option "Palau"
+      - option "Palestina"
+      - option "Panama"
+      - option "Papua"
+      - option "Paraguay"
+      - option "Peru"
+      - option "Filippinerna"
+      - option "Polen"
+      - option "Portugal"
+      - option "Qatar"
+      - option "Rumänien"
+      - option "Ryssland"
+      - option "Rwanda"
+      - option "Saint Kitts"
+      - option "Saint Lucia"
+      - option "Saint Vincent"
+      - option "Samoa"
+      - option "San Marino"
+      - option "São Tomé"
+      - option "Saudiarabien"
+      - option "Senegal"
+      - option "Serbien"
+      - option "Serbien och Montenegro (används inte längre)"
+      - option "Seychellerna"
+      - option "Sierra Leone"
+      - option "Singapore"
+      - option "Slovakien"
+      - option "Slovenien"
+      - option "Solomon"
+      - option "Somalia"
+      - option "Sydafrika"
+      - option "Sydkorea"
+      - option "Sydsudan"
+      - option "Sovjetunionen (URSS)"
+      - option "Spanien"
+      - option "Sri Lanka"
+      - option "Statslös"
+      - option "Sudan"
+      - option "Surinam"
+      - option "Swaziland"
+      - option "Sverige"
+      - option "Schweiz"
+      - option "Syrien"
+      - option "Taiwan"
+      - option "Tadzjikistan"
+      - option "Tanzania"
+      - option "Thailand"
+      - option "Östtimor"
+      - option "Togo"
+      - option "Tonga"
+      - option "Trinidad och Tobago"
+      - option "Tunisien"
+      - option "Turkiet"
+      - option "Turkmenistan"
+      - option "Tuvalu"
+      - option "Uganda"
+      - option "Ukraina"
+      - option "Förenade Arabemiraten"
+      - option "Storbritannien"
+      - option "USA"
+      - option "Okänd"
+      - option "Uruguay"
+      - option "Uzbekistan"
+      - option "Vanuatu"
+      - option "Venezuela"
+      - option "Vietnam"
+      - option "Västsahara"
+      - option "Jemen"
+      - option "Jugoslavien (används inte längre)"
+      - option "Zambia"
+      - option "Zimbabwe"
+    - text: Jeg ønsker å bli kontaktet via
+    - combobox "Jeg ønsker å bli kontaktet via":
+      - option "Velge" [selected]
+      - option "Telefon"
+      - option "E-Post"
+      - option "SMS"
+    - text: Jeg foretrekker at vi snakker på
+    - combobox "Jeg foretrekker at vi snakker på":
+      - option "Velge" [selected]
+      - option "Norsk"
+      - option "Engelsk"
+    - text: Telefon
+    - combobox "Telephone country code": "+47"
+    - textbox "Telefon":
+      - /placeholder: Provide a telephone number
+    - text: E-post
+    - textbox "E-post"
+    - text: Hvordan fant du oss? *
+    - combobox "Hvordan fant du oss? *" [invalid]:
+      - option "Velge" [selected]
+      - option "Brosjyre"
+      - option "Venn eller familie"
+      - option "Migrasjonsmyndighet"
+      - option "Annet"
+      - option "Radio"
+      - option "Red Cross"
+      - option "Sosiale medier"
+      - option "Sosialtjeneste"
+    - text: Jeg forstår at Røde Kors behandler informasjonen jeg har gitt i samsvar med organisasjonens rutiner for personvern. *
+    - link "document--view":
+      - /url: https://www.rodekors.no/om/personvern/
+      - img "document--view"
+    - checkbox "Consent to store personal data"
+    - text: Ja
+  - img "This is a CAPTCHA image, use shortcut Ctrl + Alt + P to play the alphabet audio for this image"
+  - link "Generate a new image":
+    - /url: javascript:__doPostBack('ctl00$ContentContainer$EntityFormControl_3b24d4476a06f011bae200224874719b$EntityFormControl_3b24d4476a06f011bae200224874719b_EntityFormView$captcha$CaptchaLinkButton','')?lang=nb
+  - link "Play the audio code":
+    - /url: "#?lang=nb"
+  - alert "The new image is ready"
+  - paragraph:
+    - textbox "Enter the code from the image"
+    - text: Enter the code from the image
+  - button "SENDE"
+- contentinfo:
+  - heading "Trenger du hjelp? Kontakt oss" [level=2]
+  - paragraph:
+    - text: Send oss en
+    - link "e-post":
+      - /url: mailto:tracingsupport@redcross.no?subject=RFL Portal&lang=nb
+    - text: så kontakter vi deg så snart som mulig.
+  - link "":
+    - /url: "#?lang=nb"
+  - paragraph: International Committee of the Red Cross © 2026. All rights reserved.
+- banner:
+  - alertdialog "Ved å gå inn på dette nettstedet samtykker du til bruk av teknologier som informasjonskapsler og analyseverktøy for å tilpasse innhold og annonsering, samt for å tilby funksjoner for sosiale medier. Dette brukes til å analysere trafikk på nettstedet, slik at vi kan forstå besøkendes preferanser og forbedre tjenestene våre.":
+    - paragraph: Ved å gå inn på dette nettstedet samtykker du til bruk av teknologier som informasjonskapsler og analyseverktøy for å tilpasse innhold og annonsering, samt for å tilby funksjoner for sosiale medier. Dette brukes til å analysere trafikk på nettstedet, slik at vi kan forstå besøkendes preferanser og forbedre tjenestene våre.
+    - button "JEG SAMTYKKER"
+    - button "Nei takk"

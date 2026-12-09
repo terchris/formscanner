@@ -1,0 +1,560 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T13:30:45.663Z",
+  "finished": "2026-12-09T13:34:38.243Z",
+  "forms": [
+    {
+      "key": "rodekors.service-now.com--ffa--22d4c55f",
+      "formUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+      "at": "2026-12-09T13:30:45.896Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+      "platform": "servicenow",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://rodekors.service-now.com/ffa",
+          "controls": 96
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 8,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/widget/65b15f181b23f410a78ca75ee54bcb73",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/xmlhttp.do",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/widget/65b15f181b23f410a78ca75ee54bcb73",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "test-value-refused",
+          "detail": "the step did not move on after the test values were typed",
+          "step": 2
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i det lokale hjelpeapparat"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Frivillig i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Som privatperson"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Frivillig i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Som privatperson"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Kjønn",
+            "value": "Mann"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Kjønn",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Kjønn",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Mann",
+            "value": "Mann"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Mann",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Mann",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Barn",
+            "value": "Barn"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Barn",
+            "value": "Partner"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Barn",
+            "value": "Annet"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Kjønn",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Kjønn",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "genderinput_1",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "genderinput_1",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "relationinput_1",
+            "value": "Partner"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "relationinput_1",
+            "value": "Annet"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "physicalinput_1",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "mentalinput_1",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Fornavn",
+            "value": "Formscanner"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Etternavn",
+            "value": "Test"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Alder",
+            "value": "10"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger",
+            "value": "Formscanner Test"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+            "value": "Formscanner Test"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "E-post",
+            "value": "formscanner-test@example.invalid"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Gjenta e-postadressen",
+            "value": "formscanner-test@example.invalid"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Telefon",
+            "value": "00000000"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Postnummer",
+            "value": "0001"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Adresse",
+            "value": "Testveien 1"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "key": "www.mittrodekors.no--kontaktoss",
+  "formUrl": "https://www.mittrodekors.no/kontaktoss/",
+  "rows": [
+    7,
+    8
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/kontakt/",
+    "https://www.mittrodekors.no/kontaktoss/"
+  ],
+  "platform": "mittrodekors",
+  "platformFormId": null,
+  "title": "Kontakt oss | Mitt Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:45:10.071Z",
+    "finalUrl": "https://www.mittrodekors.no/kontaktoss/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"(a submit button with no text)\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "sok_her",
+      "formId": "search-input-home",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Søk her..",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_lastname",
+      "required": true,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "telefonnummer",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_phonenumber",
+      "required": true,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefonnummer",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$emailaddress",
+      "required": true,
+      "choices": null,
+      "maxLength": 100,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "sakstittel",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$title",
+      "required": true,
+      "choices": null,
+      "maxLength": 200,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Sakstittel",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "hva_gjelder_henvendelsen_din",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_domainroute",
+      "required": true,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velg"
+        },
+        {
+          "value": "875880000",
+          "label": "Medlemskap og giveravtale"
+        },
+        {
+          "value": "875880001",
+          "label": "Donasjoner, betaling og skattefradrag"
+        },
+        {
+          "value": "875880002",
+          "label": "Digitale tjenester for frivillige"
+        },
+        {
+          "value": "875880003",
+          "label": "Andre spørsmål for deg som frivillig"
+        },
+        {
+          "value": "875880004",
+          "label": "Innspill og behov til frivilligtjenester"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hva gjelder henvendelsen din?",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "frivilligtjeneste",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_digitalsolution",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "Velg"
+        },
+        {
+          "value": "875880000",
+          "label": "Læringsplattformen"
+        },
+        {
+          "value": "875880001",
+          "label": "Mitt Røde Kors"
+        },
+        {
+          "value": "875880002",
+          "label": "Frivilligadministrasjon"
+        },
+        {
+          "value": "875880003",
+          "label": "Felles ressursregister"
+        },
+        {
+          "value": "875880004",
+          "label": "Felles aksjonstøtteverktøy"
+        },
+        {
+          "value": "875880005",
+          "label": "SAR-rapportsystemet"
+        },
+        {
+          "value": "875880006",
+          "label": "KOVA"
+        },
+        {
+          "value": "875880007",
+          "label": "CIM"
+        },
+        {
+          "value": "875880008",
+          "label": "Annet"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Hva gjelder henvendelsen din? = Innspill og behov til frivilligtjenester",
+        "dependsOn": null,
+        "values": [
+          "Innspill og behov til frivilligtjenester"
+        ]
+      },
+      "disagreements": [],
+      "label": "Frivilligtjeneste",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "beskrivelse",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$description",
+      "required": true,
+      "choices": null,
+      "maxLength": 2000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Beskrivelse",
+      "type": "textarea",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "kunde_er_et_obligatorisk_felt",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$customerid_name",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kunde er et obligatorisk felt.",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "webnonauthenticated",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_webnonauthenticated",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "WebNonAuthenticated",
+      "type": "checkbox",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "legg_ved_en_fil",
+      "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Legg ved en fil",
+      "type": "file",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "__VIEWSTATE",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView_EntityName",
+      "value": "incident",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView_EntityID",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView_EntityState",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView_EntityStatus",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$customerid",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$customerid_entityname",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_Location",
+      "value": "CrmDocument",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_FormID",
+      "value": "0ffcec6b-e1f5-ef11-be1f-7c1e5236e851",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_FormType",
+      "value": "basic",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_InstanceId",
+      "value": "vzMs6ADDgpOassmDRa9XAZ7ZfwhKY/QRyxMEsjLy88ZmIgPSiSiLQUC2psjcp7s+y73iJgqZs3VJU4/YNS0y06CgMnJp3zlQsOx0GDNgNqnt3C8cyW85pD824vM3BuK5iIWjRJ2mzNl2QlLNjS82zqR2/9LUtRDrrZ+Zcea281YT5vcs6ROzppsmf4g+p4VXM++RFk7Ajhrfc3it+cfoAQ==",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_RegardingId",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_MaxFile",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_MaxFileSizeInKB",
+      "value": "94371840",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_SupportedFileType",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_SupportedMimeType",
+      "value": "*/*",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_SupportedType",
+      "value": "*/*,",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_AnnotationIds",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$CdnUrl",
+      "value": "https://content.powerapps.com/resource/powerappsportal",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__VIEWSTATEGENERATOR",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__VIEWSTATEENCRYPTED",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__EVENTVALIDATION",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

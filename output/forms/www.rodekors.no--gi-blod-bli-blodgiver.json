@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--gi-blod-bli-blodgiver",
+  "formUrl": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+  "rows": [
+    35
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/gi-blod/bli-blodgiver/"
+  ],
+  "platform": "rodekors-server",
+  "platformFormId": null,
+  "title": "Bli blodgiver - Røde Kors",
+  "read": {
+    "at": "2026-12-09T20:55:10.315Z",
+    "finalUrl": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"REGISTRER DEG SOM BLODGIVER! (a link to https://www.rodekors.no/gi-blod/bli-blodgiver/registrering/, not followed)\", a final submit",
+        "step": 11
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 3,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 4,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 5,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 6,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 7,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 8,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 9,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 10,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "veier_du_50_kg_eller_mer",
+      "formId": "1",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Veier du 50 kg eller mer?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "er_du_mellom_18_og_60_ar",
+      "formId": "2",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Er du mellom 18 og 60 år?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_du_norsk_personnummer_og_legitimasjon",
+      "formId": "3",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": null,
+      "disagreements": [],
+      "label": "Har du norsk personnummer og legitimasjon?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "behersker_du_norsk_sprak_muntlig_og_skriftlig",
+      "formId": "4",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 4,
+      "condition": null,
+      "disagreements": [],
+      "label": "Behersker du norsk språk muntlig og skriftlig?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "er_du_i_risikogruppe_for_hiv_hepatitt_eller_andr",
+      "formId": "5",
+      "required": true,
+      "choices": [
+        {
+          "value": "Nei",
+          "label": "Nei"
+        },
+        {
+          "value": "Ja",
+          "label": "Ja"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 5,
+      "condition": null,
+      "disagreements": [],
+      "label": "Er du i risikogruppe for HIV, hepatitt eller andre sykdommer som kan overføres med blod?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_du_noen_gang_hatt_alvorlig_allergisk_reaksjo",
+      "formId": "6",
+      "required": true,
+      "choices": [
+        {
+          "value": "Nei",
+          "label": "Nei"
+        },
+        {
+          "value": "Ja",
+          "label": "Ja"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 6,
+      "condition": null,
+      "disagreements": [],
+      "label": "Har du noen gang hatt alvorlig allergisk reaksjon som har resultert i legebesøk eller sykehusinnleggelse?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_du_en_kronisk_sykdom",
+      "formId": "7",
+      "required": true,
+      "choices": [
+        {
+          "value": "Nei",
+          "label": "Nei"
+        },
+        {
+          "value": "Ja",
+          "label": "Ja"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 7,
+      "condition": null,
+      "disagreements": [],
+      "label": "Har du en kronisk sykdom?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_du_hatt_kreft",
+      "formId": "8",
+      "required": true,
+      "choices": [
+        {
+          "value": "Nei",
+          "label": "Nei"
+        },
+        {
+          "value": "Ja",
+          "label": "Ja"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 8,
+      "condition": null,
+      "disagreements": [],
+      "label": "Har du hatt kreft?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_du_piercing_i_slimhinner_nese_tunge_kjonnsde",
+      "formId": "9",
+      "required": true,
+      "choices": [
+        {
+          "value": "Nei",
+          "label": "Nei"
+        },
+        {
+          "value": "Ja",
+          "label": "Ja"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 9,
+      "condition": null,
+      "disagreements": [],
+      "label": "Har du piercing i slimhinner (nese, tunge, kjønnsdeler)?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_du_oppholdt_deg_i_over_5_ar_tilsammen_i_afri",
+      "formId": "10",
+      "required": true,
+      "choices": [
+        {
+          "value": "Nei",
+          "label": "Nei"
+        },
+        {
+          "value": "Ja\n\n",
+          "label": "Ja"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 10,
+      "condition": null,
+      "disagreements": [],
+      "label": "Har du oppholdt deg i over 5 år tilsammen i Afrika sør for Sahara, eller er født i Amerika sør for USA, eller har en mor født i Amerika sør for USA?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/gi-blod",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "fid",
+      "value": "68834",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

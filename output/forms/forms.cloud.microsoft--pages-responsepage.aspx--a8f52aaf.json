@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "key": "forms.cloud.microsoft--pages-responsepage.aspx--a8f52aaf",
+  "formUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+  "rows": [
+    31
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/hjelpekorps/samvirkeaktorer/asor/invitasjon-asor/"
+  ],
+  "platform": "msforms",
+  "platformFormId": "nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+  "title": "Påmelding til ASOR på Merket 09. - 13.09.2026",
+  "read": {
+    "at": "2026-12-09T20:52:23.270Z",
+    "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "definition",
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 2
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": "Organisasjonstilhørighet",
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": "Påmelding for frivillige i Røde Kors Hjelpekorps",
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "title": "Påmelding for andre organisasjoner og etater",
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      }
+    }
+  ],
+  "fields": [
+    {
+      "name": "er_du_frivillig_i_rode_kors_hjelpekorps",
+      "formId": "r2506640caf9e4990973f4b5c171fd01b",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Er du frivillig i Røde Kors Hjelpekorps?",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "rde971fd504eb44019291cf47fbca1522",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "rdee839e17c6a4dd5bee3c902c8d6fb66",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "tilhorighet_lokalrad",
+      "formId": "rce92a79756ff421fa369943b845736b2",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Tilhørighet lokalråd",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "tilhorighet_distrikt",
+      "formId": "r3782e6f4c06d4c5bba10df45fc21847d",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Tilhørighet distrikt",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "medlemsnummer",
+      "formId": "r076ccd0aaebe4e4884d6b6ddf28817fe",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Medlemsnummer",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "din_e_postadresse",
+      "formId": "r47703b59f57f464d8c434c5305890493",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Din e-postadresse",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "ditt_mobilnummer",
+      "formId": "r0a63e85c326b48bd8fd4f32d4f90fef4",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Ditt mobilnummer",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "korpsleders_navn",
+      "formId": "r3270acb6b53949fa92f85ab0d88871a1",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Korpsleders navn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "mobil_til_korpsleder",
+      "formId": "r5a5072316fa54228ba9fd7a460359b93",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Mobil til korpsleder",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_postadresse_til_korpleder",
+      "formId": "rd3cbb8c4d341455fa22446d44f8f08cd",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "E-postadresse til korpleder",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "organisasjonsnummer_til_din_lokalforening_ma_ha",
+      "formId": "rbc4a5e890d69407f961f2e77375f4ef7",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Organisasjonsnummer til din lokalforening (må ha dette for å kunne sende EHF-faktura!)",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "navn_pa_lokalforening_fakturamottakeren",
+      "formId": "r77ae97bb7dd64ceb8be2b11618e477d6",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Navn på lokalforening (fakturamottakeren)",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "adresse_til_lokalforening",
+      "formId": "rff8a53b936094c0a8c53e4f11e1e74f4",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Adresse til lokalforening",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnummer_til_lokalforening",
+      "formId": "r463d6764cfc1420aa65bae3a78bc7ebc",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Postnummer til lokalforening",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "fakturamerking",
+      "formId": "re3bb5ad9d16447fe9cd5c8faee022d26",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Fakturamerking",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "matallergier",
+      "formId": "r233bbdc3e45e4c939bb566bea64faf1a",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Matallergier",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "er_det_spesielle_hensyn_forutsetninger_vi_skal_t",
+      "formId": "r183bde4afbdf4e72a202631705f901bc",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Er det spesielle hensyn/forutsetninger vi skal ta til deg under kurset? (kun kurskoordinator, kursleder og faglig leder har tilgang til dette skjemaet. Opplysningene slettes etter endt kurs)",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "kan_du_ta_med_egen_nodnett_terminal",
+      "formId": "r424bf6c0511d4ec3a0b883c50c0a4321",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Kan du ta med egen nødnett-terminal?",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "hvordan_reiser_du_for_a_komme_deg_til_heia_merke",
+      "formId": "ree23625305334eb198fcb4be5c67be70",
+      "required": true,
+      "choices": [
+        {
+          "value": "Fly til Gardermoen - trenger transport videre til Merket",
+          "label": "Fly til Gardermoen - trenger transport videre til Merket"
+        },
+        {
+          "value": "Tog til Gol",
+          "label": "Tog til Gol"
+        },
+        {
+          "value": "Kjører egen bil",
+          "label": "Kjører egen bil"
+        },
+        {
+          "value": "Kjører korpsbil 5-seter",
+          "label": "Kjører korpsbil 5-seter"
+        },
+        {
+          "value": "Kjører korpsbil 9-seter",
+          "label": "Kjører korpsbil 9-seter"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Hvordan reiser du for å komme deg til Heia Merket?",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "kursstart_er_klokken_09_00_onsdag_09_september_d",
+      "formId": "r217cd07aa4b34ac3b13f8f1cc8592e77",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja, jeg ønsker overnatting fra tirsdag",
+          "label": "Ja, jeg ønsker overnatting fra tirsdag"
+        },
+        {
+          "value": "Nei, jeg kommer til kursstart klokken 09.00 onsdag",
+          "label": "Nei, jeg kommer til kursstart klokken 09.00 onsdag"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Ja",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.?",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn_2",
+      "formId": "r5aa783f581dd405586f6125425c40fc1",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "fornavn_2",
+      "formId": "rb619bfce558a4c39966eb3e72fd3053a",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "organisasjon_etat",
+      "formId": "rda2bc203caa94dfd8dc0d8f71980a561",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Organisasjon/etat",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "distrikt_fylke",
+      "formId": "rc80790adc72744b7a9241aedf1b034dc",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Distrikt/fylke",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "din_e_postadresse_2",
+      "formId": "r51ab824db57a450fa7934a3d7764117c",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Din e-postadresse",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "ditt_telefonnummer",
+      "formId": "re9d1cfb8d1a246d7a6345a402c54b7a3",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Ditt telefonnummer",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "fakturainformasjon_organisasjonsnummer_fakturamo",
+      "formId": "rf2f12cbb30374a8da5e81ef46f21900b",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Fakturainformasjon (organisasjonsnummer, fakturamottager, adresse og merking av faktura)",
+      "type": "textarea",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "matallergier_hensyn",
+      "formId": "r767bd4325d4c4805bbcdf55c77243dd5",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Matallergier/hensyn",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "andre_hensyn_i_forbindelse_med_kurset_kun_kursko",
+      "formId": "r5eddfd31b0864dbba1e71ac47823b086",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Andre hensyn i forbindelse med kurset (kun kurskoordinator, kursleder og faglig leder har tilgang til dette skjemaet. Opplysningene slettes etter endt kurs)",
+      "type": "text",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "kan_du_ta_med_egen_nodnett_terminal_2",
+      "formId": "rc14aa1a751404d7c958c049c903ae7ec",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja",
+          "label": "Ja"
+        },
+        {
+          "value": "Nei",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Kan du ta med egen nødnett-terminal?",
+      "type": "radio",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "hvordan_reiser_du_for_a_komme_deg_til_heia_merke_2",
+      "formId": "r4a3cc47ed3f1412384b3b7c73ad3d7e1",
+      "required": true,
+      "choices": [
+        {
+          "value": "Fly til Gardermoen - trenger transport videre til Merket",
+          "label": "Fly til Gardermoen - trenger transport videre til Merket"
+        },
+        {
+          "value": "Tog til Gol",
+          "label": "Tog til Gol"
+        },
+        {
+          "value": "Kjører egen bil",
+          "label": "Kjører egen bil"
+        },
+        {
+          "value": "Kjører tjenestebil/organisasjonstilhørende bil",
+          "label": "Kjører tjenestebil/organisasjonstilhørende bil"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Hvordan reiser du for å komme deg til Heia Merket i Valdres?",
+      "type": "radio",
+      "seenBy": [
+        "definition"
+      ]
+    },
+    {
+      "name": "kursstart_er_klokken_09_00_onsdag_09_september_d_2",
+      "formId": "r8c917e5cc1bb4a2fbd894a99ee69c1f0",
+      "required": true,
+      "choices": [
+        {
+          "value": "Ja, jeg ønsker overnatting fra tirsdag",
+          "label": "Ja, jeg ønsker overnatting fra tirsdag"
+        },
+        {
+          "value": "Nei, jeg kommer til kursstart klokken 09.00 onsdag",
+          "label": "Nei, jeg kommer til kursstart klokken 09.00 onsdag"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": {
+        "text": "Er du frivillig i Røde Kors Hjelpekorps? = Nei",
+        "dependsOn": "er_du_frivillig_i_rode_kors_hjelpekorps",
+        "values": [
+          "Nei"
+        ]
+      },
+      "disagreements": [],
+      "label": "Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.?",
+      "type": "radio",
+      "seenBy": [
+        "definition"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

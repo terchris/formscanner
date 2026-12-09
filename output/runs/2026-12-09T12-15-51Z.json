@@ -1,0 +1,365 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T12:15:51.021Z",
+  "finished": "2026-12-09T12:17:35.318Z",
+  "forms": [
+    {
+      "key": "www.mittrodekors.no--innmelding",
+      "formUrl": "https://www.mittrodekors.no/innmelding/",
+      "at": "2026-12-09T12:15:51.107Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.mittrodekors.no/innmelding/",
+      "platform": "mittrodekors",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.mittrodekors.no/innmelding/",
+          "controls": 19
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 8,
+        "nonces": 31
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "nor.reach.icrc.org--contact-form--551ead31",
+      "formUrl": "https://nor.reach.icrc.org/contact-form/?lang=nb",
+      "at": "2026-12-09T12:16:03.416Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://nor.reach.icrc.org/contact-form/?lang=nb",
+      "platform": "icrc",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://nor.reach.icrc.org/contact-form/",
+          "controls": 43
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 9,
+        "nonces": 27
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--bli-medlem-medlem-giro",
+      "formUrl": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+      "at": "2026-12-09T12:16:22.216Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+      "platform": "rodekors-server",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+          "controls": 67
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 2,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "pub.dialogapi.no--s-mjq0mjy6yzrhyjrizjmtzja0zi00nzmzlwe2ytmtymrhzmm0ytbkmzi5",
+      "formUrl": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU3Iw7GH4mgYs_iUl5znQ_aem_tzQ0_QwTX9tqwn6zMwWf2A",
+      "at": "2026-12-09T12:16:37.980Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU3Iw7GH4mgYs_iUl5znQ_aem_tzQ0_QwTX9tqwn6zMwWf2A",
+      "platform": "dialogapi",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5",
+          "controls": 7
+        },
+        {
+          "url": "https://newassets.hcaptcha.com/captcha/v1/e4e369b5a6d1230bba1f4309b71f51a2d1074c57/static/hcaptcha.html",
+          "controls": 0
+        },
+        {
+          "url": "https://newassets.hcaptcha.com/captcha/v1/e4e369b5a6d1230bba1f4309b71f51a2d1074c57/static/hcaptcha.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 2
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://api.hcaptcha.com/checksiteconfig",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://api2.hcaptcha.com/checksiteconfig",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.hcaptcha.com/checksiteconfig",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://api2.hcaptcha.com/checksiteconfig",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://hcaptcha.com/checksiteconfig",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "rodekors.webinargeek.com--forstehjelpskurs",
+      "formUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "at": "2026-12-09T12:16:50.900Z",
+      "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "platform": "webinargeek",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://rodekors.webinargeek.com/forstehjelpskurs",
+          "controls": 1
+        }
+      ],
+      "shadowRoots": 2,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 2,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://o4507763401424896.ingest.de.sentry.io/api/4507782132531280/envelope/",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "forms.cloud.microsoft--pages-responsepage.aspx--a8f52aaf",
+      "formUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+      "at": "2026-12-09T12:17:02.767Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx",
+          "controls": 2
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--gi-blod-bli-blodgiver",
+      "formUrl": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+      "at": "2026-12-09T12:17:15.910Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+      "platform": "rodekors-server",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+          "controls": 34
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "signup.eqtiming.com--blodomlopet-2027-g295.61335--7e89c101",
+      "formUrl": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
+      "at": "2026-12-09T12:17:27.557Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
+      "platform": "eqtiming",
+      "followedLink": "the first \"Meld på\" (10 km)",
+      "frames": [
+        {
+          "url": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 3,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/j/collect",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://signup.eqtiming.com/ajax/",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
