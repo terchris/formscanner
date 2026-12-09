@@ -351,22 +351,6 @@
       },
       {
         "name": "",
-        "formId": "s2id_autogen1",
-        "required": false,
-        "choices": null,
-        "maxLength": null,
-        "pattern": null,
-        "step": 2,
-        "condition": null,
-        "disagreements": [],
-        "label": "Alder",
-        "type": "text",
-        "seenBy": [
-          "walk"
-        ]
-      },
-      {
-        "name": "",
         "formId": "main_age",
         "required": false,
         "choices": [
@@ -2002,12 +1986,6 @@
     {
       "step": 2,
       "what": "typed",
-      "target": "Alder",
-      "value": "10"
-    },
-    {
-      "step": 2,
-      "what": "typed",
       "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger",
       "value": "Formscanner Test"
     },
@@ -2054,21 +2032,9 @@
     },
     {
       "step": 2,
-      "what": "typed",
-      "target": "Alder",
-      "value": "10"
-    },
-    {
-      "step": 2,
       "what": "chose",
       "target": "Alder",
       "value": "19"
-    },
-    {
-      "step": 2,
-      "what": "typed",
-      "target": "Bydel",
-      "value": "Formscanner Test"
     },
     {
       "step": 2,

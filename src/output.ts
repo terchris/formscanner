@@ -23,6 +23,14 @@ const WORKBOOK_NOTES: Record<string, string[]> = {
   'signup.eqtiming.com--blodomlopet-2027-g295.61335--7e89c101': ['Not a simple form, by the workbook\'s own note: *Blodomløpet* on eqtiming.com, an external booking system (briefing).'],
 };
 
+/** Why a walk cannot go further, where formscanner has looked and the page itself is the reason (box 2 of
+ * the plan on repeatable runs). Written into not-read.md beside the walk's own stop. */
+const KNOWN_LIMITS: Record<string, string> = {
+  'rodekors.service-now.com--ffa--22d4c55f': 'Step 2 keeps saying *Dette spørsmålet må fylles ut* for *Alder* and *Bydel* (drop-downs drawn by select2, which do not take a choice made by script, not even through jQuery) and for a family member\'s *Fornavn*. Sections 3–4 are read from the page but not walked: their steps and conditions are not known.',
+  'rodekors.webinargeek.com--psykososialt-forstehjelpskurs-1-time': 'Step 3 is a choice of date drawn as unnamed custom radios; after a date is chosen, *Neste* does not move. The other two courses, built alike, go through to *Bekreft registrering*.',
+  'signup.eqtiming.com--blodomlopet-2027-g295.61335--7e89c101': '*Meld på* puts the class in a basket (`POST /ajax/`); the basket link (*Handlekurv*) does not appear on the page without a reload, so the participant\'s details, asked between the basket and payment, are not read.',
+};
+
 interface WalkFile {
   result: 'complete' | 'stopped';
   stoppedAt: { step: number; reason: string; detail: string } | null;
@@ -104,6 +112,7 @@ export async function buildForm(ctx: Parameters<typeof readSaved>[0], form: Form
   const disagree = merged.fields.filter(f => f.disagreements.length);
   if (disagree.length) notes.push(`sources disagree on ${disagree.length} field(s): ${disagree.map(f => `${f.name} (${f.disagreements.map(d => d.property).join(', ')})`).join('; ')}`);
   notes.push(...(WORKBOOK_NOTES[form.key] ?? []));
+  if (KNOWN_LIMITS[form.key]) notRead.push({ what: 'the rest of the walk', reason: KNOWN_LIMITS[form.key] });
 
   const visitRec = lastVisit(form.key);
   const raw = readFileSync(join(dir, 'raw.html'), 'utf8');

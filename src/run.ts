@@ -41,7 +41,8 @@ export async function run(forms: FormEntry[], all: FormEntry[], print: (s: strin
       log(`[${i + 1}/${forms.length}] ${form.key}`);
       const v = await visit(browser, form, CLIENT_NAME, browserLikeName, noWalk ? 'nothing' : 'walk');
       const r = v.record;
-      if (v.page && !r.errors.length && !noWalk) {
+      // A visit whose only fault is a definition not fetched is still walked.
+      if (v.page && !r.errors.some(e => !e.startsWith('definition not fetched')) && !noWalk) {
         const branches = BRANCHES[form.key] ?? [[]];
         const walks: { name: string; w: WalkOutcome }[] = [];
         for (const [b, openers] of branches.entries()) {

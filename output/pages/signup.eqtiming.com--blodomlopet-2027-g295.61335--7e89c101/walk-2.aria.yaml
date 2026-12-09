@@ -11,8 +11,6 @@
   - listitem:
     - link "Logg inn":
       - /url: "?login&Event=Blodomlopet"
-- link "2 varer i Handlekurv":
-  - /url: /basket?Event=Blodomlopet
 - menubar "Varegruppe":
   - list:
     - listitem:
@@ -101,7 +99,4 @@
 - link:
   - /url: https:\\www.eqtiming.no
   - img
-- link "Du har lagt en påmelding i handlekurven. Legg til flere eller klikk her for gå videre.":
-  - /url: /schema?login&Event=Blodomlopet
-  - paragraph: Du har lagt en påmelding i handlekurven.
-  - paragraph: Legg til flere eller klikk her for gå videre.
+- text: Oppdaterer handlekurven...

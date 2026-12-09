@@ -12,7 +12,7 @@
   "platformFormId": null,
   "title": "Blodomløpet 2027",
   "read": {
-    "at": "2026-12-09T18:16:53.785Z",
+    "at": "2026-12-09T19:29:01.445Z",
     "finalUrl": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -67,6 +67,10 @@
     {
       "what": "every field",
       "reason": "no field was found on the pages read"
+    },
+    {
+      "what": "the rest of the walk",
+      "reason": "*Meld på* puts the class in a basket (`POST /ajax/`); the basket link (*Handlekurv*) does not appear on the page without a reload, so the participant's details, asked between the basket and payment, are not read."
     }
   ]
 }

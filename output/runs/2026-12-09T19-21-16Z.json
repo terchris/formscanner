@@ -1,0 +1,382 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T19:21:16.918Z",
+  "finished": "2026-12-09T19:23:08.271Z",
+  "forms": [
+    {
+      "key": "forms.office.com--pages-responsepage.aspx--42ac3fb7",
+      "formUrl": "https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "at": "2026-12-09T19:21:16.997Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [
+        "https://forms.office.com/Pages/ResponsePage.aspx"
+      ],
+      "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15,
+        "owners": 7
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "unsure",
+          "detail": "the step shows no form controls and no way on",
+          "step": 1
+        },
+        "actions": [],
+        "notes": []
+      },
+      "errors": []
+    },
+    {
+      "key": "forms.cloud.microsoft--pages-responsepage.aspx--a8f52aaf",
+      "formUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+      "at": "2026-12-09T19:21:41.918Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx",
+          "controls": 2
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15,
+        "owners": 12
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "unsure",
+          "detail": "fields shown, but no way on was found in the form's area",
+          "step": 1
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+            "value": "Nei"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    },
+    {
+      "key": "forms.cloud.microsoft--pages-responsepage.aspx--cd5fc660",
+      "formUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
+      "at": "2026-12-09T19:22:11.454Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/pages/responsepage.aspx",
+          "controls": 21
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/d34df49e-8ff4-46d6-b78d-3cef3261bcd6/groups/f39281b6-7bcc-4a21-9a61-8a950bfa4720/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15,
+        "owners": 7
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Send\", a final submit",
+          "step": 1
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd Enkeltvalg.",
+            "value": "Kvinne"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd Enkeltvalg.",
+            "value": "Mann"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd Enkeltvalg.",
+            "value": "Annet svar"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Startkurs Arendal Røde Kors/Longum 4.januar kl 18"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Startkurs Arendal Røde Kors/Longum 25.januar kl 18"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Temakurs migrasjon Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+            "value": "Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    },
+    {
+      "key": "forms.office.com--pages-responsepage.aspx--eeeb64a7",
+      "formUrl": "https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+      "at": "2026-12-09T19:22:52.410Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [
+        "https://forms.office.com/pages/responsepage.aspx"
+      ],
+      "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/pages/responsepage.aspx",
+          "controls": 38
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/d34df49e-8ff4-46d6-b78d-3cef3261bcd6/groups/f39281b6-7bcc-4a21-9a61-8a950bfa4720/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15,
+        "owners": 7
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Send\", a final submit",
+          "step": 1
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+            "value": "Kvinne"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+            "value": "Mann"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+            "value": "Annet svar"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

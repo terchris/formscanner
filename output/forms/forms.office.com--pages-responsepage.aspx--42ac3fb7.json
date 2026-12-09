@@ -12,18 +12,20 @@
   "platformFormId": "nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
   "title": "Meld din interesse som frivillig i Ferie for alle",
   "read": {
-    "at": "2026-12-09T17:59:04.550Z",
+    "at": "2026-12-09T19:24:44.510Z",
     "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
     "sources": [
-      "definition"
+      "definition",
+      "html",
+      "walk"
     ],
     "walk": {
       "result": "stopped",
       "stoppedAt": {
-        "reason": "unsure",
-        "detail": "the step shows no form controls and no way on",
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
         "step": 1
       }
     },
@@ -119,7 +121,9 @@
       "label": "Fylke",
       "type": "select",
       "seenBy": [
-        "definition"
+        "definition",
+        "html",
+        "walk"
       ]
     },
     {
@@ -314,10 +318,5 @@
     }
   ],
   "hiddenFields": [],
-  "notRead": [
-    {
-      "what": "step 1 and after",
-      "reason": "the walk stopped: unsure: the step shows no form controls and no way on"
-    }
-  ]
+  "notRead": []
 }

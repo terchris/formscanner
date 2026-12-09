@@ -40,15 +40,18 @@ export const FIND_BUTTONS = `((hint) => {
   const up = n => n.parentNode || n.host || null;
   const inside = (outer, el) => { for (let n = el; n; n = up(n)) if (n === outer) return true; return false; };
   const drawn = el => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none' && cs.opacity !== '0'; };
-  const shown = el => drawn(el) || ((el.type === 'checkbox' || el.type === 'radio') && !!el.labels && [...el.labels].some(drawn));
+  const shown = el => drawn(el) || (!!el.labels && [...el.labels].some(drawn));
   const chrome = el => !!(el.closest && (el.closest('nav, header, footer, aside, [role=navigation], [role=banner], [role=contentinfo], [id^=coi], [class*=coi-], [id*=cookie], [class*=cookie]')
     || (el.closest('form') && /duckduckgo|\\/feedback\\//i.test(el.closest('form').getAttribute('action') || ''))));
   const controls = all('input:not([type=hidden]):not([type=button]):not([type=submit]), select, textarea, [role=radio], [role=checkbox], [role=combobox], [role=textbox]')
     .filter(el => shown(el) && !chrome(el) && !/^(hpot|q)$/.test(el.getAttribute('name') || '') && !(el.getAttribute('name') || '').startsWith('feedback'));
+  // A control that opens a list (Microsoft Forms' drop-down) is a field, not a button.
+  for (const d of all('[aria-haspopup=listbox]')) if (shown(d) && !chrome(d) && !controls.includes(d)) controls.push(d);
   let region = null;
-  // An open modal dialog is the form's area when it holds controls (Webinargeek's second step).
+  // An open modal dialog is the form's area when it holds one of the form's shown controls (Webinargeek's
+  // second step); a dialog with none, such as ICRC's language menu, is not.
   const dialog = all('dialog[open], [role=dialog][aria-modal=true], [aria-modal=true]')
-    .find(d => drawn(d) && !chrome(d));
+    .find(d => drawn(d) && !chrome(d) && controls.some(c => inside(d, c)));
   const forms = new Map();
   for (const c of controls) { const f = c.closest('form'); if (f) forms.set(f, (forms.get(f) || 0) + 1); }
   const hinted = hint ? roots.map(r => r.getElementById ? r.getElementById(hint) : null).find(Boolean) : null;
@@ -60,18 +63,36 @@ export const FIND_BUTTONS = `((hint) => {
   }
   const candidates = all('button, input[type=button], input[type=submit], [role=button]')
     .filter(b => shown(b) && !chrome(b) && !b.hasAttribute('aria-expanded') && !b.hasAttribute('aria-haspopup') && !b.closest('a[href]'));
+  // Widen until a button that may be the way on is in view, not just any button: a question's own
+  // "Fjern valg" (Microsoft Forms) must not hide the form's Send.
+  const wayOn = b => (b.getAttribute('type') || '').toLowerCase() === 'submit'
+    || /neste|next|send|submit|fortsett|continue|videre|registrer|bekreft|lagre|signer|bli medlem|betal|gi med/i.test(b.value || b.innerText || b.getAttribute('aria-label') || '');
   let pick = [];
-  for (let level = 0, r = region; r && level <= 4; level++, r = up(r)) {
+  for (let level = 0, r = region; r && level <= 8; level++, r = up(r)) {
     pick = candidates.filter(b => inside(r, b));
-    if (pick.length) break;
+    if (pick.some(wayOn)) break;
   }
-  if (!region && hinted && shown(hinted)) pick = candidates.filter(b => inside(hinted, b));
-  else if (!region) pick = [];
+  // Still no way on in view: the page's main region, when the fields are in it.
+  const main = all('main, [role=main]').find(m => drawn(m) && (!region || inside(m, region)));
+  if (!pick.some(wayOn) && main && (region || !controls.length)) {
+    const inMain = candidates.filter(b => inside(main, b));
+    if (inMain.some(wayOn)) pick = inMain;
+  }
+  // A step with no field: the visible marked step (the blood donor quiz), else the opener's area.
+  const stepEl = !region ? all('[data-step]').find(s => drawn(s)) : null;
+  const area = region || stepEl || (hinted && shown(hinted) ? hinted : null);
+  if (!region && area) pick = candidates.filter(b => inside(area, b));
+  else if (!region && !pick.length) pick = [];
+  // Links in the form's area are never followed; one whose words are a final submit ends the walk.
+  const finalWords = /(?<![\\p{L}\\p{N}])(gi med|registrer|send|meld (meg|deg) på|bli medlem|betal|signer|bestill|kjøp|til kassen|checkout|submit|register)(?![\\p{L}\\p{N}])/iu;
+  const links = area ? all('a[href]').filter(a => drawn(a) && !chrome(a) && inside(area, a) && finalWords.test(a.innerText || '')) : [];
   document.querySelectorAll('[data-formscanner-btn]').forEach(e => e.removeAttribute('data-formscanner-btn'));
   const label = b => (b.tagName === 'INPUT' ? b.value : (b.innerText || b.getAttribute('aria-label') || '')) || '';
   // A <button> in a <form> with no type is a submit button too.
   const submits = b => (b.getAttribute('type') || (b.tagName === 'BUTTON' && b.closest('form') ? 'submit' : '')).toLowerCase() === 'submit';
-  return pick.map((b, i) => { b.setAttribute('data-formscanner-btn', String(i)); return { i, text: label(b).trim(), submit: submits(b) }; });
+  const out = pick.map((b, i) => { b.setAttribute('data-formscanner-btn', String(i)); return { i, text: label(b).trim(), submit: submits(b), link: null }; });
+  for (const a of links) { const i = out.length; a.setAttribute('data-formscanner-btn', String(i)); out.push({ i, text: (a.innerText || '').trim(), submit: true, link: a.href }); }
+  return out;
 })`;
 
 export interface WalkAction {
@@ -194,7 +215,8 @@ export async function walk(page: Page, context: BrowserContext, formKey: string,
   const press = async (loc: Locator) => { await loc.evaluate(el => (el as HTMLElement).click(), undefined, { timeout: ACTION_MS }); await settle(page); };
 
   const locate = (c: DomControl): Locator => {
-    if (c.ref != null) return page.locator(`[data-formscanner-ctl="${c.ref}"]`).first();
+    const where = c.frame != null && page.frames()[c.frame] ? page.frames()[c.frame] : page.mainFrame();
+    if (c.ref != null) return where.locator(`[data-formscanner-ctl="${c.ref}"]`).first();
     if (c.id) return page.locator(`[id="${c.id.replace(/"/g, '\\"')}"]`).first();
     if (c.name && c.value != null) return page.locator(`[name="${c.name.replace(/"/g, '\\"')}"][value="${c.value.replace(/"/g, '\\"')}"]`).first();
     if (c.label) return page.getByRole(c.type === 'radio' ? 'radio' : 'checkbox', { name: c.label, exact: true }).first();
@@ -275,7 +297,10 @@ export async function walk(page: Page, context: BrowserContext, formKey: string,
         } catch { /* not openable */ }
       } else if (c.type === 'select' && c.options) {
         const first = c.options.find(o => o.value !== '' && !/^\s*(-+\s*)?(ingen|velg|choose|select|none)\b/i.test(o.label));
-        try { if (first && !(await loc.inputValue({ timeout: ACTION_MS }))) { await loc.selectOption(first.value, { timeout: ACTION_MS }); did++; actions.push({ step, what: 'chose', target: c.label ?? c.name ?? '?', value: first.label }); } } catch { /* not selectable */ }
+        try { if (first && !(await loc.inputValue({ timeout: ACTION_MS }))) { await loc.selectOption(first.value, { timeout: ACTION_MS, force: true });
+            // select2 learns of a choice through jQuery's change event; tell it, when the page has jQuery.
+            await loc.evaluate((el, v) => { const jq = (window as unknown as { jQuery?: (e: Element) => { val: (x: string) => { trigger: (t: string) => void } } }).jQuery; if (jq) jq(el).val(v).trigger('change'); }, first.value).catch(() => {});
+            await settle(page); did++; actions.push({ step, what: 'chose', target: c.label ?? c.name ?? '?', value: first.label }); } } catch { /* not selectable */ }
       }
     }
     }
@@ -284,12 +309,19 @@ export async function walk(page: Page, context: BrowserContext, formKey: string,
 
   /** The buttons of the form's own area, with the walker's reading of each. */
   const buttons = async () => {
-    const found = (await page.evaluate(`${FIND_BUTTONS}(${JSON.stringify(controlsHint)})`).catch(() => [])) as { i: number; text: string; submit: boolean }[];
-    // A submit button not on the NEXT list is final: unsure means stop.
-    return found.map(b => {
-      const k = classifyButton(b.text);
-      return { loc: page.locator(`[data-formscanner-btn="${b.i}"]`).first(), text: b.text || '(a submit button with no text)', kind: k === 'other' && b.submit ? 'final' as const : k };
-    });
+    // The main page first; a frame that holds the form's fields when the main page has no way on.
+    for (const fr of page.frames()) {
+      if (/captcha/i.test(fr.url())) continue;
+      const found = (await fr.evaluate(`${FIND_BUTTONS}(${JSON.stringify(controlsHint)})`).catch(() => [])) as { i: number; text: string; submit: boolean; link: string | null }[];
+      // A submit button not on the NEXT list is final: unsure means stop. A link is never "next".
+      const list = found.map(b => {
+        const k = classifyButton(b.text);
+        const kind = b.link ? 'final' as const : (k === 'other' && b.submit ? 'final' as const : k);
+        return { loc: fr.locator(`[data-formscanner-btn="${b.i}"]`).first(), text: (b.text || '(a submit button with no text)') + (b.link ? ` (a link to ${bare(b.link)}, not followed)` : ''), kind };
+      });
+      if (list.some(b => b.kind !== 'other') || fr === page.frames().at(-1)) return list;
+    }
+    return [];
   };
 
   try {
@@ -323,6 +355,7 @@ export async function walk(page: Page, context: BrowserContext, formKey: string,
       // The quiz kind of step: its answers are buttons. The answer that moves on is pressed.
       const quiz = (await visibleControls()).filter(c => c.type === 'buttonchoice');
       const all = await buttons();
+      if (process.env.FORMSCANNER_DEBUG) console.error(`  [debug] step ${step}: ${(await visibleControls()).length} controls; buttons: ${all.map(b => `${b.kind}:"${b.text}"`).join(', ') || '(none)'}`);
       const next = all.find(b => b.kind === 'next');
       const final = all.find(b => b.kind === 'final');
       if (!next && !quiz.length) {

@@ -128,7 +128,11 @@ export async function visit(browser: Browser, form: FormEntry, clientName: strin
 
     record.finalUrl = page.url();
     record.platform = detectPlatform(page.url(), raw);
-    definition = await findDefinition(page, context, record, raw, seenDefinitions);
+    // A definition that cannot be fetched (twice) is written down; the visit goes on without it.
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try { definition = await findDefinition(page, context, record, raw, seenDefinitions); break; }
+      catch (e) { if (attempt === 2) record.errors.push(`definition not fetched: ${(e as Error).message.split('\n')[0]}`); }
+    }
     await writePages(page, form.key, raw, definition, record);
   } catch (e) {
     record.errors.push((e as Error).message.split('\n')[0]);
@@ -141,18 +145,22 @@ export async function visit(browser: Browser, form: FormEntry, clientName: strin
 const SETTLE_MS = Number(process.env.FORMSCANNER_SETTLE_MS ?? 2_500);
 
 /**
- * A step is settled when the network is quiet and the page has not changed for half a second
- * (or a tenth of SETTLE_MS when it is short), with SETTLE_MS as the upper bound of that second wait.
+ * A step is settled when the network is quiet, at least 60 % of SETTLE_MS has passed, and the page has
+ * not changed for half a second (less when SETTLE_MS is short); SETTLE_MS is the upper bound.
  */
 export async function settle(page: Page): Promise<void> {
   await page.waitForLoadState('networkidle', { timeout: 15_000 }).catch(() => {});
   const quiet = Math.min(500, Math.max(50, Math.round(SETTLE_MS / 5)));
+  // At least this long, quiet or not: pages that draw late (Microsoft Forms, the blood donor quiz) are
+  // quiet for half a second before they start.
+  const least = Math.round(SETTLE_MS * 0.6);
   const waited = await page.evaluate(`new Promise(done => {
     const start = Date.now(); let last = Date.now();
     const mo = new MutationObserver(() => { last = Date.now(); });
     mo.observe(document, { subtree: true, childList: true, attributes: true, characterData: true });
     const tick = () => {
-      if (Date.now() - last >= ${quiet} || Date.now() - start >= ${SETTLE_MS}) { mo.disconnect(); done(Date.now() - start); }
+      const t = Date.now() - start;
+      if ((Date.now() - last >= ${quiet} && t >= ${least}) || t >= ${SETTLE_MS}) { mo.disconnect(); done(t); }
       else setTimeout(tick, 50);
     };
     setTimeout(tick, 50);

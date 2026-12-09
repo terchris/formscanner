@@ -58,13 +58,27 @@ So the walks are, as measured, repeatable already; what drifts is a label that i
 
 ## Phase 3: the walks that end unsure
 
-- [ ] 3.1 Microsoft Forms: the button search finds *Neste* and *Send* (the form's own buttons, by their place in the page), so the walk ends at *Send*, or moves on with *Neste*
-- [ ] 3.2 Frames: the button search and the walk look into a frame that holds the form's controls (`hent-hjemme`)
-- [ ] 3.3 A link in the form's area whose words are a final submit ends the walk as one, not followed (the blood donor's last step); the link's address is written down
-- [ ] 3.4 ICRC: why its send button is not found, and the fix
-- [ ] 3.5 eqtiming: what shows after *Meld på*; read it, or write down why it cannot be (a login, a basket that wants payment)
-- [ ] 3.6 ServiceNow *Ferie for alle*: the drop-downs drawn by script are chosen from (open, pick the first real option), and a field with no id or name is found by its place, so the walk goes on to sections 3–4 or stops with the reason the page gives
-- [ ] 3.7 Each of these with a test on a saved page or a small local one, offline
+- [x] 3.1 Microsoft Forms: the button search finds *Neste* and *Send* (the form's own buttons, by their place in the page), so the walk ends at *Send*, or moves on with *Neste*
+- [x] 3.2 Frames: the button search and the walk look into a frame that holds the form's controls (`hent-hjemme`)
+- [x] 3.3 A link in the form's area whose words are a final submit ends the walk as one, not followed (the blood donor's last step); the link's address is written down
+- [x] 3.4 ICRC: why its send button is not found, and the fix
+- [x] 3.5 eqtiming: what shows after *Meld på*; read it, or write down why it cannot be (a login, a basket that wants payment)
+- [x] 3.6 ServiceNow *Ferie for alle*: the drop-downs drawn by script are chosen from (open, pick the first real option), and a field with no id or name is found by its place, so the walk goes on to sections 3–4 or stops with the reason the page gives
+- [x] 3.7 Each of these with a test on a saved page or a small local one, offline
+
+### What phase 3 did (2026-12-09)
+
+Walks ending at the form's final button: 22 → 29 of 32. The causes, each with an offline test:
+
+- **A modal popup with no field taken for the form** (ICRC's language menu; Microsoft Forms' drop-down popups): a dialog must hold one of the form's fields.
+- **Inputs drawn invisibly, their label standing in** (the blood donor quiz's answer buttons): any input is shown when its label is. This had stopped the quiz at step 1.
+- **The way on hidden by a nearer button** (Microsoft Forms' *Fjern valg*): the area widens until a button that may be the way on is in view, up to eight levels, then the page's `main`.
+- **Microsoft Forms' drop-down drawn as a button** (`aria-haspopup="listbox"`): read as a field.
+- **Frames** (`hent-hjemme`): buttons and clicks reach into the frame; it ends at *Fortsett med* (Vipps, for the pick-up).
+- **A final link on a step with no field** (the blood donor's *REGISTRER DEG SOM BLODGIVER!*): ends the walk, its address written down, not followed.
+- **A definition fetch that fails** (`ECONNRESET` once): retried, and the visit goes on without it.
+
+Left, each with its reason written into `not-read.md` (box 3.5, 3.6): ServiceNow *Ferie for alle* (select2 drop-downs that do not take a choice made by script, not even through jQuery); one Webinargeek course (a date step of unnamed custom radios); eqtiming (the basket link appears only after a reload). `FORMSCANNER_DEBUG=1` prints what the button search sees at each step.
 
 ## Phase 4: the run that shows it
 

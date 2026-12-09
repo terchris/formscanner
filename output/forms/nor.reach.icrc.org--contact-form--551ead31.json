@@ -12,7 +12,7 @@
   "platformFormId": null,
   "title": "Contact Form",
   "read": {
-    "at": "2026-12-09T18:05:01.545Z",
+    "at": "2026-12-09T19:11:21.679Z",
     "finalUrl": "https://nor.reach.icrc.org/contact-form/?lang=nb",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -24,8 +24,8 @@
     "walk": {
       "result": "stopped",
       "stoppedAt": {
-        "reason": "unsure",
-        "detail": "fields shown, but no way on was found in the form's area",
+        "reason": "final-submit",
+        "detail": "the step's way on is \"SENDE\", a final submit",
         "step": 1
       }
     },
@@ -2854,10 +2854,5 @@
       ]
     }
   ],
-  "notRead": [
-    {
-      "what": "step 1 and after",
-      "reason": "the walk stopped: unsure: fields shown, but no way on was found in the form's area"
-    }
-  ]
+  "notRead": []
 }

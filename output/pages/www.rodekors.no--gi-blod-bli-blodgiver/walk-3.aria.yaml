@@ -1,0 +1,139 @@
+### frame https://www.rodekors.no/gi-blod/bli-blodgiver/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - navigation:
+    - link "GiBlod.no logo":
+      - /url: /gi-blod/
+      - img "GiBlod.no logo"
+    - list:
+      - listitem:
+        - link "Bli blodgiver":
+          - /url: /gi-blod/bli-blodgiver/
+      - listitem:
+        - link "Nyttig informasjon":
+          - /url: /gi-blod/informasjon/
+    - list:
+      - listitem:
+        - link "Finn din blodbank":
+          - /url: /gi-blod/blodbankene/
+      - listitem:
+        - link "Spre budskapet":
+          - /url: /gi-blod/materiell/
+    - text: "Søk etter:"
+    - textbox "Søk etter:":
+      - /placeholder: Søk
+    - button "Søk"
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: GiBlod"':
+      - /url: /gi-blod/
+  - heading "Bli blodgiver" [level=1]
+  - paragraph: Sjekk om du kan bli blodgiver
+  - paragraph:
+    - text: Det er viktig at du setter deg godt inn i
+    - link "regler for blodgiving":
+      - /url: /gi-blod/informasjon/regler_for_blodgiving/
+    - text: før du registrerer deg som blodgiver. Hvis du er usikker om du kan bli blodgiver, anbefaler vi at du tar direkte kontakt med
+    - link "din aktuelle blodbank":
+      - /url: /gi-blod/blodbankene/
+    - text: .
+  - heading "Hvem kan, og hvem kan ikke gi blod?" [level=2]
+  - button "Hvem kan være blodgiver? +"
+  - button "Hvem kan ikke være blodgiver +"
+  - text: Bli blodgiver
+  - heading "Spørsmål 3" [level=2]
+  - text: Har du norsk personnummer og legitimasjon?
+  - group "spørsmål+3":
+    - button "Ja"
+    - text: Ja
+    - button "Nei"
+    - text: Nei
+  - link "Forrige spørsmål":
+    - /url: ""
+  - list:
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+    - listitem
+  - heading "Vi mister ca. 15 000 – 20 000 blodgivere hvert år" [level=2]
+  - paragraph:
+    - strong: "26847"
+    - text: blodgivere
+  - img "Blodpose"
+  - img "Blod"
+  - img "Blodpose"
+  - paragraph: Hjelp oss å fylle blodlagrene
+  - link "Sjekk om du kan gi blod":
+    - /url: /gi-blod/informasjon/regler_for_blodgiving/
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - img
+  - heading "Andre lenker:" [level=2]
+  - list:
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /gi-blod/kontakt-oss/
+    - listitem:
+      - link "Benmargsgiverregisteret":
+        - /url: http://www.nbmdr.org/
+    - listitem:
+      - link "Hemovigilans":
+        - /url: https://helsedirektoratet.no/transfusjonsmedisin/meld-uonsket-hendelse-blodgivning-og-blodtransfusjon-hemovigilans
+    - listitem:
+      - link "Organdonasjon":
+        - /url: https://organdonasjon.no/
+    - listitem:
+      - link "Personvernerklæring":
+        - /url: /gi-blod/personvernerklaring/
+    - listitem:
+      - link "Til Røde Kors nettsider":
+        - /url: /
+  - heading "Kontakt oss på:" [level=2]
+  - list:
+    - listitem:
+      - link "Kontakt oss på Facebook":
+        - /url: https://nb-no.facebook.com/giblod/
+    - listitem:
+      - link "Kontakt oss på E-post":
+        - /url: mailto:post@giblod.no
+    - listitem:
+      - link "Kontakt oss på Instagram":
+        - /url: https://www.instagram.com/giblod/
+  - text: Org.nr. 864139442
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

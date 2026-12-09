@@ -1,0 +1,93 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T19:20:07.925Z",
+  "finished": "2026-12-09T19:20:28.114Z",
+  "forms": [
+    {
+      "key": "forms.office.com--pages-responsepage.aspx--eeeb64a7",
+      "formUrl": "https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+      "at": "2026-12-09T19:20:08.118Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [
+        "https://forms.office.com/pages/responsepage.aspx"
+      ],
+      "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/pages/responsepage.aspx",
+          "controls": 38
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/d34df49e-8ff4-46d6-b78d-3cef3261bcd6/groups/f39281b6-7bcc-4a21-9a61-8a950bfa4720/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15,
+        "owners": 7
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "unsure",
+          "detail": "fields shown, but no way on was found in the form's area",
+          "step": 1
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+            "value": "Kvinne"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+            "value": "Mann"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd. Velgfritt å oppgi Enkeltvalg.",
+            "value": "Annet svar"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

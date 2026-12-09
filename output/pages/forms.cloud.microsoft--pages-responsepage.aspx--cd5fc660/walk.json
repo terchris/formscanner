@@ -1,8 +1,8 @@
 {
   "result": "stopped",
   "stoppedAt": {
-    "reason": "unsure",
-    "detail": "fields shown, but no way on was found in the form's area",
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send\", a final submit",
     "step": 1
   },
   "reading": {

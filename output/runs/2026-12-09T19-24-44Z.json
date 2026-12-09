@@ -1,0 +1,213 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T19:24:44.426Z",
+  "finished": "2026-12-09T19:25:37.927Z",
+  "forms": [
+    {
+      "key": "forms.office.com--pages-responsepage.aspx--42ac3fb7",
+      "formUrl": "https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "at": "2026-12-09T19:24:44.510Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [
+        "https://forms.office.com/Pages/ResponsePage.aspx"
+      ],
+      "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15,
+        "owners": 7
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Send\", a final submit",
+          "step": 1
+        },
+        "actions": [],
+        "notes": []
+      },
+      "errors": []
+    },
+    {
+      "key": "forms.cloud.microsoft--pages-responsepage.aspx--a8f52aaf",
+      "formUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+      "at": "2026-12-09T19:25:01.992Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx",
+          "controls": 2
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15,
+        "owners": 12
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Send\", a final submit",
+          "step": 2
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "19. Kan du ta med egen nødnett-terminal? Enkeltvalg.",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "19. Kan du ta med egen nødnett-terminal? Enkeltvalg.",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+            "value": "Fly til Gardermoen - trenger transport videre til Merket"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+            "value": "Tog til Gol"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+            "value": "Kjører egen bil"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+            "value": "Kjører korpsbil 5-seter"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+            "value": "Kjører korpsbil 9-seter"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "20. Hvordan reiser du for å komme deg til Heia Merket? Enkeltvalg.",
+            "value": "Annet svar"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "21. Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.? Enkeltvalg.",
+            "value": "Ja, jeg ønsker overnatting fra tirsdag"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "21. Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.? Enkeltvalg.",
+            "value": "Nei, jeg kommer til kursstart klokken 09.00 onsdag"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

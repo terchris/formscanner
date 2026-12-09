@@ -1,8 +1,8 @@
 {
   "result": "stopped",
   "stoppedAt": {
-    "reason": "unsure",
-    "detail": "the step shows no form controls and no way on",
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send\", a final submit",
     "step": 1
   },
   "reading": {
@@ -15,7 +15,24 @@
         "condition": null
       }
     ],
-    "fields": [],
+    "fields": [
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "1. Fylke Ferie for alle organiseres i Røde Kors foreninger på fylkesnivå, og flere er knyttet til gammel fylkesstruktur, så velg det fylket het før evt. sammenslåing Enkeltvalg.",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
     "hiddenFields": [],
     "notes": []
   },

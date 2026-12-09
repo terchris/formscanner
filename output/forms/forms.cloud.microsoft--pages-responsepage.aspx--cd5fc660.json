@@ -12,7 +12,7 @@
   "platformFormId": "nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu",
   "title": "Påmelding til kurs - Agder Røde Kors",
   "read": {
-    "at": "2026-12-09T18:13:53.027Z",
+    "at": "2026-12-09T19:22:11.454Z",
     "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -25,8 +25,8 @@
     "walk": {
       "result": "stopped",
       "stoppedAt": {
-        "reason": "unsure",
-        "detail": "fields shown, but no way on was found in the form's area",
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
         "step": 1
       }
     },
@@ -276,7 +276,8 @@
       "label": "Lokalforening",
       "type": "select",
       "seenBy": [
-        "definition"
+        "definition",
+        "html"
       ]
     },
     {
@@ -360,10 +361,5 @@
     }
   ],
   "hiddenFields": [],
-  "notRead": [
-    {
-      "what": "step 1 and after",
-      "reason": "the walk stopped: unsure: fields shown, but no way on was found in the form's area"
-    }
-  ]
+  "notRead": []
 }

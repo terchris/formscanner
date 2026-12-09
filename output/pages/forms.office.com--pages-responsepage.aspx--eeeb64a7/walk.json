@@ -1,8 +1,8 @@
 {
   "result": "stopped",
   "stoppedAt": {
-    "reason": "unsure",
-    "detail": "fields shown, but no way on was found in the form's area",
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send\", a final submit",
     "step": 1
   },
   "reading": {
@@ -164,7 +164,7 @@
         "choices": [
           {
             "value": "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027  kl.18:00 - 21:00 ",
-            "label": "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00"
+            "label": "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027  kl.18:00 - 21:00 "
           },
           {
             "value": "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00",

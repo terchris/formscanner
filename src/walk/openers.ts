@@ -33,7 +33,12 @@ export const BRANCHES: Record<string, Branch[]> = {
   ],
   'www.rodekors.no--stott-arbeidet-underskriftskampanje-ferie-barn': [[{ name: /^Signer nå!?$/i, role: 'link' }]],
   'rodekors.service-now.com--varsle': [[{ name: /^Report Sheet$/i, role: 'button' }]],
-  'signup.eqtiming.com--blodomlopet-2027-g295.61335--7e89c101': [[{ name: /^Meld på$/i, role: 'link', others: ['"Meld på" for the four other classes'] }]],
+  // "Meld på" puts the class in a basket; the participant's details are asked on the way from the basket
+  // to payment, where the walk stops (D16).
+  'signup.eqtiming.com--blodomlopet-2027-g295.61335--7e89c101': [[
+    { name: /^Meld på$/i, role: 'link', others: ['"Meld på" for the four other classes'] },
+    { name: /Handlekurv/i, role: 'link' },
+  ]],
 };
 
 /** The branch's name, for conditions and the record: the openers' names, in order. */

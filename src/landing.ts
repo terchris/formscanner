@@ -13,10 +13,5 @@ export const LANDINGS: Record<string, Landing> = {
     link: page => page.getByRole('main').getByRole('link').first(),
     what: 'the link under "I want to report non-compliance at the Norwegian Red Cross"',
   },
-  'signup.eqtiming.com--blodomlopet-2027-g295.61335--7e89c101': {
-    // Five classes, each with its own "Meld på"; the first (10 km) is followed. The others are
-    // taken to be the same form with another class chosen; not-read.md says so.
-    link: page => page.getByRole('link', { name: 'Meld på' }).first(),
-    what: 'the first "Meld på" (10 km)',
-  },
+  // eqtiming: "Meld på" puts a class in a basket (a POST); the walker's opener does it, once.
 };

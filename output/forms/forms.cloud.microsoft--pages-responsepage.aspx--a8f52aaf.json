@@ -12,7 +12,7 @@
   "platformFormId": "nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
   "title": "Påmelding til ASOR på Merket 09. - 13.09.2026",
   "read": {
-    "at": "2026-12-09T18:13:26.714Z",
+    "at": "2026-12-09T19:25:01.992Z",
     "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -25,9 +25,9 @@
     "walk": {
       "result": "stopped",
       "stoppedAt": {
-        "reason": "unsure",
-        "detail": "fields shown, but no way on was found in the form's area",
-        "step": 1
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 2
       }
     },
     "typedTestValues": false
@@ -95,7 +95,7 @@
       "formId": "rde971fd504eb44019291cf47fbca1522",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -109,7 +109,8 @@
       "label": "Etternavn",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -117,7 +118,7 @@
       "formId": "rdee839e17c6a4dd5bee3c902c8d6fb66",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -131,7 +132,8 @@
       "label": "Fornavn",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -139,7 +141,7 @@
       "formId": "rce92a79756ff421fa369943b845736b2",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -153,7 +155,8 @@
       "label": "Tilhørighet lokalråd",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -161,7 +164,7 @@
       "formId": "r3782e6f4c06d4c5bba10df45fc21847d",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -175,7 +178,8 @@
       "label": "Tilhørighet distrikt",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -183,7 +187,7 @@
       "formId": "r076ccd0aaebe4e4884d6b6ddf28817fe",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -197,7 +201,8 @@
       "label": "Medlemsnummer",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -205,7 +210,7 @@
       "formId": "r47703b59f57f464d8c434c5305890493",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -219,7 +224,8 @@
       "label": "Din e-postadresse",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -227,7 +233,7 @@
       "formId": "r0a63e85c326b48bd8fd4f32d4f90fef4",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -241,7 +247,8 @@
       "label": "Ditt mobilnummer",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -249,7 +256,7 @@
       "formId": "r3270acb6b53949fa92f85ab0d88871a1",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -263,7 +270,8 @@
       "label": "Korpsleders navn",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -271,7 +279,7 @@
       "formId": "r5a5072316fa54228ba9fd7a460359b93",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -285,7 +293,8 @@
       "label": "Mobil til korpsleder",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -293,7 +302,7 @@
       "formId": "rd3cbb8c4d341455fa22446d44f8f08cd",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -307,7 +316,8 @@
       "label": "E-postadresse til korpleder",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -315,7 +325,7 @@
       "formId": "rbc4a5e890d69407f961f2e77375f4ef7",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -329,7 +339,8 @@
       "label": "Organisasjonsnummer til din lokalforening (må ha dette for å kunne sende EHF-faktura!)",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -337,7 +348,7 @@
       "formId": "r77ae97bb7dd64ceb8be2b11618e477d6",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -351,7 +362,8 @@
       "label": "Navn på lokalforening (fakturamottakeren)",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -359,7 +371,7 @@
       "formId": "rff8a53b936094c0a8c53e4f11e1e74f4",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -373,7 +385,8 @@
       "label": "Adresse til lokalforening",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -381,7 +394,7 @@
       "formId": "r463d6764cfc1420aa65bae3a78bc7ebc",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -395,7 +408,8 @@
       "label": "Postnummer til lokalforening",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -403,7 +417,7 @@
       "formId": "re3bb5ad9d16447fe9cd5c8faee022d26",
       "required": true,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -417,7 +431,8 @@
       "label": "Fakturamerking",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -425,7 +440,7 @@
       "formId": "r233bbdc3e45e4c939bb566bea64faf1a",
       "required": false,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -439,7 +454,8 @@
       "label": "Matallergier",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -447,7 +463,7 @@
       "formId": "r183bde4afbdf4e72a202631705f901bc",
       "required": false,
       "choices": null,
-      "maxLength": null,
+      "maxLength": 4000,
       "pattern": null,
       "step": 2,
       "condition": {
@@ -461,7 +477,8 @@
       "label": "Er det spesielle hensyn/forutsetninger vi skal ta til deg under kurset? (kun kurskoordinator, kursleder og faglig leder har tilgang til dette skjemaet. Opplysningene slettes etter endt kurs)",
       "type": "text",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -492,7 +509,8 @@
       "label": "Kan du ta med egen nødnett-terminal?",
       "type": "radio",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -535,7 +553,8 @@
       "label": "Hvordan reiser du for å komme deg til Heia Merket?",
       "type": "radio",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -566,7 +585,8 @@
       "label": "Kursstart er klokken 09.00 onsdag 09. september. Det er ikke anledning til å komme senere. Ønsker du overnatting fra tirsdag 08.?",
       "type": "radio",
       "seenBy": [
-        "definition"
+        "definition",
+        "walk"
       ]
     },
     {
@@ -870,10 +890,5 @@
     }
   ],
   "hiddenFields": [],
-  "notRead": [
-    {
-      "what": "step 1 and after",
-      "reason": "the walk stopped: unsure: fields shown, but no way on was found in the form's area"
-    }
-  ]
+  "notRead": []
 }

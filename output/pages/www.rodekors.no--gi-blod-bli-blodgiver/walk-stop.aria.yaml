@@ -64,13 +64,10 @@
   - button "Hvem kan være blodgiver? +"
   - button "Hvem kan ikke være blodgiver +"
   - text: Bli blodgiver
-  - heading "Spørsmål 1" [level=2]
-  - text: Veier du 50 kg eller mer?
-  - group "spørsmål+1":
-    - button "Ja"
-    - text: Ja
-    - button "Nei"
-    - text: Nei
+  - heading "Resultat" [level=2]
+  - text: Gratulerer! Du møter minstekravene og kan melde deg som blodgiver. Husk at selv om du oppfyller minstekravene, så er det ikke sikkert at du kan gi blod i dag. Les regler for blodgivning før du registrerer deg som blodgiver. Hvis du er usikker om du kan bli blodgiver, anbefaler vi at du tar direkte kontakt med din aktuelle blodbank.
+  - link "Registrer deg som blodgiver!":
+    - /url: /gi-blod/bli-blodgiver/registrering/
   - list:
     - listitem
     - listitem
@@ -85,7 +82,7 @@
     - listitem
   - heading "Vi mister ca. 15 000 – 20 000 blodgivere hvert år" [level=2]
   - paragraph:
-    - strong: "0"
+    - strong: "26847"
     - text: blodgivere
   - img "Blodpose"
   - img "Blod"

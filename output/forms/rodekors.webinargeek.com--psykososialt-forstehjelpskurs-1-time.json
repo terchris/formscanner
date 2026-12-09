@@ -10,7 +10,7 @@
   "platformFormId": null,
   "title": "Psykososialt førstehjelpskurs - 1 time",
   "read": {
-    "at": "2026-12-09T18:12:10.723Z",
+    "at": "2026-12-09T19:28:24.986Z",
     "finalUrl": "https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time",
     "httpStatus": 200,
     "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
@@ -171,6 +171,10 @@
     {
       "what": "step 3 and after",
       "reason": "the walk stopped: unsure: the step did not move on, and there was nothing left to fill"
+    },
+    {
+      "what": "the rest of the walk",
+      "reason": "Step 3 is a choice of date drawn as unnamed custom radios; after a date is chosen, *Neste* does not move. The other two courses, built alike, go through to *Bekreft registrering*."
     }
   ]
 }

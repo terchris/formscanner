@@ -28,6 +28,8 @@ export interface DomControl {
   step: number | null;
   /** This control's mark on the page (data-formscanner-ctl), to find exactly it again. */
   ref: number;
+  /** The frame it is in (index in page.frames()), set by readControls. */
+  frame?: number;
 }
 
 export const READ_CONTROLS = `(() => {
@@ -74,7 +76,12 @@ export const READ_CONTROLS = `(() => {
     return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none' && cs.opacity !== '0';
   };
   // A checkbox or radio drawn invisibly, with its label standing in for it, is shown when its label is.
-  const visible = el => drawn(el) || ((el.type === 'checkbox' || el.type === 'radio') && !!el.labels && [...el.labels].some(drawn));
+  // A <select> hidden by select2 is shown when the select2 box standing for it is.
+  const select2Box = el => { const p = el.previousElementSibling, n = el.nextElementSibling; return [p, n].find(x => x && /select2-container/.test(x.className || '')); };
+  // An input drawn invisibly with its label standing in for it (custom radios, checkboxes, the blood donor
+  // quiz's answer buttons) is shown when its label is.
+  const visible = el => drawn(el) || (!!el.labels && [...el.labels].some(drawn))
+    || (el.tagName === 'SELECT' && !!select2Box(el) && drawn(select2Box(el)));
   const chrome = el => {
     const name = (el.getAttribute('name') || '').toLowerCase();
     if (name === 'hpot' || /spamfilter/i.test(el.getAttribute('title') || '')) return 'spam trap';
@@ -96,11 +103,11 @@ export const READ_CONTROLS = `(() => {
   for (const r of roots) if (r !== document) r.querySelectorAll('[data-formscanner-ctl]').forEach(e => e.removeAttribute('data-formscanner-ctl'));
   const mark = el => { el.setAttribute('data-formscanner-ctl', String(out.length)); return out.length; };
   for (const root of roots) {
-    for (const el of root.querySelectorAll('input, select, textarea, [role=radio], [role=checkbox], [role=combobox], [role=textbox], [role=switch], [role=spinbutton], [role=listbox]')) {
+    for (const el of root.querySelectorAll('input, select, textarea, [role=radio], [role=checkbox], [role=combobox], [role=textbox], [role=switch], [role=spinbutton], [role=listbox], [aria-haspopup=listbox]')) {
       const tag = el.tagName.toLowerCase();
       const native = tag === 'input' || tag === 'select' || tag === 'textarea';
       if (!native && el.closest('input, select, textarea')) continue;
-      let type = native ? (tag === 'input' ? (el.getAttribute('type') || 'text').toLowerCase() : tag) : el.getAttribute('role');
+      let type = native ? (tag === 'input' ? (el.getAttribute('type') || 'text').toLowerCase() : tag) : (el.getAttribute('aria-haspopup') === 'listbox' && !/combobox|listbox/.test(el.getAttribute('role') || '') ? 'combobox' : el.getAttribute('role'));
       // An answer button inside a marked step (the blood donor quiz): a choice, labelled by the step's question.
       const stepEl = el.closest('[data-step]');
       if (type === 'button' && stepEl && el.getAttribute('name') && !/fortsett|neste|tilbake|forrige|continue|next|back/i.test(el.value || '')) {
@@ -142,9 +149,9 @@ export const READ_CONTROLS = `(() => {
 
 export async function readControls(page: Page): Promise<DomControl[]> {
   const all: DomControl[] = [];
-  for (const frame of page.frames()) {
+  for (const [i, frame] of page.frames().entries()) {
     if (/captcha/i.test(frame.url())) continue;
-    try { all.push(...((await frame.evaluate(READ_CONTROLS)) as DomControl[])); } catch { /* detached frame */ }
+    try { all.push(...((await frame.evaluate(READ_CONTROLS)) as DomControl[]).map(c => ({ ...c, frame: i }))); } catch { /* detached frame */ }
   }
   return all;
 }

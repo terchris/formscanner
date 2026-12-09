@@ -14,8 +14,7 @@ Per form: what was not read and why, and remarks a reader of `forms/` should kno
 
 `forms.office.com--pages-responsepage.aspx--42ac3fb7` · msforms · 11 field(s), 1 step(s) · https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u
 
-- Walk: stopped at step 1 (unsure): the step shows no form controls and no way on
-- **Not read:** step 1 and after: the walk stopped: unsure: the step shows no form controls and no way on
+- Walk: stopped at step 1 (final-submit): the step's way on is "Send", a final submit
 
 ## Meld interesse som frivillig på Ferie for alle 2026
 
@@ -34,10 +33,11 @@ Per form: what was not read and why, and remarks a reader of `forms/` should kno
 
 ## Røde Kors - Ferie for alle | Røde Kors
 
-`rodekors.service-now.com--ffa--22d4c55f` · servicenow · 57 field(s), 2 step(s) · https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00
+`rodekors.service-now.com--ffa--22d4c55f` · servicenow · 56 field(s), 2 step(s) · https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00
 
 - Walk: stopped at step 2 (test-value-refused): the step did not move on after the test values were typed; test values were typed (see the run record)
 - **Not read:** step 2 and after: the walk stopped: test-value-refused: the step did not move on after the test values were typed
+- **Not read:** the rest of the walk: Step 2 keeps saying *Dette spørsmålet må fylles ut* for *Alder* and *Bydel* (drop-downs drawn by select2, which do not take a choice made by script, not even through jQuery) and for a family member's *Fornavn*. Sections 3–4 are read from the page but not walked: their steps and conditions are not known.
 - sources disagree on 20 field(s): fornavn (required); etternavn (required); kjonn (required); har_personen_fysiske_utfordringer_hvor_det_er_be (label); spesifiser_eventuelle_behov_for_tilrettelegging (required); har_personen_psykiske_eller_andre_type_utfordrin (label); spesifiser_eventuelle_behov_for_tilrettelegging_2 (required); e_post (required); gjenta_e_postadressen (required); telefon (required); postnummer (required); adresse (required); ja (label); ja_2 (label); kan_minst_en_av_de_foresatte_som_skal_vaere_med (label, required); skal_familien_ha_med_egen_assistent_eller_tolk_p (label, required); har_familien_deltatt_pa_ferie_for_alle_tidligere (label); har_familien_sokt_pa_ferie_for_alle_tidligere_og (label); er_den_foresatte_i_familien_aleneforsorger (label); har_familien_lite_sosialt_nettverk (label)
 
 ## Kontakt oss | Mitt Røde Kors
@@ -51,14 +51,12 @@ Per form: what was not read and why, and remarks a reader of `forms/` should kno
 `www.rodekors.no--stott-arbeidet-testamentariske-gaver` · episerver-forms · 7 field(s), 1 step(s) · https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/
 
 - Walk: stopped at step 1 (final-submit): the step's way on is "Send", a final submit
-- Changed since the previous run: `- jeg_vil_gjerne_ha_tilsendt_mer_informasjon_2 (checkbox, step 1) "Jeg vil gjerne ha tilsendt mer informasjon"`; `- jeg_vil_gjerne_at_dere_kontakter_meg (checkbox, step 1) "Jeg vil gjerne at dere kontakter meg"`; `- jeg_onsker_gratis_advokathjelp_for_a_skrive_test (checkbox, step 1) "Jeg ønsker gratis advokathjelp for å skrive testament"`
 
 ## Contact Form
 
 `nor.reach.icrc.org--contact-form--551ead31` · icrc · 44 field(s), 1 step(s) · https://nor.reach.icrc.org/contact-form/?lang=nb
 
-- Walk: stopped at step 1 (unsure): fields shown, but no way on was found in the form's area
-- **Not read:** step 1 and after: the walk stopped: unsure: fields shown, but no way on was found in the form's area
+- Walk: stopped at step 1 (final-submit): the step's way on is "SENDE", a final submit
 - 1 field(s) the page does not label, named from their id: `…4719b_EntityFormView$core_sourcedate`
 
 ## Bli fast giver i R&#248;de Kors - Røde Kors
@@ -125,8 +123,7 @@ vipps", a final submit
 
 `www.rodekors.no--stott-arbeidet-toy-og-tekstiler-hent-hjemme` · rodekors-script · 2 field(s), 1 step(s) · https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/
 
-- Walk: stopped at step 1 (unsure): fields shown, but no way on was found in the form's area
-- **Not read:** step 1 and after: the walk stopped: unsure: fields shown, but no way on was found in the form's area
+- Walk: stopped at step 1 (final-submit): the step's way on is "Fortsett med", a final submit
 - 1 field(s) the page does not label, named from their id: `felt`
 
 ## Påmelding til Førstehjelpsinfo
@@ -166,6 +163,7 @@ vipps", a final submit
 
 - Walk: stopped at step 3 (unsure): the step did not move on, and there was nothing left to fill; test values were typed (see the run record)
 - **Not read:** step 3 and after: the walk stopped: unsure: the step did not move on, and there was nothing left to fill
+- **Not read:** the rest of the walk: Step 3 is a choice of date drawn as unnamed custom radios; after a date is chosen, *Neste* does not move. The other two courses, built alike, go through to *Bekreft registrering*.
 
 ## Psykososial egenberedskap
 
@@ -177,15 +175,14 @@ vipps", a final submit
 
 `forms.cloud.microsoft--pages-responsepage.aspx--a8f52aaf` · msforms · 33 field(s), 3 step(s) · https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u
 
-- Walk: stopped at step 1 (unsure): fields shown, but no way on was found in the form's area
-- **Not read:** step 1 and after: the walk stopped: unsure: fields shown, but no way on was found in the form's area
+- Walk: stopped at step 2 (final-submit): the step's way on is "Send", a final submit
+- walk shows 1 control(s) the definition does not name: "Annet svar"
 
 ## Påmelding til kurs - Agder Røde Kors
 
 `forms.cloud.microsoft--pages-responsepage.aspx--cd5fc660` · msforms · 10 field(s), 1 step(s) · https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl
 
-- Walk: stopped at step 1 (unsure): fields shown, but no way on was found in the form's area
-- **Not read:** step 1 and after: the walk stopped: unsure: fields shown, but no way on was found in the form's area
+- Walk: stopped at step 1 (final-submit): the step's way on is "Send", a final submit
 - html shows 1 control(s) the definition does not name: "Annet svar"
 - snapshot shows 1 control(s) the definition does not name: "Annet svar"
 - walk shows 1 control(s) the definition does not name: "Annet svar"
@@ -194,8 +191,7 @@ vipps", a final submit
 
 `forms.office.com--pages-responsepage.aspx--eeeb64a7` · msforms · 10 field(s), 1 step(s) · https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl
 
-- Walk: stopped at step 1 (unsure): fields shown, but no way on was found in the form's area
-- **Not read:** step 1 and after: the walk stopped: unsure: fields shown, but no way on was found in the form's area
+- Walk: stopped at step 1 (final-submit): the step's way on is "Send", a final submit
 - html shows 2 control(s) the definition does not name: "Annet svar", "Annet svar"
 - snapshot shows 2 control(s) the definition does not name: "Annet svar", "Annet svar"
 - walk shows 1 control(s) the definition does not name: "Annet svar"
@@ -210,8 +206,7 @@ vipps", a final submit
 
 `www.rodekors.no--gi-blod-bli-blodgiver` · rodekors-server · 10 field(s), 10 step(s) · https://www.rodekors.no/gi-blod/bli-blodgiver/
 
-- Walk: stopped at step 1 (unsure): the step shows no form controls and no way on
-- **Not read:** step 1 and after: the walk stopped: unsure: the step shows no form controls and no way on
+- Walk: stopped at step 11 (final-submit): the step's way on is "REGISTRER DEG SOM BLODGIVER! (a link to https://www.rodekors.no/gi-blod/bli-blodgiver/registrering/, not followed)", a final submit
 - Not a simple form, by the workbook's own note: blood donor registration (briefing).
 
 ## Blodomløpet 2027
@@ -222,7 +217,9 @@ vipps", a final submit
 - **Not read:** step 2 and after: the walk stopped: unsure: the step shows no form controls and no way on
 - **Not read:** "Meld på" for the four other classes: not walked
 - **Not read:** every field: no field was found on the pages read
+- **Not read:** the rest of the walk: *Meld på* puts the class in a basket (`POST /ajax/`); the basket link (*Handlekurv*) does not appear on the page without a reload, so the participant's details, asked between the basket and payment, are not read.
 - not opened: "Meld på" for the four other classes (not walked)
+- the opener "/Handlekurv/i" was not on the page
 - Not a simple form, by the workbook's own note: *Blodomløpet* on eqtiming.com, an external booking system (briefing).
 
 ## Velkommen til R&#248;de Kors Sentrene AS - Røde Kors
