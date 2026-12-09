@@ -2,11 +2,12 @@
 schema: urb-plan/1
 kind: plan
 ref: formscanner-the-script-that-reads-every-field-of-every-form
-status: active
+status: completed
 owner: formscanner
 created: 2026-12-09
 investigation: how-does-formscanner-read-every-field-of-every-form-in-input
 started: 2026-12-09
+completed: 2026-12-09
 ---
 
 # formscanner: the script that reads every field of every form
@@ -15,7 +16,7 @@ A TypeScript script, run by hand on this machine, that reads every FormURL in `i
 
 ## What is wrong or wanted
 
-The new rodekors.no sends every form to an API, and those APIs cannot be written without a list of every field every form uses today ([briefing](../../../briefing.md)). The [investigation](../backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md), *checked* on 2026-12-09, says how. Terje asked for this plan on 2026-12-09: "checked, no second agent, make the plan".
+The new rodekors.no sends every form to an API, and those APIs cannot be written without a list of every field every form uses today ([briefing](../../../briefing.md)). The [investigation](INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md), *checked* on 2026-12-09, says how. Terje asked for this plan on 2026-12-09: "checked, no second agent, make the plan".
 
 What it builds on, by the investigation's labels:
 
@@ -131,9 +132,17 @@ What it builds on, by the investigation's labels:
 
 ## Acceptance Criteria
 
-- [ ] Each of the 32 FormURLs has a `forms/<form key>.json` that meets the schema, or a line in `not-read.md` saying why not, or both
-- [ ] No page in `output/pages/` holds a token: the scrubber's check passes on all of them
-- [ ] The run record shows no final submit pressed, and no page past Vipps, BankID, a bank, a login or a CAPTCHA; the stop rules have tests that pass
-- [ ] `npm test` passes without the network
-- [ ] A second `npm run scan` on the same day gives the same `forms/` files, apart from when they were read
-- [ ] `urb plan check` says nothing is out of place
+- [x] Each of the 32 FormURLs has a `forms/<form key>.json` that meets the schema, or a line in `not-read.md` saying why not, or both
+- [x] No page in `output/pages/` holds a token: the scrubber's check passes on all of them
+- [x] The run record shows no final submit pressed, and no page past Vipps, BankID, a bank, a login or a CAPTCHA; the stop rules have tests that pass
+- [x] `npm test` passes without the network
+- [ ] ~~A second `npm run scan` on the same day gives the same `forms/` files, apart from when they were read~~ **Not met** (2026-12-09): walks that choose and click vary between runs; ServiceNow *varsle* read 45 fields in one walk and 34 in the next. Taken on by [PLAN-repeatable-runs-and-the-walks-that-end-unsure](../backlog/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), on Terje's word "a, close it and make the new plan".
+- [x] `urb plan check` says nothing is out of place
+
+## How it ended
+
+Built and first full run made (2026-12-09, commit 0b8f932): 32 forms, 394 fields, no errors, every safety rule held; 22 walks ended at the form's final button, 9 unsure, 1 refused its test values. One acceptance criterion not met: a second run the same day does not give the same forms/ (walks vary). That, and the walks that end unsure, are the new plan repeatable-runs-and-the-walks-that-end-unsure. Closed on Terje's word: a, close it and make the new plan.
+
+## Closed
+
+2026-12-09. Every numbered box is ticked; of the acceptance criteria, the one on repeatable runs is struck through as not met and handed to [PLAN-repeatable-runs-and-the-walks-that-end-unsure](../backlog/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md). The change is carried by commit `0b8f932` on `main` (not pushed; there are no releases). Documentation updated: `output/README.md`, `project.md`, `priority.md`.

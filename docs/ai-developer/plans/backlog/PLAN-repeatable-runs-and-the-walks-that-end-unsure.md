@@ -1,0 +1,70 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: repeatable-runs-and-the-walks-that-end-unsure
+status: backlog
+owner: formscanner
+created: 2026-12-09
+---
+
+# Repeatable runs, and the walks that end unsure
+
+Makes two runs of `npm run scan` on the same day give the same `forms/`, and takes the walks that end *unsure* or *refused* to the form's final button, or to a stated reason they cannot go further.
+
+## What is wrong or wanted
+
+Terje, 2026-12-09: "a, close it and make the new plan", on closing [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](../completed/PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md). That plan built formscanner and made the first full run (commit `0b8f932`). One of its acceptance criteria was not met, and 10 of its 32 walks did not end where a form ends.
+
+The rules of the [investigation](../completed/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md) stand as they are: D14–D17 (open every step, test values only where a step will not open otherwise) and D16 (never a final submit, payment, BankID, bank, login or CAPTCHA). Nothing in this plan loosens them.
+
+### 1. Runs are not repeatable
+
+Measured on 2026-12-09: ServiceNow *varsle* read 45 fields in one walk and 34 in the next; the blood donor quiz reached its 11th step in one run and ended *unsure* in another; one of three Webinargeek courses ended *unsure* where the other two reached *Bekreft registrering*. Not yet measured: which forms vary, and in what. Likely causes, none shown yet: fixed waits (`FORMSCANNER_SETTLE_MS`, 2.5 s) that a slow page outruns; trying choices in an order that leaves the page in another state; the key that tells one field from another (`walker.ts`, `keyOf`) shifting with a label the page changes as it draws.
+
+### 2. The walks that ended unsure or refused (first full run, `forms/` at `0b8f932`)
+
+| Form | Where it ended | What is known |
+|---|---|---|
+| Microsoft Forms × 4 (`…a8f52aaf`, `…cd5fc660`, `…42ac3fb7`, `…eeeb64a7`) | step 1, no way on found / no controls | The page has no `<form>`; *Neste* and *Send* stand outside the area the button search takes. The definitions already hold every question and branch, so no field is lost; the walk adds the label as seen |
+| ICRC (`nor.reach.icrc.org`) | step 1, no way on found | 44 fields read from the page; why its send button is outside the area is not looked at |
+| `hent-hjemme` | step 1, no way on found | The form is in a frame (`tekstil.rodekors.no`); the button search looks only in the main page |
+| Blood donor | *unsure* in the full run; the 11th step in an earlier one | Its last step is a link (*REGISTRER DEG SOM BLODGIVER!*) to the blood bank's own registration; links are not taken as ways on |
+| Webinargeek *psykososialt førstehjelpskurs* | step 3, nothing left to fill | The other two courses, built alike, reached *Bekreft registrering*: likely timing (section 1) |
+| eqtiming | step 2, no controls | *Meld på* sends `POST /ajax/` (a basket, it seems); what the page shows after is not read |
+| ServiceNow *Ferie for alle* | step 2, test values refused | Blocked by two drop-downs drawn by script (*Alder*, *Bydel*) and a family member's *Fornavn* with no id or name; the page said so (`walk-stop.aria.yaml`). Sections 3–4 are read from the page, not walked |
+
+## Phase 1: measure
+
+- [ ] 1.1 `npm run diff`: what changed in `forms/` against the last commit, field by field (added, gone, changed label, type, required, choices, step, condition), apart from when the forms were read
+- [ ] 1.2 Two full runs on one day, the second after the first is committed or set aside; `npm run diff` between them, written into this plan: which forms vary, in what, and the cause where it shows
+
+## Phase 2: repeatable walks
+
+- [ ] 2.1 Waits that follow the page, not the clock: a step is settled when the network is quiet and the page has stopped changing for a while (a mutation observer), with the fixed wait as the upper bound
+- [ ] 2.2 The same order every run: choices tried in the page's order, and the page brought back to the first choice before the walk goes on, checked to be so
+- [ ] 2.3 A field's identity that does not drift: the key built from the field id where there is one, and from the label only as it is once the page has settled
+- [ ] 2.4 What still varies after 2.1–2.3 is written into `not-read.md` for that form, with what varied
+
+## Phase 3: the walks that end unsure
+
+- [ ] 3.1 Microsoft Forms: the button search finds *Neste* and *Send* (the form's own buttons, by their place in the page), so the walk ends at *Send*, or moves on with *Neste*
+- [ ] 3.2 Frames: the button search and the walk look into a frame that holds the form's controls (`hent-hjemme`)
+- [ ] 3.3 A link in the form's area whose words are a final submit ends the walk as one, not followed (the blood donor's last step); the link's address is written down
+- [ ] 3.4 ICRC: why its send button is not found, and the fix
+- [ ] 3.5 eqtiming: what shows after *Meld på*; read it, or write down why it cannot be (a login, a basket that wants payment)
+- [ ] 3.6 ServiceNow *Ferie for alle*: the drop-downs drawn by script are chosen from (open, pick the first real option), and a field with no id or name is found by its place, so the walk goes on to sections 3–4 or stops with the reason the page gives
+- [ ] 3.7 Each of these with a test on a saved page or a small local one, offline
+
+## Phase 4: the run that shows it
+
+- [ ] 4.1 Two full runs on one day after phases 2–3; `npm run diff` between them
+- [ ] 4.2 `output/README.md`, `not-read.md` and `priority.md` say what changed
+- [ ] 4.3 Terje reads the result before anything is committed
+
+## Acceptance Criteria
+
+- [ ] Two full runs on one day give the same `forms/` files, apart from when they were read, or `not-read.md` names each form that varies and in what
+- [ ] Every walk ends at the form's final button, at a stop of D16, or with a reason in `not-read.md` that names what the page did; no walk ends *unsure* without one
+- [ ] The safety record of the first run holds: no final submit pressed, no page past a payment, BankID, a bank, a login or a CAPTCHA, no request carrying a test value
+- [ ] `npm test` passes without the network
+- [ ] `urb plan check` says nothing is out of place

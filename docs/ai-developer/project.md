@@ -14,7 +14,7 @@ The authoritative description of this repository. Where it and another page in t
 
 Run it: `npm install`, then `npm run scan` (all forms) or `npm run scan -- <key>`; `npm test` runs the tests offline. What each command does and what `output/` holds: [`output/README.md`](../../output/README.md).
 
-How it reads the forms was decided in the investigation: [`plans/backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md`](plans/backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md).
+How it reads the forms was decided in the investigation: [`plans/completed/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md`](plans/completed/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md).
 
 ## The rules for reading a form
 

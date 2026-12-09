@@ -2,11 +2,12 @@
 schema: urb-plan/1
 kind: investigation
 ref: how-does-formscanner-read-every-field-of-every-form-in-input
-status: backlog
+status: completed
 owner: formscanner
 created: 2026-12-09
 stage: checked
 stage_since: 2026-12-09
+completed: 2026-12-09
 ---
 
 # How does formscanner read every field of every form in input/forms.csv, the same way on every run
@@ -40,7 +41,7 @@ Terje, 2026-12-09. His words in quotes; where he chose from options formscanner 
 | **D18** | **"Yes, update the rules"**: the read-only line in `CLAUDE.md`, `AGENTS.md` and `project.md` is rewritten to say what D15–D17 allow and what D16 keeps as never. The briefing is left as written: it is the rkdotno project's account of 2026-12-08. | Q16 |
 | **D10** | **"Scrub and commit"**: `output/pages/` is committed, with every token replaced by a fixed marker before it is written; a check refuses a page with anything token-like left. Until the scrubber exists, `output/` stays in `.gitignore`. | Q10 |
 | **D11** | **"Add rendered HTML"**: `output/pages/<id>/` also holds the HTML after scripts ran, taken in the same visit. | Q11 |
-| **D12** | **The pages as read are part of the deliverable**: "we need to define these as a folder that is part of the deliverable". Made by [PLAN-output-pages-the-pages-as-read-part-of-the-deliverable](../completed/PLAN-output-pages-the-pages-as-read-part-of-the-deliverable.md), closed 2026-12-09. | — |
+| **D12** | **The pages as read are part of the deliverable**: "we need to define these as a folder that is part of the deliverable". Made by [PLAN-output-pages-the-pages-as-read-part-of-the-deliverable](PLAN-output-pages-the-pages-as-read-part-of-the-deliverable.md), closed 2026-12-09. | — |
 | **D13** | **The layout of `output/`**: "yes, go ahead with step 1, forms/ is fine". What was read is kept apart from what was made from it: `pages/<id>/` (raw HTML, rendered HTML, accessibility snapshot, the platform's definition); `runs/<date>.json` (how one run went); `forms/<id>.json` (one file per FormURL in the schema's shape, committed); `overview.csv` (forms across, fields down); `not-read.md` (what could not be read, and why); `schema/`. `pages/` and `runs/` exist; the rest is made by the plan that builds the script, which also narrows `.gitignore` so that `forms/` is committed. | — |
 
 ## 2. Questions to answer
@@ -224,3 +225,11 @@ The investigation went back to *rewritten* when they were added, as the rules sa
 | Terje | says the word to move it to *checked* again; says whether a second agent should check too |
 | Terje | asks for the plan |
 | formscanner | drafts the plan that builds the script: TypeScript and Playwright on this machine (D4, D5), the schema (D6), the scrubber (D10), and `forms/`, `overview.csv`, `not-read.md` (D13) |
+
+## How it ended
+
+The plan made from it has shipped: PLAN-formscanner-the-script-that-reads-every-field-of-every-form, closed 2026-12-09 (commit 0b8f932). What it left open is taken on by PLAN-repeatable-runs-and-the-walks-that-end-unsure. Closed on Terje's word: close the investigation.
+
+## Closed
+
+2026-12-09, on Terje's word "close the investigation". The plan made from it, [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md), has shipped (commit `0b8f932`); what it left open is [PLAN-repeatable-runs-and-the-walks-that-end-unsure](../backlog/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md). Its questions are all decided (D1–D18). Documentation: `project.md` points here.

@@ -6,11 +6,11 @@ Updated 2026-12-09.
 
 ## The order
 
-1. **The script**: [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](plans/active/PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md), in `active/`. Phases 1–6 built (2026-12-09); left: 5.5 (Q18, the second branches) and phase 7, the first full run.
+1. **Repeatable runs, and the walks that end unsure**: [PLAN-repeatable-runs-and-the-walks-that-end-unsure](plans/backlog/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), made 2026-12-09 on closing the plan that built formscanner. Waits in `backlog/` for Terje to approve it.
 
 ## Waiting on Terje
 
-- Reading the output of the first full run before anything of it is committed (box 7.3).
+- Reading and approving that plan.
 
 ## Known faults with no plan
 

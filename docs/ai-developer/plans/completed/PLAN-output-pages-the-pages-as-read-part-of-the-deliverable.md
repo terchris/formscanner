@@ -15,7 +15,7 @@ Puts the pages from the read-only pass of 2026-12-09 in `output/pages/<form-id>/
 
 ## What is wrong or wanted
 
-Terje, 2026-12-09: "we need to define these as a folder that is part of the deliverable", and "yes create the output folder as you showed me". The pages from the pass of 2026-12-09 (see the investigation [how does formscanner read every field](../backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md)) exist only in a temporary scratch folder.
+Terje, 2026-12-09: "we need to define these as a folder that is part of the deliverable", and "yes create the output folder as you showed me". The pages from the pass of 2026-12-09 (see the investigation [how does formscanner read every field](INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md)) exist only in a temporary scratch folder.
 
 21 of the 32 raw pages hold a session or form token, and no token may be committed. So until Q10 in the investigation is answered (tokens replaced by a marker and committed, or kept out of git), `output/` is in `.gitignore`.
 
