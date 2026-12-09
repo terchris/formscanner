@@ -155,3 +155,8 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# formscanner: the pages as read hold session and form tokens (g_ck, CSRF,
+# antiForgeryToken, __RequestVerificationToken). Out of git until the scrubber
+# replaces them with a marker (D10 in the investigation).
+output/
