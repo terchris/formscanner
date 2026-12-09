@@ -1,0 +1,231 @@
+### frame https://www.rodekors.no/stott-arbeidet/for-bedrifter/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Støtt arbeidet vårt!"':
+      - /url: /stott-arbeidet/
+  - heading "Bedrift" [level=1]
+  - paragraph: Røde Kors jobber målrettet og strategisk for å hjelpe dem som trenger det mest - og din bedrift kan bidra.
+  - paragraph: Uansett størrelse eller type bidrag, sørger deres støtte for at vi kan redde liv og gi omsorg hver eneste dag, både i Norge og internasjonalt.
+  - heading "Deres bidrag er viktig!" [level=2]
+  - paragraph: En donasjon fra din bedrift gjør at vi kan hjelpe enda flere.
+  - radio "50 000 kr" [checked]
+  - text: 50 000 kr
+  - radio "100 000 kr"
+  - text: 100 000 kr
+  - radio "150 000 kr"
+  - text: 150 000 kr Eller skriv inn beløp (minimum 1 000 kroner)
+  - textbox "1 000"
+  - button "Øk beløp med 1000 kroner"
+  - button "Reduser beløp med 1000 kroner"
+  - text: kr
+  - alert
+  - button "Gå videre"
+  - heading "Slik kan din bedrift bidra" [level=2]
+  - paragraph: Vi samarbeider med bedrifter som ønsker å gjøre en forskjell, og det finnes ulike måter å støtte vårt arbeid på. I felleskap finner vi ut hvordan vi best kan jobbe sammen, slik at det gir mening og merverdi for begge parter.
+  - article:
+    - link "Bedriftspartner Coca Cola på besøk i fellesverket i Drammen Bli partner Inngå et meningsfylt partnerskap med Røde Kors.":
+      - /url: /stott-arbeidet/for-bedrifter/bli-rode-kors-partner/
+      - img "Bedriftspartner Coca Cola på besøk i fellesverket i Drammen"
+      - heading "Bli partner" [level=3]
+      - paragraph: Inngå et meningsfylt partnerskap med Røde Kors.
+  - article:
+    - link "Bilde av gutt fra Aleppo i Syria Bidra som støttespiller Gi en donasjon eller bidra til en av våre innsamlingsaksjoner eller kampanjer.":
+      - /url: /stott-arbeidet/for-bedrifter/gaver-og-donasjoner/
+      - img "Bilde av gutt fra Aleppo i Syria"
+      - heading "Bidra som støttespiller" [level=3]
+      - paragraph: Gi en donasjon eller bidra til en av våre innsamlingsaksjoner eller kampanjer.
+  - heading "Hvorfor støtte Røde Kors som bedrift?" [level=2]
+  - paragraph: Gjennom å støtte Røde Kors, kan du spre din bedrifts samfunnsengasjement og skape merverdi for både bedriften og dine ansatte - samtidig som du bidrar til Røde Kors’ viktige arbeid!
+  - heading "Et samarbeid med Røde Kors kan bidra til:" [level=3]:
+    - strong: "Et samarbeid med Røde Kors kan bidra til:"
+  - list:
+    - listitem: • Å styrke bedriftens omdømme og merkevare
+    - listitem: • Å oppfylle bedriftens bærekraftsmål
+    - listitem: • Å vise bedriftens samfunnsansvar
+    - listitem: • Kompetansedeling internt og eksternt
+    - listitem: • Å engasjere og inspirere ansatte
+  - paragraph
+  - heading "Dette går støtten til" [level=2]
+  - paragraph:
+    - strong: 90 prosent av donasjonene til Røde Kors går direkte til hjelpearbeidet.
+  - paragraph: Vårt arbeid strekker seg fra å gi akutt nødhjelp internasjonalt til å støtte sårbare grupper nasjonalt.
+  - paragraph: I Norge består arbeidet blant annet av aktiviteter som redningaksjoner, besøkstjeneste og støtte til ungdom. Internasjonalt sørger vi for nødhjelp i krigs- og katastrofeområder, samtidig som vi bidrar til langsiktig utvikling og helsearbeid.
+  - paragraph:
+    - strong: Støtten fra din bedrift gjør at vi kan hjelpe enda flere og gjøre en reell forskjell for de som trenger det mest.
+  - paragraph:
+    - link "Les mer om vårt arbeid her.":
+      - /url: /vart-arbeid/
+  - link "Grafikk som viser prosentfordeling av innsamlede midler":
+    - /url: /om/rode-kors-okonomi/
+    - img "Grafikk som viser prosentfordeling av innsamlede midler"
+  - paragraph
+  - heading "Bli med oss ut i felt" [level=2]
+  - article:
+    - img "Helsestasjon i Colombia støttet av DNV"
+    - 'heading "Statkraft og Røde Kors: Sammen for livsviktig beredskap" [level=3]':
+      - 'link "Statkraft og Røde Kors: Sammen for livsviktig beredskap"':
+        - /url: /stott-arbeidet/for-bedrifter/bli-rode-kors-partner/vare-partnere/statkraft/
+  - article:
+    - img "DNV helsehjelp i Colombia"
+    - heading "DNV bistår helseprosjekt i Colombia" [level=3]:
+      - link "DNV bistår helseprosjekt i Colombia":
+        - /url: /stott-arbeidet/for-bedrifter/bli-rode-kors-partner/vare-partnere/dnv-gl/access-to-health/
+  - article:
+    - img "Frivillige fra Caverion på Ferie for alle i Arendal"
+    - heading "Caverion-ansatte frivillige på Ferie for alle" [level=3]:
+      - link "Caverion-ansatte frivillige på Ferie for alle":
+        - /url: /stott-arbeidet/for-bedrifter/bli-rode-kors-partner/vare-partnere/caverion/
+  - link "Bli Røde Kors-partner":
+    - /url: /link/751dac7d3aa94c6cb7709d6ccbbf910b.aspx
+    - text: Bli Røde Kors-partner
+    - img
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

@@ -12,7 +12,9 @@ The authoritative description of this repository. Where it and another page in t
 | Output | one file per FormURL in one shape, checked against a schema; the hidden fields each form sends; one overview, forms across and fields down; what could not be read, per form, and why; and the pages as read, in [`output/pages/`](../../output/README.md) (Terje, 2026-12-09; out of git until the tokens in them are replaced by a marker, D10 in the investigation) |
 | Not formscanner's | mapping the fields to APIs and CRM fields: that is the rkdotno project's work |
 
-How it will read the forms is the open investigation: [`plans/backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md`](plans/backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md).
+Run it: `npm install`, then `npm run scan` (all forms) or `npm run scan -- <key>`; `npm test` runs the tests offline. What each command does and what `output/` holds: [`output/README.md`](../../output/README.md).
+
+How it reads the forms was decided in the investigation: [`plans/backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md`](plans/backlog/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md).
 
 ## The rules for reading a form
 

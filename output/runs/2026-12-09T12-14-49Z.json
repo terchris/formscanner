@@ -1,0 +1,140 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T12:14:49.122Z",
+  "finished": "2026-12-09T12:15:19.694Z",
+  "forms": [
+    {
+      "key": "forms.office.com--pages-responsepage.aspx--42ac3fb7",
+      "formUrl": "https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "at": "2026-12-09T12:14:49.204Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [
+        "https://forms.office.com/Pages/ResponsePage.aspx"
+      ],
+      "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "platform": "msforms",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": {
+        "from": "fetched",
+        "url": "https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms('nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u')"
+      },
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "definition.json",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 6,
+        "nonces": 15
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--stott-arbeidet-rode-kors-giver",
+      "formUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+      "at": "2026-12-09T12:15:01.034Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+      "platform": "rodekors-script",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+          "controls": 13
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 1,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://fundy.cloud/surge/api/v1/events",
+          "stopped": true,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": true,
+          "phase": "visit"
+        }
+      ],
+      "errors": [
+        "www.rodekors.no--stott-arbeidet-rode-kors-giver/rendered.html: 1 token-like value(s) left after scrubbing, not written: <input session_id> — ccd…(36)"
+      ]
+    },
+    {
+      "key": "rodekors.service-now.com--varsle",
+      "formUrl": "https://rodekors.service-now.com/varsle",
+      "at": "2026-12-09T12:15:13.144Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.service-now.com/varsle?id=kb_article_with_cat_item&sys_id=64e33f501b0c4d10a78ca75ee54bcb36&className=yellow-card",
+      "platform": "servicenow",
+      "followedLink": "the link under \"I want to report non-compliance at the Norwegian Red Cross\"",
+      "frames": [
+        {
+          "url": "https://rodekors.service-now.com/varsle",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml"
+      ],
+      "scrubbed": {
+        "tokens": 8,
+        "nonces": 0
+      },
+      "requestsNotGet": [],
+      "errors": []
+    }
+  ]
+}

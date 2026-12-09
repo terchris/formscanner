@@ -1,0 +1,194 @@
+{
+  "id": "zLj5JJgU",
+  "type": "quiz",
+  "title": "Nyhetsbrev",
+  "workspace": {
+    "href": "https://api.typeform.com/workspaces/gWUrH7"
+  },
+  "theme": {
+    "id": "qHWOQ7",
+    "font": "System font",
+    "name": "Classic blue",
+    "created_at": "2020-10-14T09:56:16.481543Z",
+    "updated_at": "2020-10-14T09:56:16.481543Z",
+    "has_transparent_button": false,
+    "colors": {
+      "question": "#000000",
+      "answer": "#0445AF",
+      "button": "#0445AF",
+      "background": "#FFFFFF"
+    },
+    "visibility": "public",
+    "screens": {
+      "font_size": "x-small",
+      "alignment": "center"
+    },
+    "fields": {
+      "font_size": "medium",
+      "alignment": "left"
+    },
+    "rounded_corners": "small"
+  },
+  "settings": {
+    "language": "en",
+    "progress_bar": "proportion",
+    "meta": {
+      "allow_indexing": false
+    },
+    "hide_navigation": false,
+    "is_public": true,
+    "is_trial": false,
+    "show_progress_bar": true,
+    "show_typeform_branding": true,
+    "are_uploads_public": false,
+    "show_time_to_complete": true,
+    "show_number_of_submissions": false,
+    "show_cookie_consent": false,
+    "show_question_number": true,
+    "hide_required_indicator": false,
+    "show_key_hint_on_choices": true,
+    "autosave_progress": true,
+    "free_form_navigation": false,
+    "use_lead_qualification": false,
+    "pro_subdomain_enabled": false,
+    "email_consent_notifications_config": {
+      "send_email_copy": true
+    },
+    "auto_translate": true,
+    "partial_responses_to_all_integrations": false,
+    "webmcp_enabled": false,
+    "webmcp_submit_hitl_enabled": true
+  },
+  "thankyou_screens": [
+    {
+      "id": "DYXyvcfooa98",
+      "ref": "ac12e940-c0dd-40b8-a461-5cc757bcdd8a",
+      "title": "https://rodekors.no/skole",
+      "type": "url_redirect",
+      "properties": {
+        "redirect_url": "https://rodekors.no/skole"
+      }
+    },
+    {
+      "id": "DefaultTyScreen",
+      "ref": "default_tys",
+      "title": "Thanks for completing this typeform\nNow *create your own* — it's free, easy, & beautiful",
+      "type": "thankyou_screen",
+      "properties": {
+        "show_button": true,
+        "share_icons": false,
+        "button_mode": "default_redirect",
+        "button_text": "Create a *typeform*"
+      },
+      "attachment": {
+        "type": "image",
+        "href": "https://public-assets.typeform.com/public/admin/2dpnUBBkz2VN.gif"
+      }
+    }
+  ],
+  "fields": [
+    {
+      "id": "FsGxer0tCCqL",
+      "title": "Ja takk, jeg mottar gjerne nyhetsbrev om undervisningsopplegg fra Røde Kors. \n(Skriv inn e-postadresse)",
+      "ref": "01GZZMVV4RGN58R504MC5PMF5S",
+      "properties": {
+        "fields": [
+          {
+            "id": "RGjWmgwoU0HU",
+            "title": "First name",
+            "ref": "72ff6928-f5c5-4dbb-9243-65cc9d23b7ab",
+            "subfield_key": "first_name",
+            "properties": {},
+            "validations": {
+              "required": false
+            },
+            "type": "short_text"
+          },
+          {
+            "id": "eMCGtxyE0yXc",
+            "title": "Email",
+            "ref": "ea2450d7-6c95-4b59-9c23-bc3dea7eb341",
+            "subfield_key": "email",
+            "properties": {},
+            "validations": {
+              "required": true
+            },
+            "type": "email"
+          }
+        ]
+      },
+      "type": "contact_info",
+      "attachment": {
+        "type": "image",
+        "href": "https://images.typeform.com/images/T2VVHErZKJQB",
+        "properties": {
+          "description": "Røde kors liten"
+        }
+      },
+      "layout": {
+        "type": "split",
+        "attachment": {
+          "type": "image",
+          "href": "https://images.typeform.com/images/T2VVHErZKJQB",
+          "properties": {
+            "description": "Røde kors liten"
+          }
+        }
+      }
+    },
+    {
+      "id": "5ZOEcwtSvCwz",
+      "title": "Hvilket trinn underviser du på (primært)? ",
+      "ref": "5f6e9bb8-363d-4f30-bf62-654135c5797e",
+      "properties": {
+        "randomize": false,
+        "allow_multiple_selection": false,
+        "allow_other_choice": false,
+        "vertical_alignment": true,
+        "choices": [
+          {
+            "id": "HZWGE5KSXPoq",
+            "ref": "b526cddf-f2a5-4491-bd70-765fd46ae7b5",
+            "label": "1.-4. trinn"
+          },
+          {
+            "id": "ftq0Js53EJ23",
+            "ref": "ff1797a5-8c66-47a0-a123-6b2c9ca16934",
+            "label": "5.-7. trinn"
+          },
+          {
+            "id": "6LRT8dNunXX5",
+            "ref": "1b8820e9-8521-449c-b5cb-644b781bada7",
+            "label": "8.-10. trinn"
+          },
+          {
+            "id": "hssC16YMZppV",
+            "ref": "dfc2aad4-f3cb-43f8-9bf7-757941dce613",
+            "label": "11.-13. trinn"
+          },
+          {
+            "id": "yB4xjqxm7wM6",
+            "ref": "a7b8cdde-8f51-4d76-97f4-0c1e0a7cc0c3",
+            "label": "Voksenoppæring"
+          },
+          {
+            "id": "9xpkW7dLAY75",
+            "ref": "c02ad374-ecd0-4055-9452-90179edc64a5",
+            "label": "Underviser ikke"
+          }
+        ]
+      },
+      "validations": {
+        "required": false
+      },
+      "type": "multiple_choice"
+    }
+  ],
+  "created_at": "2023-05-09T06:58:29+00:00",
+  "last_updated_at": "2026-06-25T12:11:16+00:00",
+  "published_at": "2023-05-09T07:02:03+00:00",
+  "_links": {
+    "display": "https://folkerett.typeform.com/nyhetsbrev",
+    "responses": "https://api.typeform.com/forms/zLj5JJgU/responses"
+  }
+}

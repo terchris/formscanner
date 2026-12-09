@@ -6,12 +6,13 @@ Updated 2026-12-09.
 
 ## The order
 
-1. **The script**: [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](plans/backlog/PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md), made 2026-12-09 from the investigation, which is *checked*. Waits in `backlog/` for Terje to approve it.
+1. **The script**: [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](plans/active/PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md), in `active/`. Phases 1–6 built (2026-12-09); left: 5.5 (Q18, the second branches) and phase 7, the first full run.
 
 ## Waiting on Terje
 
-- Reading and approving the plan, including its four choices: Node with `tsx`, the form key, the test values, the pace.
+- Reading the output of the first full run before anything of it is committed (box 7.3).
 
 ## Known faults with no plan
 
-- `output/` is wholly in `.gitignore` because the pages as read hold tokens (D10). The plan that builds the script brings the scrubber and narrows the ignore, so that `forms/` and the scrubbed `pages/` are committed.
+- ServiceNow *Ferie for alle*: the walk stops in step 2 on two drop-downs drawn by script (*Alder*, *Bydel*) and a family member's unnamed *Fornavn*; sections 3–4 are read from the page but not walked.
+- eqtiming: the walk reports *complete* with no field read after *Meld på*; to be looked at in the full run.

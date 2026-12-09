@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--stott-arbeidet-rode-kors-giver",
+  "formUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+  "rows": [
+    11
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/"
+  ],
+  "platform": "rodekors-script",
+  "platformFormId": null,
+  "title": "Bli fast giver i R&#248;de Kors - Røde Kors",
+  "read": {
+    "at": "2026-12-09T14:31:58.113Z",
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "a request that looks like a submission was stopped: POST https://fundy.cloud/core/api/v1/payment/process",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "velg_onsket_belop",
+      "formId": "_amount_recurring",
+      "required": false,
+      "choices": [
+        {
+          "value": "200",
+          "label": "200 kr"
+        },
+        {
+          "value": "300",
+          "label": "300 kr"
+        },
+        {
+          "value": "500",
+          "label": "500 kr"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Velg ønsket beløp",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "valgfritt_belop",
+      "formId": "_amount_custom",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[0-9]*",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Valgfritt beløp",
+      "type": "amount",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "mobil",
+      "formId": "phone",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "on the path Gi med AvtaleGiro",
+        "dependsOn": null,
+        "values": [
+          "Gi med AvtaleGiro"
+        ]
+      },
+      "disagreements": [],
+      "label": "Mobil",
+      "type": "tel",
+      "seenBy": [
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "fid",
+      "value": "67519",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "frequency",
+      "value": "recurring",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "amount",
+      "value": "300",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "_interval_default_recurring",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "interval",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "consent",
+      "value": "true",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "session_id",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "payment_method",
+      "value": "rode_kors:vipps-wallet",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "page_url",
+      "value": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "query_parameters",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

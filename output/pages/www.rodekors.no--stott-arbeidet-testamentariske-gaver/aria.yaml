@@ -1,0 +1,259 @@
+### frame https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Støtt arbeidet vårt!"':
+      - /url: /stott-arbeidet/
+  - heading "Arv og testamentariske gaver" [level=1]
+  - paragraph: Ønsker du å gi arv til et godt formål? Røde Kors tilbyr gratis veiledning og advokathjelp. Skriv oss inn i testamentet ditt og la arven din gjøre en forskjell.
+  - figure:
+    - img "Eldre dame som smiler"
+  - article:
+    - heading "Kontakt oss" [level=3]:
+      - link "Kontakt oss":
+        - /url: /stott-arbeidet/testamentariske-gaver/#Kontakttestament
+  - article:
+    - heading "Samtale med advokat" [level=3]:
+      - link "Samtale med advokat":
+        - /url: https://r.lawly.io/bfFTIq
+  - article:
+    - heading "Skriv et digitalt testament" [level=3]:
+      - link "Skriv et digitalt testament":
+        - /url: https://r.lawly.io/bfFTIr
+  - heading "Har du bestemt deg for å testamentere en gave til Røde Kors?" [level=2]
+  - paragraph:
+    - text: Via vårt samarbeide med
+    - link "Lawly":
+      - /url: /stott-arbeidet/testamentariske-gaver/informasjon-om-lawly/
+      - strong: Lawly
+      - strong
+    - text: kan du opprette ditt testament digitalt og få juridisk rådgivning, helt kostandsfritt. Du kan være trygg med at du får den hjelp du behøver via chat eller telefon, når som helst i tiden du trenger det.
+  - heading "Trenger du hjelp til å skrive testament?" [level=2]
+  - paragraph: Et testament sikrer at verdiene dine blir fordelt slik du ønsker etter at du har gått bort. Dersom du skriver testament, kan du selv, med noen få unntak, bestemme hvem som skal arve deg. Det er kun gjennom å opprette testament at du kan bestemme dette.
+  - paragraph:
+    - text: Vi har laget en brosjyre som besvarer de fleste spørsmål rundt testamentoppsett, og brosjyren inneholder også en mal for hvordan du selv kan skrive testament.
+    - link "Ta kontakt med oss, så sender vi et eksemplar!":
+      - /url: /stott-arbeidet/testamentariske-gaver/#Kontakttestament
+  - heading "Nyttige tips" [level=2]
+  - button "Gratis advokathjelp +"
+  - button "Forslag til testament +"
+  - button "Gratis informasjonsmøter +"
+  - 'button "Ny arvelov: 6 enkle tips til testamentskriving +"'
+  - button "Spørsmål og svar om arv og testament +"
+  - button "Hvordan gi +"
+  - heading "Kontaktinformasjon" [level=2]
+  - img "Tina Weyer"
+  - term: Tina Weyer
+  - definition: Ansvarlig arv og testamentariske gaver
+  - term: E-post
+  - definition:
+    - link "tina.weyer@redcross.no":
+      - /url: mailto:tina.weyer@redcross.no
+  - term: Mobil
+  - definition: "+4747246820"
+  - heading "Kontakt oss" [level=2]
+  - complementary: Fyll ut kontaktskjemaet, så vil du bli kontaktet av Tina Weyer, testamentsansvarlig i Røde Kors.
+  - text: Fornavn
+  - textbox "Fornavn"
+  - text: Etternavn
+  - textbox "Etternavn"
+  - text: Telefon
+  - spinbutton "Telefon"
+  - text: Adresse
+  - textbox "Adresse":
+    - /placeholder: Vei/postnummer/sted
+  - text: E-post
+  - textbox "E-post"
+  - text: Personlig melding
+  - textbox "Personlig melding":
+    - /placeholder: Maks 500 tegn
+  - group:
+    - checkbox "Jeg vil gjerne ha tilsendt mer informasjon"
+    - text: Jeg vil gjerne ha tilsendt mer informasjon
+    - checkbox "Jeg vil gjerne at dere kontakter meg"
+    - text: Jeg vil gjerne at dere kontakter meg
+    - checkbox "Jeg ønsker gratis advokathjelp for å skrive testament"
+    - text: Jeg ønsker gratis advokathjelp for å skrive testament
+  - paragraph:
+    - text: For informasjon om hvordan Røde kors behandler dine personopplysninger, se vår
+    - link "personvernerklæring":
+      - /url: /om/personvern/
+  - button "Send"
+  - heading "Slik har vi brukt arv" [level=2]
+  - button "Arv ga hjelpekorpset nye muligheter +"
+  - button "Arv ble til ferie for barn og lokal beredskap +"
+  - button "Barnas dag i Ørsta +"
+  - heading "Din arv gjør det mulig for Røde Kors å hjelpe flere" [level=2]
+  - paragraph: Velger du å gi en testamentarisk gave til Røde Kors, kan du bidra til at færre blir sittende alene, til å redde liv, og at barn og unge kan få en bedre hverdag og gode opplevelser.
+  - paragraph: Vi følger av prinsipp alltid den som testamenterer sitt ønske. Tilgodeser du Røde Kors i testamentet ditt, kan du være trygg på at ditt bidrag blir tatt godt imot og brukt på en fornuftig måte.
+  - heading "Bli kjent med våre testatorer" [level=2]
+  - paragraph: Møt Reidun, Torsto og Tove, og les mer om hvorfor de valgte å skrive Røde Kors inn i testamentet sitt.
+  - article:
+    - link "Eldre dame smiler til kamera Reidun Reidun var engasjert i Røde Kors i store deler av sitt liv.":
+      - /url: /stott-arbeidet/testamentariske-gaver/reiduns-arv/
+      - img "Eldre dame smiler til kamera"
+      - heading "Reidun" [level=3]
+      - paragraph: Reidun var engasjert i Røde Kors i store deler av sitt liv.
+  - article:
+    - link "Mann ser i kamera Torsto Torsto ønsket å støtte Røde Kors’ arbeid for mennesker på flukt.":
+      - /url: /stott-arbeidet/testamentariske-gaver/testators-historie/
+      - img "Mann ser i kamera"
+      - heading "Torsto" [level=3]
+      - paragraph: Torsto ønsket å støtte Røde Kors’ arbeid for mennesker på flukt.
+  - article:
+    - link "Dame sitter og strikker Tove Tove hadde et helt spesielt ønske i testamentet sitt.":
+      - /url: /stott-arbeidet/testamentariske-gaver/toves-arv/
+      - img "Dame sitter og strikker"
+      - heading "Tove" [level=3]
+      - paragraph: Tove hadde et helt spesielt ønske i testamentet sitt.
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
+### frame https://www.youtube.com/embed/WnKAtZnaNP4
+

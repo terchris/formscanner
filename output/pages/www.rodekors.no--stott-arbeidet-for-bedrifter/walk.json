@@ -1,0 +1,338 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send\", a final submit",
+    "step": 2
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "amount",
+        "required": false,
+        "choices": [
+          {
+            "value": "50000",
+            "label": "50 000 kr"
+          },
+          {
+            "value": "100000",
+            "label": "100 000 kr"
+          },
+          {
+            "value": "150000",
+            "label": "150 000 kr"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "50 000 kr",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": "[0-9]*",
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "1 000",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "company-name",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Navn på bedriften*",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "address",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Fakturaadresse* Postnummer*",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "postalCode",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": null,
+        "type": "number",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "org-number",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Organisasjonsnummer*",
+        "type": "number",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "contact-person-first-name",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Fornavn (innsender)*",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "contact-person-last-name",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Etternavn (innsender)* Stillingstittel (innsender)*",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "contact-person-job-title",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": null,
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "phone-number",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Mobilnummer (8 siffer)*",
+        "type": "number",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "email",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Epost* Kommentar",
+        "type": "email",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "comment",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Maks antall tegn 250",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "accept-terms",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Ved å huke av her bekrefter du å ha lest Røde Kors' etiske retningslinjer for bedriftsdonasjoner.",
+        "type": "checkbox",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": [
+          {
+            "value": "ProduktAdferdOK",
+            "label": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene."
+          },
+          {
+            "value": "ProduktAdferdSjekkes",
+            "label": "Usikker, bedriften ønsker en dialog."
+          },
+          {
+            "value": "Diskvalifisert",
+            "label": "Nei, bedriften er ikke kvalifisert, omfattes av eksklusjonskriteriene."
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "consent-checkbox",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Ja, takk: Jeg ønsker å vite mer om hvordan min gave kan bli brukt og motta nyttig informasjon fra Røde Kors.",
+        "type": "checkbox",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "50 000 kr",
+      "value": "50 000 kr"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "50 000 kr",
+      "value": "100 000 kr"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "50 000 kr",
+      "value": "150 000 kr"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Gå videre"
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene.",
+      "value": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene."
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene.",
+      "value": "Usikker, bedriften ønsker en dialog."
+    },
+    {
+      "step": 2,
+      "what": "chose",
+      "target": "Ja, bedriften er kvalifisert, omfattes ikke av eksklusjonskriteriene.",
+      "value": "Nei, bedriften er ikke kvalifisert, omfattes av eksklusjonskriteriene."
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,30 @@
+### frame https://pub.dialogapi.no/s/MjI0MTY6YjI3MGY5OTktNzk4My00YWUwLWEwZDktNTI2ZGE1YmE0ZGYz
+- img "Røde Kors"
+- main:
+  - heading "Påmelding til Førstehjelpsinfo" [level=1]
+  - text: Førstehjelpsinfo sendes ut 5–6 ganger i året med aktuelle førstehjelpstips, nyttig informasjon og invitasjoner til gratis kurs. Målet er å gjøre deg bedre forberedt på å gi førstehjelp. Oppgir du postnummer, kan du også få invitasjon til Røde Kors-kurs i nærheten. Etter registrering får du en e-post som må bekreftes. Sjekk søppelpost/spam hvis du ikke finner den. E-postadresse *
+  - textbox "E-postadresse *"
+  - text: Fornavn *
+  - textbox "Fornavn *"
+  - text: Etternavn *
+  - textbox "Etternavn *"
+  - text: Postnummer
+  - textbox "Postnummer"
+  - link "Les vår personvernerklæring":
+    - /url: https://www.rodekors.no/om/personvern/
+  - checkbox "Ja, jeg ønsker å motta informasjon på e-post"
+  - text: Ja, jeg ønsker å motta informasjon på e-post
+  - button "Registrer"
+### frame https://www.recaptcha.net/recaptcha/api2/anchor
+- text: beskyttet av
+- strong: reCAPTCHA
+### frame nullblank
+
+### frame nullblank
+
+### frame https://www.recaptcha.net/recaptcha/api2/bframe
+- button "Få en ny utfordring"
+- button "Få en lydutfordring"
+- button "Få en bildeutfordring"
+- button "Hjelp"
+- button "Bekreft"

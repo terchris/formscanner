@@ -1,0 +1,75 @@
+### frame https://rodekors.service-now.com/ffa
+- banner:
+  - img "Røde Kors logo"
+- main:
+  - heading "Røde Kors" [level=1]
+  - paragraph: Merk at felter merket med stjerne (*) må fylles ut.
+  - paragraph
+  - region "Item Details"
+  - paragraph:
+    - paragraph:
+      - img "Logo for Ferie for alle"
+    - heading "Kriterier som må være oppfylt for å søke på Ferie for alle" [level=1]
+  - group "I hvilken rolle sender du inn søknad til Ferie for alle?":
+    - button "Required":
+      - img "Required": 
+    - text: I hvilken rolle sender du inn søknad til Ferie for alle?
+  - group "Required -I hvilken rolle sender du inn søknad til Ferie for alle?":
+    - radiogroup:
+      - radio "Ansatt i det lokale hjelpeapparat"
+      - radio "Frivillig i organisasjon/lag"
+      - radio "Ansatt i organisasjon/lag"
+      - radio "Som privatperson"
+  - group "Har familien minst ett barn mellom 6 og 13 år?":
+    - button "Required":
+      - img "Required": 
+    - text: Har familien minst ett barn mellom 6 og 13 år?
+  - group "Required -Har familien minst ett barn mellom 6 og 13 år?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "Har familien hatt økonomiske utfordringer i 3 år eller mer?":
+    - button "Required":
+      - img "Required": 
+    - text: Har familien hatt økonomiske utfordringer i 3 år eller mer?
+  - group "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?":
+    - button "Required":
+      - img "Required": 
+    - text: Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?
+  - group "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - group "Skal familien delta på andre tilsvarende aktiviteter?":
+    - button "Required":
+      - img "Required": 
+    - text: Skal familien delta på andre tilsvarende aktiviteter?
+  - group "Required -Skal familien delta på andre tilsvarende aktiviteter?":
+    - radiogroup:
+      - radio "Ja"
+      - radio "Nei"
+  - table:
+    - rowgroup:
+      - row "Neste":
+        - cell:
+          - paragraph
+        - cell
+        - cell "Neste":
+          - button "Neste"
+        - cell
+      - row:
+        - cell:
+          - paragraph
+  - paragraph: Side 1 av 4
+- contentinfo:
+  - img "Røde Kors logo"
+- status
+- status
+- status
+- status
+- status
+- status

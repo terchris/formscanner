@@ -1,0 +1,119 @@
+### frame https://www.mittrodekors.no/kontaktoss/
+- banner:
+  - link "Gå til hovedinnholdet":
+    - /url: "#mainContent"
+  - link:
+    - /url: ~/
+  - link "Red Cross logo Mitt Røde Kors":
+    - /url: ~/
+    - img "Red Cross logo"
+    - text: Mitt
+    - strong: Røde Kors
+  - navigation "Main Navigation":
+    - list:
+      - listitem:
+        - link "Logg på":
+          - /url: /Account/Login/ExternalLogin?returnUrl=%2Fkontaktoss%2F&provider=https%3A%2F%2Fokta.redcross.no%2F
+          - text: Logg inn
+- main:
+  - heading "Frivillig, Medlems- og Giverservice" [level=1]
+  - paragraph: Her finner du ofte stilte spørsmål. Dersom du ikke finner svar på det du lurer på under, kan du benytte deg av kontaktskjema eller ringe oss. Vi hjelper deg gjerne!
+  - heading "Hva kan vi hjelpe deg med?" [level=2]
+  - separator
+  - button:
+    - img
+  - textbox "Søk her.."
+  - link "Se Ofte stilte spørsmål":
+    - /url: /kontaktoss/oftestiltesporsmal
+    - text: Se Ofte stilte spørsmål
+    - img
+  - heading "Frivillig" [level=3]
+  - heading "1. Førstegangspålogging for frivillige" [level=4]:
+    - button "1. Førstegangspålogging for frivillige"
+  - heading "2. Glemt passord/brukernavn eller låst konto" [level=4]:
+    - button "2. Glemt passord/brukernavn eller låst konto"
+  - heading "3. Bli frivillig i Røde Kors" [level=4]:
+    - button "3. Bli frivillig i Røde Kors"
+  - heading "Medlem og giver" [level=3]
+  - heading "1. Hvordan betale min medlemskontingent" [level=4]:
+    - button "1. Hvordan betale min medlemskontingent"
+  - heading "2. Hvordan endre min adresse" [level=4]:
+    - button "2. Hvordan endre min adresse"
+  - heading "3. Skattefradrag for gaver og årsoppgave" [level=4]:
+    - button "3. Skattefradrag for gaver og årsoppgave"
+  - heading "Fikk du ikke svar på det du lurte på?" [level=2]
+  - separator
+  - paragraph: Send inn skjema eller ring oss.
+  - paragraph: Unngå personsensitive opplysninger.
+  - heading "Frivilligservice" [level=3]
+  - list:
+    - listitem:
+      - img
+      - paragraph: "Telefon:"
+      - paragraph: (+47) 22 05 40 00 (tastevalg 3)
+    - listitem:
+      - img
+      - paragraph: "Åpningstider:"
+      - paragraph: kl. 12:00 - 15:00 (mandag til fredag)
+      - paragraph: kl. 17:00 - 20:00 (mandag, tirsdag og torsdag)
+    - heading "Medlem og Giverservice" [level=3]
+    - list:
+      - listitem:
+        - img
+        - paragraph: "Telefon:"
+        - paragraph: (+47) 22 05 40 00 (tastevalg 2)
+      - listitem:
+        - img
+        - paragraph: "Åpningstider:"
+        - paragraph: kl. 10:00 - 14:00 (mandag til fredag)
+    - paragraph: Vi holder stengt på røde dager
+  - group "Personlig informasjon":
+    - text: Fornavn
+    - textbox "Fornavn"
+    - text: Etternavn
+    - textbox "Etternavn"
+  - group:
+    - text: Telefonnummer
+    - textbox "Telefonnummer":
+      - /placeholder: Angi et telefonnummer
+    - text: E-post
+    - textbox "E-post"
+  - group "Saksinformasjon":
+    - text: Sakstittel
+    - textbox "Sakstittel"
+    - text: Hva gjelder henvendelsen din?
+    - combobox "Hva gjelder henvendelsen din?":
+      - option "Velg" [selected]
+      - option "Medlemskap og giveravtale"
+      - option "Donasjoner, betaling og skattefradrag"
+      - option "Digitale tjenester for frivillige"
+      - option "Andre spørsmål for deg som frivillig"
+      - option "Innspill og behov til frivilligtjenester"
+    - text: Beskrivelse
+    - textbox "Beskrivelse"
+  - group
+  - text: Legg ved en fil Du kan laste opp maksimalt 1 fil, opptil 90MB.
+  - button " Last opp"
+  - button "Send"
+- contentinfo:
+  - list:
+    - listitem:
+      - link "Personvern":
+        - /url: https://www.rodekors.no/om/personvern/
+    - listitem:
+      - link "Informasjonskapsler":
+        - /url: /informasjonskapsler
+    - listitem
+  - list:
+    - listitem: "Frivilligservice:"
+    - listitem:
+      - link "Kontakt oss | Mitt Røde Kors":
+        - /url: /kontaktoss/
+- alert:
+  - heading "Kan vi lagre informasjonskapsler?" [level=3]
+  - paragraph: Vi bruker informasjonskapsler for å sikre at nettsidene våre fungerer og for å forstå hvordan nettsidene brukes.
+  - paragraph:
+    - link "Les mer om vår bruk av informasjonskapsler":
+      - /url: /informasjonskapsler
+  - button "Endre innstillinger"
+  - button "Godta alle"

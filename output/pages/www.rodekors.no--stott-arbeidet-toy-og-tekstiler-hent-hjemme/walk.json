@@ -1,0 +1,41 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "unsure",
+    "detail": "fields shown, but no way on was found in the form's area",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "react-select-:R6d6:-input",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": null,
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [],
+  "notes": []
+}

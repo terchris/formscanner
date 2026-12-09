@@ -1,0 +1,339 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Send\", a final submit",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "1. Fornamn Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "2. Etternamn Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "3. Fødselsdato (dd.mm.åååå) Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "4. Stad Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "5. Telefonnummer Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "6. E-postadresse Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "ra887cc077ef84717be5130c71e4cafce",
+        "required": false,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          },
+          {
+            "value": "Nei, men har erfaring frå andre aktivitetar eller leirar for familiar eller barn (som frivillig eller tilsett)",
+            "label": "Nei, men har erfaring frå andre aktivitetar eller leirar for familiar eller barn (som frivillig eller tilsett)"
+          },
+          {
+            "value": "",
+            "label": "Annet svar"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "7. Har du vore frivillig på Røde Kors Ferie for alle før? Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 1000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Annet svar",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r9123698ba80c418cb953621b03a4c45f",
+        "required": false,
+        "choices": [
+          {
+            "value": "Leir 1 i sommarferien 29. juni-3. juli (veke 27)",
+            "label": "Leir 1 i sommarferien 29. juni-3. juli (veke 27)"
+          },
+          {
+            "value": "Leir 2 i sommarferien 6.-10. juli (veke 28)",
+            "label": "Leir 2 i sommarferien 6.-10. juli (veke 28)"
+          },
+          {
+            "value": "Leir 3 i sommarferien 13.-17. juli (veke 29)",
+            "label": "Leir 3 i sommarferien 13.-17. juli (veke 29)"
+          },
+          {
+            "value": "Usikker (vi tek kontakt med deg) ",
+            "label": "Usikker (vi tek kontakt med deg)"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "8. På kva leir kan du stille som frivillig i 2026? Vel alle leirar som er mogleg for deg. Kvart leiropphald er på 5 dagar. Svaret ditt er ikkje bindande. Normalt bidreg frivillige ei eller to av vekene, og vel sjølv kva veke som passar. Du vert kontakta seinare for å avgjere endeleg. Flervalg.",
+        "type": "checkboxes",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "9. VALFRITT: Fyll gjerne inn dersom du har spesielle behov eller preferansar vi bør vite om. Informasjonen vil bli brukt til å planleggje aktiviteten, og for å kontakte deg om praktiske detaljar. Døme på informasjon kan vere: om du ikkje kan delta heile leirveka om du ikkje treng overnatting om du vil dele rom med ein annan frivillig om du har funksjonsnedsetting om du berre kan stille på kveldstid Flerlinjet tekst.",
+        "type": "textarea",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r9f550e660d1e40da9de6b18339b36b71",
+        "required": false,
+        "choices": [
+          {
+            "value": "Ja, eg blir med fellestransporten til leirstaden",
+            "label": "Ja, eg blir med fellestransporten til leirstaden"
+          },
+          {
+            "value": "Nei, eg ordnar reisa sjølv",
+            "label": "Nei, eg ordnar reisa sjølv"
+          },
+          {
+            "value": "Eg veit ikkje enno (vi tek kontakt med deg) ",
+            "label": "Eg veit ikkje enno (vi tek kontakt med deg)"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "10. Reise til leiren for frivillige på søndag før leiren For dei som treng det organisera vi felles transport for frivillige frå Førde til leirstaden på søndagen. På måndag er det mogleg å sitte på med bussen med deltakarar frå Førde til leirstaden. Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "11. VALFRITT: Har du særlege matomsyn eller allergiar vi må kjenne til? På leiren blir det servert frukost, lunsj, middag, kvelds m.m. Vi treng difor å vite om du har intoleransar eller allergiar vi må ta omsyn til. Flerlinjet tekst.",
+        "type": "textarea",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "12. VALFRITT: Kan du fleire språk? På leirane har vi deltakarar frå ulike land. Alle skal i all hovudsak kunne norsk, men av erfaring treng nokre hjelp. Vi ynskjer av den grunn å få beskjed om nokon av våre frivillige kan fleire språk. Kva språk kan du hjelpe til med? Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "13. VALFRITT: Er det anna du vil gje beskjed om? Her kan du skrive inn om noko er viktig for deg i samband med opphaldet ditt på ferieleiren. Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "7. Har du vore frivillig på Røde Kors Ferie for alle før? Enkeltvalg.",
+      "value": "Ja"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "7. Har du vore frivillig på Røde Kors Ferie for alle før? Enkeltvalg.",
+      "value": "Nei"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "7. Har du vore frivillig på Røde Kors Ferie for alle før? Enkeltvalg.",
+      "value": "Nei, men har erfaring frå andre aktivitetar eller leirar for familiar eller barn (som frivillig eller tilsett)"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "7. Har du vore frivillig på Røde Kors Ferie for alle før? Enkeltvalg.",
+      "value": "Annet svar"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "10. Reise til leiren for frivillige på søndag før leiren For dei som treng det organisera vi felles transport for frivillige frå Førde til leirstaden på søndagen. På måndag er det mogleg å sitte på med bussen med deltakarar frå Førde til leirstaden. Enkeltvalg.",
+      "value": "Ja, eg blir med fellestransporten til leirstaden"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "10. Reise til leiren for frivillige på søndag før leiren For dei som treng det organisera vi felles transport for frivillige frå Førde til leirstaden på søndagen. På måndag er det mogleg å sitte på med bussen med deltakarar frå Førde til leirstaden. Enkeltvalg.",
+      "value": "Nei, eg ordnar reisa sjølv"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "10. Reise til leiren for frivillige på søndag før leiren For dei som treng det organisera vi felles transport for frivillige frå Førde til leirstaden på søndagen. På måndag er det mogleg å sitte på med bussen med deltakarar frå Førde til leirstaden. Enkeltvalg.",
+      "value": "Eg veit ikkje enno (vi tek kontakt med deg)"
+    }
+  ],
+  "notes": []
+}

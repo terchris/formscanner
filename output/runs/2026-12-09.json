@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "01",
+    "url": "https://www.mittrodekors.no/innmelding/",
+    "status": 200,
+    "redirects": [
+      "https://www.mittrodekors.no/innmelding/"
+    ],
+    "raw": {
+      "fields": 16,
+      "hidden": 9
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.mittrodekors.no/innmelding/",
+    "frames": [
+      {
+        "fields": 19,
+        "hidden": 9,
+        "password": false,
+        "forms": 1,
+        "title": "Innmelding | Mitt Røde Kors",
+        "url": "https://www.mittrodekors.no/innmelding/",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 19,
+      "hidden": 9
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "02",
+    "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+    "status": 200,
+    "redirects": [
+      "https://forms.office.com/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+      "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": "prefetchFormUrl\":\"https://forms.cloud.microsoft/formapi/api/<tenant>/users/<user>/light/runtimeForms(\\u0027nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u\\u0027)?$expand=questions($expand=choices)\"",
+      "typeformFields": false
+    },
+    "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+    "frames": [
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Meld din interesse som frivillig i Ferie for alle",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81oScOlsj5apJqqYcJLswffdUNVc3M1hZR1k2OTNNWEpWM0daT1pNWkJVQi4u",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "03",
+    "url": "https://forms.cloud.microsoft/e/fUNXpe782H",
+    "status": 200,
+    "redirects": [
+      "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81rwmD2VoX6ZJuITtOtiE6vtUMUFIVTg4NjNaUUEzS01RM05FMkxTMkpCWSQlQCN0PWcu&route=shorturl"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81rwmD2VoX6ZJuITtOtiE6vtUMUFIVTg4NjNaUUEzS01RM05FMkxTMkpCWSQlQCN0PWcu&route=shorturl",
+    "frames": [
+      {
+        "fields": 22,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Meld interesse som frivillig på Ferie for alle 2026",
+        "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81rwmD2VoX6ZJuITtOtiE6vtUMUFIVTg4NjNaUUEzS01RM05FMkxTMkpCWSQlQCN0PWcu&route=shorturl",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 22,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "04",
+    "url": "https://www.rodekors.no/link/e2e5477f528248b18ee57d1745609fc6.aspx",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/link/e2e5477f528248b18ee57d1745609fc6.aspx",
+      "https://www.rodekors.no/lokalforeninger/hordaland/om/aktiviteter/sosial-resept/frivillig-sosial-resept/"
+    ],
+    "raw": {
+      "fields": 9,
+      "hidden": 11
+    },
+    "markers": {
+      "episerverField": true,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/lokalforeninger/hordaland/om/aktiviteter/sosial-resept/frivillig-sosial-resept/",
+    "frames": [
+      {
+        "fields": 13,
+        "hidden": 11,
+        "password": false,
+        "forms": 3,
+        "title": "Takk for at du vil engasjere deg! - Røde Kors",
+        "url": "https://www.rodekors.no/lokalforeninger/hordaland/om/aktiviteter/sosial-resept/frivillig-sosial-resept/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 13,
+      "hidden": 11
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "05",
+    "url": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+    "status": 200,
+    "redirects": [
+      "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00"
+    ],
+    "raw": {
+      "fields": 40,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+    "frames": [
+      {
+        "fields": 94,
+        "hidden": 0,
+        "password": false,
+        "forms": 1,
+        "title": "Røde Kors - Ferie for alle | Røde Kors",
+        "url": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 94,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "06",
+    "url": "https://www.mittrodekors.no/kontaktoss/",
+    "status": 200,
+    "redirects": [
+      "https://www.mittrodekors.no/kontaktoss/"
+    ],
+    "raw": {
+      "fields": 15,
+      "hidden": 22
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.mittrodekors.no/kontaktoss/",
+    "frames": [
+      {
+        "fields": 15,
+        "hidden": 22,
+        "password": false,
+        "forms": 1,
+        "title": "Kontakt oss | Mitt Røde Kors",
+        "url": "https://www.mittrodekors.no/kontaktoss/",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 15,
+      "hidden": 22
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "07",
+    "url": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/"
+    ],
+    "raw": {
+      "fields": 14,
+      "hidden": 11
+    },
+    "markers": {
+      "episerverField": true,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+    "frames": [
+      {
+        "fields": 18,
+        "hidden": 11,
+        "password": false,
+        "forms": 3,
+        "title": "Arv og testamentariske gaver til Røde Kors - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Advokatens tips til testamentsoppsett - YouTube",
+        "url": "https://www.youtube.com/embed/WnKAtZnaNP4?rel=0&showinfo=0&color=white",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 18,
+      "hidden": 11
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "08",
+    "url": "https://nor.reach.icrc.org/contact-form/?lang=nb",
+    "status": 200,
+    "redirects": [
+      "https://nor.reach.icrc.org/contact-form/?lang=nb"
+    ],
+    "raw": {
+      "fields": 43,
+      "hidden": 13
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://nor.reach.icrc.org/contact-form/?lang=nb",
+    "frames": [
+      {
+        "fields": 41,
+        "hidden": 14,
+        "password": false,
+        "forms": 1,
+        "title": "Contact Form",
+        "url": "https://nor.reach.icrc.org/contact-form/?lang=nb",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 41,
+      "hidden": 14
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "09",
+    "url": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+    "frames": [
+      {
+        "fields": 9,
+        "hidden": 5,
+        "password": false,
+        "forms": 2,
+        "title": "Bli fast giver i Røde Kors - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/rode-kors-giver/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 9,
+      "hidden": 5
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "10",
+    "url": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+    "frames": [
+      {
+        "fields": 9,
+        "hidden": 5,
+        "password": false,
+        "forms": 2,
+        "title": "Hjelp menneskene i Sudan - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 9,
+      "hidden": 5
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "11",
+    "url": "https://www.rodekors.no/bli-medlem/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/bli-medlem/"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/bli-medlem/",
+    "frames": [
+      {
+        "fields": 9,
+        "hidden": 5,
+        "password": false,
+        "forms": 2,
+        "title": "Bli medlem i din lokalforening - Røde Kors",
+        "url": "https://www.rodekors.no/bli-medlem/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 9,
+      "hidden": 5
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "12",
+    "url": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/bli-medlem/medlem-giro/"
+    ],
+    "raw": {
+      "fields": 63,
+      "hidden": 9
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+    "frames": [
+      {
+        "fields": 67,
+        "hidden": 9,
+        "password": false,
+        "forms": 3,
+        "title": "Bli medlem - giro - Røde Kors",
+        "url": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 67,
+      "hidden": 9
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "13",
+    "url": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/for-bedrifter/"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/",
+    "frames": [
+      {
+        "fields": 28,
+        "hidden": 5,
+        "password": false,
+        "forms": 4,
+        "title": "Bedrift - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 28,
+      "hidden": 5
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "14",
+    "url": "https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/",
+    "frames": [
+      {
+        "fields": 9,
+        "hidden": 5,
+        "password": false,
+        "forms": 2,
+        "title": "Ingen barn skal grue seg til ferien - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 9,
+      "hidden": 5
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "15",
+    "url": "https://www.rodekors.no/stott-arbeidet/meld-deg-pa-nyhetsbrev/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/meld-deg-pa-nyhetsbrev/"
+    ],
+    "raw": {
+      "fields": 10,
+      "hidden": 12
+    },
+    "markers": {
+      "episerverField": true,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/meld-deg-pa-nyhetsbrev/",
+    "frames": [
+      {
+        "fields": 14,
+        "hidden": 12,
+        "password": false,
+        "forms": 3,
+        "title": "Takk for at du vil engasjere deg! - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/meld-deg-pa-nyhetsbrev/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 14,
+      "hidden": 12
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "16",
+    "url": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/pamelding-nyhetsbrev/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/for-bedrifter/pamelding-nyhetsbrev/"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/pamelding-nyhetsbrev/",
+    "frames": [
+      {
+        "fields": 9,
+        "hidden": 5,
+        "password": false,
+        "forms": 2,
+        "title": "Påmelding nyhetsbrev - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/pamelding-nyhetsbrev/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 9,
+      "hidden": 5
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "17",
+    "url": "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0",
+    "status": 200,
+    "redirects": [
+      "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false,
+      "hubspot": {
+        "portalId": "139679522",
+        "formId": "26e90439-54d1-4356-a067-f8f2a69cc016"
+      }
+    },
+    "finalUrl": "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0",
+    "frames": [
+      {
+        "fields": 5,
+        "hidden": 1,
+        "password": false,
+        "forms": 1,
+        "title": "påmelding nyhetsbrev",
+        "url": "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "about:blank",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "about:blank",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 5,
+      "hidden": 1
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "18",
+    "url": "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/",
+    "frames": [
+      {
+        "fields": 9,
+        "hidden": 5,
+        "password": false,
+        "forms": 2,
+        "title": "Vi henter gjerne klærne du ikke bruker - Røde Kors",
+        "url": "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Lever tøy hjemmefra - YouTube",
+        "url": "https://www.youtube.com/embed/c2c_V4qUheI?rel=0&showinfo=0&color=white",
+        "captcha": false
+      },
+      {
+        "fields": 1,
+        "hidden": 1,
+        "password": false,
+        "forms": 1,
+        "title": "Tøyinnsamling - Røde Kors",
+        "url": "https://tekstil.rodekors.no/",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 10,
+      "hidden": 6
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "19",
+    "url": "https://pub.dialogapi.no/s/MjI0MTY6YjI3MGY5OTktNzk4My00YWUwLWEwZDktNTI2ZGE1YmE0ZGYz",
+    "status": 200,
+    "redirects": [
+      "https://pub.dialogapi.no/s/MjI0MTY6YjI3MGY5OTktNzk4My00YWUwLWEwZDktNTI2ZGE1YmE0ZGYz"
+    ],
+    "raw": {
+      "fields": 6,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://pub.dialogapi.no/s/MjI0MTY6YjI3MGY5OTktNzk4My00YWUwLWEwZDktNTI2ZGE1YmE0ZGYz",
+    "frames": [
+      {
+        "fields": 7,
+        "hidden": 0,
+        "password": false,
+        "forms": 1,
+        "title": "Påmelding til Førstehjelpsinfo",
+        "url": "https://pub.dialogapi.no/s/MjI0MTY6YjI3MGY5OTktNzk4My00YWUwLWEwZDktNTI2ZGE1YmE0ZGYz",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 1,
+        "password": false,
+        "forms": 0,
+        "title": "reCAPTCHA",
+        "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeN-t0UAAAAABXJAtv1F43wRRvypjTZamW0AfEJ&co=aHR0cHM6Ly9wdWIuZGlhbG9nYXBpLm5vOjQ0Mw..&hl=no&v=iIMlVqyIGPIh…",
+        "captcha": true
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "about:blank",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "about:blank",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 1,
+        "password": false,
+        "forms": 0,
+        "title": "reCAPTCHA",
+        "url": "https://www.recaptcha.net/recaptcha/api2/bframe?hl=no&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LeN-t0UAAAAABXJAtv1F43wRRvypjTZamW0AfEJ&bft=0dAFcWeA5zOxHtbKG0B2UbyEhknQosMW…",
+        "captcha": true
+      }
+    ],
+    "rendered": {
+      "fields": 7,
+      "hidden": 2
+    },
+    "login": false,
+    "captcha": true
+  },
+  {
+    "id": "20",
+    "url": "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no",
+    "status": 200,
+    "redirects": [
+      "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": true
+    },
+    "finalUrl": "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no",
+    "frames": [
+      {
+        "fields": 2,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Nyhetsbrev | Ja takk, jeg mottar gjerne nyhetsbrev om undervisn…",
+        "url": "https://folkerett.typeform.com/nyhetsbrev?typeform-source=www.rodekors.no",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 2,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "21",
+    "url": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU3Iw7GH4mgYs_iUl5znQ_aem_tzQ0_QwTX9tqwn6zMwWf2A",
+    "status": 200,
+    "redirects": [
+      "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU3Iw7GH4mgYs_iUl5znQ_aem_tzQ0_QwTX9tqwn6zMwWf2A"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU3Iw7GH4mgYs_iUl5znQ_aem_tzQ0_QwTX9tqwn6zMwWf2A",
+    "frames": [
+      {
+        "fields": 7,
+        "hidden": 0,
+        "password": false,
+        "forms": 1,
+        "title": "Påmelding til Ukeposten fra Hordaland Røde Kors",
+        "url": "https://pub.dialogapi.no/s/MjQ0MjY6YzRhYjRiZjMtZjA0Zi00NzMzLWE2YTMtYmRhZmM0YTBkMzI5?fbclid=IwY2xjawFffr5leHRuA2FlbQIxMAABHb_LdaNHo0cQnKts-HbIsgKFRXLGOFJfTDrDllU…",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "hCaptcha",
+        "url": "https://newassets.hcaptcha.com/captcha/v1/e4e369b5a6d1230bba1f4309b71f51a2d1074c57/static/hcaptcha.html#frame=challenge&id=0u7tnq299m5&host=pub.dialogapi.no&sen…",
+        "captcha": true
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "hCaptcha",
+        "url": "https://newassets.hcaptcha.com/captcha/v1/e4e369b5a6d1230bba1f4309b71f51a2d1074c57/static/hcaptcha.html#frame=checkbox-invisible&id=0u7tnq299m5&host=pub.dialoga…",
+        "captcha": true
+      }
+    ],
+    "rendered": {
+      "fields": 7,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": true
+  },
+  {
+    "id": "22",
+    "url": "https://pub.dialogapi.no/s/OTk3MTpiYTg5Y2ZiZS0yNGY3LTQ5NzktYTI3ZS0zNmYxMDY5ZWI1ZTU",
+    "status": 200,
+    "redirects": [
+      "https://pub.dialogapi.no/s/OTk3MTpiYTg5Y2ZiZS0yNGY3LTQ5NzktYTI3ZS0zNmYxMDY5ZWI1ZTU"
+    ],
+    "raw": {
+      "fields": 4,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://pub.dialogapi.no/s/OTk3MTpiYTg5Y2ZiZS0yNGY3LTQ5NzktYTI3ZS0zNmYxMDY5ZWI1ZTU",
+    "frames": [
+      {
+        "fields": 5,
+        "hidden": 0,
+        "password": false,
+        "forms": 1,
+        "title": "Velkommen til Status!",
+        "url": "https://pub.dialogapi.no/s/OTk3MTpiYTg5Y2ZiZS0yNGY3LTQ5NzktYTI3ZS0zNmYxMDY5ZWI1ZTU",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 1,
+        "password": false,
+        "forms": 0,
+        "title": "reCAPTCHA",
+        "url": "https://www.recaptcha.net/recaptcha/api2/anchor?ar=1&k=6LeN-t0UAAAAABXJAtv1F43wRRvypjTZamW0AfEJ&co=aHR0cHM6Ly9wdWIuZGlhbG9nYXBpLm5vOjQ0Mw..&hl=no&v=iIMlVqyIGPIh…",
+        "captcha": true
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "about:blank",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "about:blank",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 1,
+        "password": false,
+        "forms": 0,
+        "title": "reCAPTCHA",
+        "url": "https://www.recaptcha.net/recaptcha/api2/bframe?hl=no&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LeN-t0UAAAAABXJAtv1F43wRRvypjTZamW0AfEJ&bft=0dAFcWeA4A1N1eFxBBVcd-bOghjgHtnV…",
+        "captcha": true
+      }
+    ],
+    "rendered": {
+      "fields": 5,
+      "hidden": 2
+    },
+    "login": false,
+    "captcha": true
+  },
+  {
+    "id": "23",
+    "url": "https://rodekors.webinargeek.com/forstehjelpskurs",
+    "status": 200,
+    "redirects": [
+      "https://rodekors.webinargeek.com/forstehjelpskurs"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+    "frames": [
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Digitalt førstehjelpskurs - 1 time",
+        "url": "https://rodekors.webinargeek.com/forstehjelpskurs",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "24",
+    "url": "https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time",
+    "status": 200,
+    "redirects": [
+      "https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time",
+    "frames": [
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Psykososialt førstehjelpskurs - 1 time",
+        "url": "https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "25",
+    "url": "https://rodekors.webinargeek.com/psykososial-egenberedskap",
+    "status": 200,
+    "redirects": [
+      "https://rodekors.webinargeek.com/psykososial-egenberedskap"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://rodekors.webinargeek.com/psykososial-egenberedskap",
+    "frames": [
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Psykososial egenberedskap",
+        "url": "https://rodekors.webinargeek.com/psykososial-egenberedskap",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "26",
+    "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+    "status": 200,
+    "redirects": [
+      "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+    "frames": [
+      {
+        "fields": 2,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Påmelding til ASOR på Merket 09. - 13.09.2026",
+        "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=nvRN0_SP1ka3jTzvMmG81tc1WEA91YhMo0F4d00VlgVUN0pMT0dWMkwyOE8zODc1SFpVVTc4Sk1DOS4u",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 2,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "27",
+    "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
+    "status": 200,
+    "redirects": [
+      "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
+    "frames": [
+      {
+        "fields": 21,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Påmelding til kurs - Agder Røde Kors",
+        "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBURFBIVDVMQjNFTzhBQlJURFdFV09PSEFZWCQlQCN0PWcu&route=shorturl",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 21,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "28",
+    "url": "https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+    "status": 200,
+    "redirects": [
+      "https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl"
+    ],
+    "raw": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+    "frames": [
+      {
+        "fields": 37,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Påmelding til kurs - Akershus Røde Kors",
+        "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 37,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "29",
+    "url": "https://rodekors.service-now.com/varsle",
+    "status": 200,
+    "redirects": [
+      "https://rodekors.service-now.com/varsle"
+    ],
+    "raw": {
+      "fields": 40,
+      "hidden": 0
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://rodekors.service-now.com/varsle",
+    "frames": [
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "Varsling - Varsling",
+        "url": "https://rodekors.service-now.com/varsle",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 0,
+      "hidden": 0
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "30",
+    "url": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/gi-blod/bli-blodgiver/"
+    ],
+    "raw": {
+      "fields": 30,
+      "hidden": 5
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+    "frames": [
+      {
+        "fields": 34,
+        "hidden": 5,
+        "password": false,
+        "forms": 3,
+        "title": "Bli blodgiver - Røde Kors",
+        "url": "https://www.rodekors.no/gi-blod/bli-blodgiver/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 34,
+      "hidden": 5
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "31",
+    "url": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
+    "status": 200,
+    "redirects": [
+      "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet"
+    ],
+    "raw": {
+      "fields": 5,
+      "hidden": 2
+    },
+    "markers": {
+      "episerverField": false,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
+    "frames": [
+      {
+        "fields": 0,
+        "hidden": 2,
+        "password": false,
+        "forms": 1,
+        "title": "Blodomløpet 2027",
+        "url": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 0,
+      "hidden": 2
+    },
+    "login": false,
+    "captcha": false
+  },
+  {
+    "id": "32",
+    "url": "https://www.rodekors.no/sentrene/",
+    "status": 200,
+    "redirects": [
+      "https://www.rodekors.no/sentrene/"
+    ],
+    "raw": {
+      "fields": 11,
+      "hidden": 10
+    },
+    "markers": {
+      "episerverField": true,
+      "msPrefetch": null,
+      "typeformFields": false
+    },
+    "finalUrl": "https://www.rodekors.no/sentrene/",
+    "frames": [
+      {
+        "fields": 15,
+        "hidden": 10,
+        "password": false,
+        "forms": 2,
+        "title": "Velkommen til Røde Kors Sentrene AS - Røde Kors",
+        "url": "https://www.rodekors.no/sentrene/",
+        "captcha": false
+      },
+      {
+        "fields": 0,
+        "hidden": 0,
+        "password": false,
+        "forms": 0,
+        "title": "",
+        "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+        "captcha": false
+      }
+    ],
+    "rendered": {
+      "fields": 15,
+      "hidden": 10
+    },
+    "login": false,
+    "captcha": false
+  }
+]

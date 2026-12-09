@@ -1,0 +1,112 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Betal med\nvipps\", a final submit",
+    "step": 3
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 3,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": null,
+        "label": "Bli medlem her. Hvem skal meldes inn?",
+        "type": "radio",
+        "required": true,
+        "step": 1,
+        "choices": [
+          {
+            "value": null,
+            "label": "Meg selv"
+          },
+          {
+            "value": null,
+            "label": "Familie eller andre"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "condition": null,
+        "seenBy": [
+          "walk"
+        ],
+        "disagreements": []
+      },
+      {
+        "name": "",
+        "formId": null,
+        "label": "Velg medlemskap",
+        "type": "radio",
+        "required": true,
+        "step": 2,
+        "choices": [
+          {
+            "value": null,
+            "label": "Voksen 300 kr"
+          },
+          {
+            "value": null,
+            "label": "Ung (13-30 år) 100 kr"
+          },
+          {
+            "value": null,
+            "label": "Andre"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "condition": null,
+        "seenBy": [
+          "walk"
+        ],
+        "disagreements": []
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "opened",
+      "target": "/^Meg selv$/i"
+    },
+    {
+      "step": 2,
+      "what": "opened",
+      "target": "/^Voksen\\s*300 kr$/i"
+    },
+    {
+      "step": 1,
+      "what": "opened",
+      "target": "[Meg selv → Ung100 kr] /^Meg selv$/i"
+    },
+    {
+      "step": 2,
+      "what": "opened",
+      "target": "[Meg selv → Ung100 kr] /^Ung\\b.*100 kr$/i"
+    }
+  ],
+  "notes": [
+    "branch Meg selv → Ung100 kr: stopped at step 3 (final-submit): the step's way on is \"Betal med\nvipps\", a final submit"
+  ]
+}

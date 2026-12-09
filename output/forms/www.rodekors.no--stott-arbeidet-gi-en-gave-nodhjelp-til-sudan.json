@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--stott-arbeidet-gi-en-gave-nodhjelp-til-sudan",
+  "formUrl": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+  "rows": [
+    12
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/"
+  ],
+  "platform": "rodekors-script",
+  "platformFormId": null,
+  "title": "Hjelp menneskene i Sudan - Røde Kors",
+  "read": {
+    "at": "2026-12-09T14:32:27.127Z",
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "a request that looks like a submission was stopped: POST https://fundy.cloud/core/api/v1/payment/process",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "engangsbelop",
+      "formId": "frequency",
+      "required": true,
+      "choices": [
+        {
+          "value": "single",
+          "label": "Engangsbeløp"
+        },
+        {
+          "value": "recurring",
+          "label": "Hver måned"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Engangsbeløp",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "velg_onsket_belop",
+      "formId": "_amount_single",
+      "required": false,
+      "choices": [
+        {
+          "value": "200",
+          "label": "200 kr"
+        },
+        {
+          "value": "300",
+          "label": "300 kr"
+        },
+        {
+          "value": "500",
+          "label": "500 kr"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Velg ønsket beløp",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "valgfritt_belop",
+      "formId": "_amount_custom",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[0-9]*",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Valgfritt beløp",
+      "type": "amount",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "velg_onsket_belop_2",
+      "formId": "_amount_recurring",
+      "required": false,
+      "choices": [
+        {
+          "value": "200",
+          "label": "200 kr"
+        },
+        {
+          "value": "300",
+          "label": "300 kr"
+        },
+        {
+          "value": "500",
+          "label": "500 kr"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Engangsbeløp = Hver måned",
+        "dependsOn": null,
+        "values": [
+          "Hver måned"
+        ]
+      },
+      "disagreements": [],
+      "label": "Velg ønsket beløp",
+      "type": "radio",
+      "seenBy": [
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "fid",
+      "value": "85873",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "amount",
+      "value": "300",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "_interval_default_recurring",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "interval",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "consent",
+      "value": "true",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "session_id",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "payment_method",
+      "value": "rode_kors:vipps-wallet",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "page_url",
+      "value": "https://www.rodekors.no/stott-arbeidet/gi-en-gave/nodhjelp-til-sudan/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "query_parameters",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

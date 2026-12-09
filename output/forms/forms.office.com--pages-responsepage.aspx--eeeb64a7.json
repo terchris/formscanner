@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "key": "forms.office.com--pages-responsepage.aspx--eeeb64a7",
+  "formUrl": "https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+  "rows": [
+    33
+  ],
+  "linkedFrom": [],
+  "platform": "msforms",
+  "platformFormId": "nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu",
+  "title": "Påmelding til kurs - Akershus Røde Kors",
+  "read": {
+    "at": "2026-12-09T14:48:02.781Z",
+    "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "definition",
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "unsure",
+        "detail": "fields shown, but no way on was found in the form's area",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "brage_storkersen",
+      "formId": "r633861cef0c24b599e78fb34fee66c9a",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Brage Størkersen",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "felt_47819708",
+      "formId": "rf115c36f82c9470db45434a32321f337",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "47819708",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "brasto6_gmail_com",
+      "formId": "r1ff2f623758441f6a2ffa7dc4b77d44d",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "brasto6@gmail.com",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "felt_3475",
+      "formId": "r366598e689f84844a002f562cfaea0b1",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "3475",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "felt_1990",
+      "formId": "rcb2d686869be4781a0dd7faf8e5f97b1",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "1990",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "kjonn",
+      "formId": "r11ab1f85357543a4a5f7c4b3d1d60143",
+      "required": false,
+      "choices": [
+        {
+          "value": "Kvinne",
+          "label": "Kvinne"
+        },
+        {
+          "value": "Mann",
+          "label": "Mann"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kjønn",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "relasjonsnummer_hvis_du_vet_hva_dette_er",
+      "formId": "r894a498c55994774a81b40eb3ea48654",
+      "required": false,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Relasjonsnummer (Hvis du vet hva dette er)",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "kvalifisert_sok_og_redning_ksor_vestby_rkh",
+      "formId": "r19dab215b2d141b1863d4155e8770cf7",
+      "required": false,
+      "choices": [
+        {
+          "value": "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027  kl.18:00 - 21:00 ",
+          "label": "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027  kl.18:00 - 21:00 "
+        },
+        {
+          "value": "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00",
+          "label": "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00"
+        },
+        {
+          "value": "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00",
+          "label": "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00"
+        },
+        {
+          "value": "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00",
+          "label": "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00"
+        },
+        {
+          "value": "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027",
+          "label": "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027"
+        },
+        {
+          "value": "Alternativ 6",
+          "label": "Alternativ 6"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "kvalifisert søk og redning (ksor, Vestby rkh)",
+      "type": "checkboxes",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "hurum_og_royken_rode_kors",
+      "formId": "r057489ac04d64753910d5996ac32e3a8",
+      "required": true,
+      "choices": [
+        {
+          "value": "Asker Røde Kors",
+          "label": "Asker Røde Kors"
+        },
+        {
+          "value": "Aurskog-Høland Røde Kors",
+          "label": "Aurskog-Høland Røde Kors"
+        },
+        {
+          "value": "Bærum Røde Kors",
+          "label": "Bærum Røde Kors"
+        },
+        {
+          "value": "Drøbak og Frogn Røde Kors",
+          "label": "Drøbak og Frogn Røde Kors"
+        },
+        {
+          "value": "Eidsvoll og Hurdal Røde Kors",
+          "label": "Eidsvoll og Hurdal Røde Kors"
+        },
+        {
+          "value": "Enebakk Røde Kors",
+          "label": "Enebakk Røde Kors"
+        },
+        {
+          "value": "Fet Røde Kors",
+          "label": "Fet Røde Kors"
+        },
+        {
+          "value": "Hurum og Røyken Røde Kors",
+          "label": "Hurum og Røyken Røde Kors"
+        },
+        {
+          "value": "Lørenskog Røde Kors",
+          "label": "Lørenskog Røde Kors"
+        },
+        {
+          "value": "Nannestad og Gjerdrum Røde Kors",
+          "label": "Nannestad og Gjerdrum Røde Kors"
+        },
+        {
+          "value": "Nes Røde Kors (Akershus)",
+          "label": "Nes Røde Kors (Akershus)"
+        },
+        {
+          "value": "Nesodden Røde Kors",
+          "label": "Nesodden Røde Kors"
+        },
+        {
+          "value": "Nittedal Røde Kors",
+          "label": "Nittedal Røde Kors"
+        },
+        {
+          "value": "Oppegård Røde Kors",
+          "label": "Oppegård Røde Kors"
+        },
+        {
+          "value": "Rælingen Røde Kors",
+          "label": "Rælingen Røde Kors"
+        },
+        {
+          "value": "Skedsmo Røde Kors",
+          "label": "Skedsmo Røde Kors"
+        },
+        {
+          "value": "Ski Røde Kors",
+          "label": "Ski Røde Kors"
+        },
+        {
+          "value": "Ullensaker Røde Kors",
+          "label": "Ullensaker Røde Kors"
+        },
+        {
+          "value": "Vestby og Ås Røde Kors",
+          "label": "Vestby og Ås Røde Kors"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hurum og Røyken røde kors",
+      "type": "radio",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "send_faktura_til_korpsleder_hurum_hjelpekorpset",
+      "formId": "r3b231723bfca4a76a64b27f3efc09a21",
+      "required": true,
+      "choices": null,
+      "maxLength": 4000,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Send faktura til : korpsleder.hurum@hjelpekorpset.info",
+      "type": "textarea",
+      "seenBy": [
+        "definition",
+        "html",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": [
+    {
+      "what": "step 1 and after",
+      "reason": "the walk stopped: unsure: fields shown, but no way on was found in the form's area"
+    }
+  ]
+}

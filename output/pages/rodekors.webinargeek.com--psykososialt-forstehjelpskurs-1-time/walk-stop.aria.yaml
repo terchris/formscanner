@@ -1,0 +1,64 @@
+### frame https://rodekors.webinargeek.com/psykososialt-forstehjelpskurs-1-time
+- img "Norges Røde Kors logo"
+- button "NB"
+- button "Bytt til mørkt tema"
+- img "Psykososialt førstehjelpskurs - 1 time header image"
+- button "Del"
+- heading "Psykososialt førstehjelpskurs - 1 time" [level=1]
+- text: Neste webinar starter torsdag 10 desember 2026 - 20.00 CET Dager Timer Minutter Sekunder
+- heading "Datoer, tider og varighet" [level=2]
+- list:
+  - listitem:
+    - group:
+      - text: Psykososialt førstehjelpskurs - 1 time Begynner torsdag 10 desember 2026 - 20.00 CET 1 annen dato tilgjengelig 1 time
+      - group "Tilgjengelige datoer":
+        - text: Tilgjengelige datoer
+        - radio "torsdag 10 desember 2026 - 20.00 CET"
+        - text: torsdag 10 desember 2026 - 20.00 CET
+        - radio "fredag 11 desember 2026 - 13.00 CET" [checked]
+        - text: fredag 11 desember 2026 - 13.00 CET
+- heading "Om digitale førstehjelpskurs fra Røde Kors" [level=2]
+- paragraph: Psykososialt førstehjelpskurs gir kunnskap om hvordan vi kan støtte mennesker i krise, preget av stressreaksjoner, traumer eller ulykker. Kursene lærer deltakere å skape trygghet, gi menneskelig kontakt, og forstå vanlige reaksjoner.
+- paragraph: "Dette skal vi snakke om på kurset:"
+- list:
+  - listitem:
+    - paragraph: Kjennetegn på kriser
+  - listitem:
+    - paragraph: 4 prinsipper for psykososial førstehjelp
+  - listitem:
+    - paragraph: Hvordan ta vare på seg selv som hjelper
+- paragraph:
+  - strong: Språk
+  - text: ": Norsk"
+- heading "Organization highlight" [level=2]
+- img "Norges Røde Kors logo"
+- paragraph: Røde Kors er Norges største, frivillige humanitære organisasjon. Vi er en støtteaktør for norske myndigheter, og aktivitetene våre støtter og utfyller det offentlige tjenestetilbudet.
+- link "Facebook":
+  - /url: https://www.facebook.com/rodekors
+- textbox "E-post": formscanner-test@example.invalid
+- text: E-post
+- button "Fortsett registreringen"
+- paragraph: Du har valgt et webinarstidspunkt. Valget ditt kan fortsatt endres når du fortsetter.
+- separator
+- text: eller
+- separator
+- button "Fortsett med Google" [disabled]
+- button "Laster" [disabled]:
+  - alert "Laster":
+    - img
+- link "Driftet av":
+  - /url: https://www.webinargeek.com/try/made-with-webinargeek
+  - text: Driftet av
+  - img
+- dialog "Psykososialt førstehjelpskurs - 1 time":
+  - button "Lukk boks"
+  - img "Norges Røde Kors logo"
+  - heading "Psykososialt førstehjelpskurs - 1 time" [level=2]
+  - paragraph: Tilgjengelig på flere datoer mellom 10. desember - 11. desember, 2026
+  - separator
+  - text: Velg en dato
+  - combobox "Velg en dato":
+    - option "torsdag 10 desember 2026 - 20.00 CET"
+    - option "fredag 11 desember 2026 - 13.00 CET" [selected]
+  - button "Forrige"
+  - button "Neste"

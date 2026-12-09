@@ -1,0 +1,4050 @@
+{
+  "schemaVersion": 1,
+  "key": "rodekors.service-now.com--ffa--22d4c55f",
+  "formUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+  "rows": [
+    6
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/tilbudene/ferie-for-alle/soke-ferieopphold/"
+  ],
+  "platform": "servicenow",
+  "platformFormId": "97e2a8d11b17b010a78ca75ee54bcb00",
+  "title": "Røde Kors - Ferie for alle | Røde Kors",
+  "read": {
+    "at": "2026-12-09T14:26:09.724Z",
+    "finalUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "test-value-refused",
+        "detail": "the step did not move on after the test values were typed",
+        "step": 2
+      }
+    },
+    "typedTestValues": true
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "timestamp",
+      "formId": "timestamp_form_loaded",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Timestamp",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "i_hvilken_rolle_sender_du_inn_soknad_til_ferie_f",
+      "formId": "radio_button_across_d064a4551b17b010a78ca75ee54bcb7d_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": true,
+      "choices": [
+        {
+          "value": "employed_in_school",
+          "label": "Ansatt i det lokale hjelpeapparat"
+        },
+        {
+          "value": "volunteer_in_organisation",
+          "label": "Frivillig i organisasjon/lag"
+        },
+        {
+          "value": "employed_in_organisation",
+          "label": "Ansatt i organisasjon/lag"
+        },
+        {
+          "value": "individual",
+          "label": "Som privatperson"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_familien_minst_ett_barn_mellom_6_og_13_ar",
+      "formId": "radio_button_across_98e4e8551b17b010a78ca75ee54bcb25_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": true,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_familien_hatt_okonomiske_utfordringer_i_3_ar",
+      "formId": "radio_button_across_0a55a0951b17b010a78ca75ee54bcbfb_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": true,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "klarer_familien_seg_selv_uten_behov_for_tett_opp",
+      "formId": "radio_button_across_01a560951b17b010a78ca75ee54bcb40_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": true,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "skal_familien_delta_pa_andre_tilsvarende_aktivit",
+      "formId": "radio_button_across_f2e564951b17b010a78ca75ee54bcb47_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": true,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "main_firstname",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "main_lastname",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "alder",
+      "formId": "s2id_autogen1",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Alder",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "alder_2",
+      "formId": "s2id_autogen1_search",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Alder",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "alder_3",
+      "formId": "select2-results-1",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Alder",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "alder_4",
+      "formId": "main_age",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "-- None --"
+        },
+        {
+          "value": "19",
+          "label": "19"
+        },
+        {
+          "value": "20",
+          "label": "20"
+        },
+        {
+          "value": "21",
+          "label": "21"
+        },
+        {
+          "value": "22",
+          "label": "22"
+        },
+        {
+          "value": "23",
+          "label": "23"
+        },
+        {
+          "value": "24",
+          "label": "24"
+        },
+        {
+          "value": "25",
+          "label": "25"
+        },
+        {
+          "value": "26",
+          "label": "26"
+        },
+        {
+          "value": "27",
+          "label": "27"
+        },
+        {
+          "value": "28",
+          "label": "28"
+        },
+        {
+          "value": "29",
+          "label": "29"
+        },
+        {
+          "value": "30",
+          "label": "30"
+        },
+        {
+          "value": "31",
+          "label": "31"
+        },
+        {
+          "value": "32",
+          "label": "32"
+        },
+        {
+          "value": "33",
+          "label": "33"
+        },
+        {
+          "value": "34",
+          "label": "34"
+        },
+        {
+          "value": "35",
+          "label": "35"
+        },
+        {
+          "value": "36",
+          "label": "36"
+        },
+        {
+          "value": "37",
+          "label": "37"
+        },
+        {
+          "value": "38",
+          "label": "38"
+        },
+        {
+          "value": "39",
+          "label": "39"
+        },
+        {
+          "value": "40",
+          "label": "40"
+        },
+        {
+          "value": "41",
+          "label": "41"
+        },
+        {
+          "value": "42",
+          "label": "42"
+        },
+        {
+          "value": "43",
+          "label": "43"
+        },
+        {
+          "value": "44",
+          "label": "44"
+        },
+        {
+          "value": "45",
+          "label": "45"
+        },
+        {
+          "value": "46",
+          "label": "46"
+        },
+        {
+          "value": "47",
+          "label": "47"
+        },
+        {
+          "value": "48",
+          "label": "48"
+        },
+        {
+          "value": "49",
+          "label": "49"
+        },
+        {
+          "value": "50",
+          "label": "50"
+        },
+        {
+          "value": "51",
+          "label": "51"
+        },
+        {
+          "value": "52",
+          "label": "52"
+        },
+        {
+          "value": "53",
+          "label": "53"
+        },
+        {
+          "value": "54",
+          "label": "54"
+        },
+        {
+          "value": "55",
+          "label": "55"
+        },
+        {
+          "value": "56",
+          "label": "56"
+        },
+        {
+          "value": "57",
+          "label": "57"
+        },
+        {
+          "value": "58",
+          "label": "58"
+        },
+        {
+          "value": "59",
+          "label": "59"
+        },
+        {
+          "value": "60",
+          "label": "60"
+        },
+        {
+          "value": "61",
+          "label": "61"
+        },
+        {
+          "value": "62",
+          "label": "62"
+        },
+        {
+          "value": "63",
+          "label": "63"
+        },
+        {
+          "value": "64",
+          "label": "64"
+        },
+        {
+          "value": "65",
+          "label": "65"
+        },
+        {
+          "value": "66",
+          "label": "66"
+        },
+        {
+          "value": "67",
+          "label": "67"
+        },
+        {
+          "value": "68",
+          "label": "68"
+        },
+        {
+          "value": "69",
+          "label": "69"
+        },
+        {
+          "value": "70",
+          "label": "70"
+        },
+        {
+          "value": "71",
+          "label": "71"
+        },
+        {
+          "value": "72",
+          "label": "72"
+        },
+        {
+          "value": "73",
+          "label": "73"
+        },
+        {
+          "value": "74",
+          "label": "74"
+        },
+        {
+          "value": "75",
+          "label": "75"
+        },
+        {
+          "value": "76",
+          "label": "76"
+        },
+        {
+          "value": "77",
+          "label": "77"
+        },
+        {
+          "value": "78",
+          "label": "78"
+        },
+        {
+          "value": "79",
+          "label": "79"
+        },
+        {
+          "value": "80",
+          "label": "80"
+        },
+        {
+          "value": "81",
+          "label": "81"
+        },
+        {
+          "value": "82",
+          "label": "82"
+        },
+        {
+          "value": "83",
+          "label": "83"
+        },
+        {
+          "value": "84",
+          "label": "84"
+        },
+        {
+          "value": "85",
+          "label": "85"
+        },
+        {
+          "value": "86",
+          "label": "86"
+        },
+        {
+          "value": "87",
+          "label": "87"
+        },
+        {
+          "value": "88",
+          "label": "88"
+        },
+        {
+          "value": "89",
+          "label": "89"
+        },
+        {
+          "value": "90",
+          "label": "90"
+        },
+        {
+          "value": "91",
+          "label": "91"
+        },
+        {
+          "value": "92",
+          "label": "92"
+        },
+        {
+          "value": "93",
+          "label": "93"
+        },
+        {
+          "value": "94",
+          "label": "94"
+        },
+        {
+          "value": "95",
+          "label": "95"
+        },
+        {
+          "value": "96",
+          "label": "96"
+        },
+        {
+          "value": "97",
+          "label": "97"
+        },
+        {
+          "value": "98",
+          "label": "98"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Alder",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "kjonn",
+      "formId": "radio_button_across_8c0d241d1b17b010a78ca75ee54bcb07_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "he",
+          "label": "Mann"
+        },
+        {
+          "value": "she",
+          "label": "Kvinne"
+        },
+        {
+          "value": "they",
+          "label": "Ikke-binær"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Kjønn",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_personen_fysiske_utfordringer_hvor_det_er_be",
+      "formId": "radio_button_across_dad329f31b419110c133f585464bcbee_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Har familien minst ett barn mellom 6 og 13 år? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "walk": "Required filled -Har familien minst ett barn mellom 6 og 13 år?"
+          }
+        }
+      ],
+      "label": "Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "spesifiser_eventuelle_behov_for_tilrettelegging",
+      "formId": "main_physical_dis_text",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_personen_psykiske_eller_andre_type_utfordrin",
+      "formId": "radio_button_across_db64a1371b419110c133f585464bcb0f_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "walk": "Required filled -Har familien hatt økonomiske utfordringer i 3 år eller mer?"
+          }
+        }
+      ],
+      "label": "Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "spesifiser_eventuelle_behov_for_tilrettelegging_2",
+      "formId": "main_mental_dis_text",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "e_post",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "E-post",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "distrikt",
+      "formId": null,
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Distrikt",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "distrikt_2",
+      "formId": "s2id_autogen5",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Distrikt",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "distrikt_3",
+      "formId": "s2id_autogen5_search",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Distrikt",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "distrikt_4",
+      "formId": "select2-results-5",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Distrikt",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "distrikt_5",
+      "formId": "district",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Distrikt",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "gjenta_e_postadressen",
+      "formId": "e_post2",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Gjenta e-postadressen",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "telefon",
+      "formId": "phone",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Telefon",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnummer",
+      "formId": "zip",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Postnummer",
+      "type": "postcode",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "sted",
+      "formId": "post_location",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Sted",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "bydel",
+      "formId": "s2id_autogen2",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Bydel",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "bydel_2",
+      "formId": "s2id_autogen2_search",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Bydel",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "bydel_3",
+      "formId": "select2-results-2",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Bydel",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "bydel_4",
+      "formId": "city_district",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "-- None --"
+        },
+        {
+          "value": "Alna",
+          "label": "Alna"
+        },
+        {
+          "value": "Bjerke",
+          "label": "Bjerke"
+        },
+        {
+          "value": "Frogner",
+          "label": "Frogner"
+        },
+        {
+          "value": "Gamle Oslo",
+          "label": "Gamle Oslo"
+        },
+        {
+          "value": "Grorud",
+          "label": "Grorud"
+        },
+        {
+          "value": "Grünerløkka",
+          "label": "Grünerløkka"
+        },
+        {
+          "value": "Nordre Aker",
+          "label": "Nordre Aker"
+        },
+        {
+          "value": "Nordstrand",
+          "label": "Nordstrand"
+        },
+        {
+          "value": "Sagene",
+          "label": "Sagene"
+        },
+        {
+          "value": "St. Hanshaugen",
+          "label": "St. Hanshaugen"
+        },
+        {
+          "value": "Stovner",
+          "label": "Stovner"
+        },
+        {
+          "value": "Søndre Nordstrand",
+          "label": "Søndre Nordstrand"
+        },
+        {
+          "value": "Ullern",
+          "label": "Ullern"
+        },
+        {
+          "value": "Vestre Aker",
+          "label": "Vestre Aker"
+        },
+        {
+          "value": "Østensjø",
+          "label": "Østensjø"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Bydel",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune",
+      "formId": null,
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_2",
+      "formId": "s2id_autogen6",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_3",
+      "formId": "s2id_autogen6_search",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_4",
+      "formId": "select2-results-6",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_5",
+      "formId": "municipality",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "adresse",
+      "formId": "address",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Adresse",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn_2",
+      "formId": "firstname_1",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "alder_5",
+      "formId": "age_1",
+      "required": false,
+      "choices": [
+        {
+          "value": "Ingen",
+          "label": "-- Ingen --"
+        },
+        {
+          "value": "0",
+          "label": "0"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        },
+        {
+          "value": "6",
+          "label": "6"
+        },
+        {
+          "value": "7",
+          "label": "7"
+        },
+        {
+          "value": "8",
+          "label": "8"
+        },
+        {
+          "value": "9",
+          "label": "9"
+        },
+        {
+          "value": "10",
+          "label": "10"
+        },
+        {
+          "value": "11",
+          "label": "11"
+        },
+        {
+          "value": "12",
+          "label": "12"
+        },
+        {
+          "value": "13",
+          "label": "13"
+        },
+        {
+          "value": "14",
+          "label": "14"
+        },
+        {
+          "value": "15",
+          "label": "15"
+        },
+        {
+          "value": "16",
+          "label": "16"
+        },
+        {
+          "value": "17",
+          "label": "17"
+        },
+        {
+          "value": "18",
+          "label": "18"
+        },
+        {
+          "value": "19",
+          "label": "19"
+        },
+        {
+          "value": "20",
+          "label": "20"
+        },
+        {
+          "value": "21",
+          "label": "21"
+        },
+        {
+          "value": "22",
+          "label": "22"
+        },
+        {
+          "value": "23",
+          "label": "23"
+        },
+        {
+          "value": "24",
+          "label": "24"
+        },
+        {
+          "value": "25",
+          "label": "25"
+        },
+        {
+          "value": "26",
+          "label": "26"
+        },
+        {
+          "value": "27",
+          "label": "27"
+        },
+        {
+          "value": "28",
+          "label": "28"
+        },
+        {
+          "value": "29",
+          "label": "29"
+        },
+        {
+          "value": "30",
+          "label": "30"
+        },
+        {
+          "value": "31",
+          "label": "31"
+        },
+        {
+          "value": "32",
+          "label": "32"
+        },
+        {
+          "value": "33",
+          "label": "33"
+        },
+        {
+          "value": "34",
+          "label": "34"
+        },
+        {
+          "value": "35",
+          "label": "35"
+        },
+        {
+          "value": "36",
+          "label": "36"
+        },
+        {
+          "value": "37",
+          "label": "37"
+        },
+        {
+          "value": "38",
+          "label": "38"
+        },
+        {
+          "value": "39",
+          "label": "39"
+        },
+        {
+          "value": "40",
+          "label": "40"
+        },
+        {
+          "value": "41",
+          "label": "41"
+        },
+        {
+          "value": "42",
+          "label": "42"
+        },
+        {
+          "value": "43",
+          "label": "43"
+        },
+        {
+          "value": "44",
+          "label": "44"
+        },
+        {
+          "value": "45",
+          "label": "45"
+        },
+        {
+          "value": "46",
+          "label": "46"
+        },
+        {
+          "value": "47",
+          "label": "47"
+        },
+        {
+          "value": "48",
+          "label": "48"
+        },
+        {
+          "value": "49",
+          "label": "49"
+        },
+        {
+          "value": "50",
+          "label": "50"
+        },
+        {
+          "value": "51",
+          "label": "51"
+        },
+        {
+          "value": "52",
+          "label": "52"
+        },
+        {
+          "value": "53",
+          "label": "53"
+        },
+        {
+          "value": "54",
+          "label": "54"
+        },
+        {
+          "value": "55",
+          "label": "55"
+        },
+        {
+          "value": "56",
+          "label": "56"
+        },
+        {
+          "value": "57",
+          "label": "57"
+        },
+        {
+          "value": "58",
+          "label": "58"
+        },
+        {
+          "value": "59",
+          "label": "59"
+        },
+        {
+          "value": "60",
+          "label": "60"
+        },
+        {
+          "value": "61",
+          "label": "61"
+        },
+        {
+          "value": "62",
+          "label": "62"
+        },
+        {
+          "value": "63",
+          "label": "63"
+        },
+        {
+          "value": "64",
+          "label": "64"
+        },
+        {
+          "value": "65",
+          "label": "65"
+        },
+        {
+          "value": "66",
+          "label": "66"
+        },
+        {
+          "value": "67",
+          "label": "67"
+        },
+        {
+          "value": "68",
+          "label": "68"
+        },
+        {
+          "value": "69",
+          "label": "69"
+        },
+        {
+          "value": "70",
+          "label": "70"
+        },
+        {
+          "value": "71",
+          "label": "71"
+        },
+        {
+          "value": "72",
+          "label": "72"
+        },
+        {
+          "value": "73",
+          "label": "73"
+        },
+        {
+          "value": "74",
+          "label": "74"
+        },
+        {
+          "value": "75",
+          "label": "75"
+        },
+        {
+          "value": "76",
+          "label": "76"
+        },
+        {
+          "value": "77",
+          "label": "77"
+        },
+        {
+          "value": "78",
+          "label": "78"
+        },
+        {
+          "value": "79",
+          "label": "79"
+        },
+        {
+          "value": "80",
+          "label": "80"
+        },
+        {
+          "value": "81",
+          "label": "81"
+        },
+        {
+          "value": "82",
+          "label": "82"
+        },
+        {
+          "value": "83",
+          "label": "83"
+        },
+        {
+          "value": "84",
+          "label": "84"
+        },
+        {
+          "value": "85",
+          "label": "85"
+        },
+        {
+          "value": "86",
+          "label": "86"
+        },
+        {
+          "value": "87",
+          "label": "87"
+        },
+        {
+          "value": "88",
+          "label": "88"
+        },
+        {
+          "value": "89",
+          "label": "89"
+        },
+        {
+          "value": "90",
+          "label": "90"
+        },
+        {
+          "value": "91",
+          "label": "91"
+        },
+        {
+          "value": "92",
+          "label": "92"
+        },
+        {
+          "value": "93",
+          "label": "93"
+        },
+        {
+          "value": "94",
+          "label": "94"
+        },
+        {
+          "value": "95",
+          "label": "95"
+        },
+        {
+          "value": "96",
+          "label": "96"
+        },
+        {
+          "value": "97",
+          "label": "97"
+        },
+        {
+          "value": "98",
+          "label": "98"
+        },
+        {
+          "value": "99",
+          "label": "99"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Alder:",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "mann",
+      "formId": "genderinput_1",
+      "required": false,
+      "choices": [
+        {
+          "value": "he",
+          "label": "Mann"
+        },
+        {
+          "value": "she",
+          "label": "Kvinne"
+        },
+        {
+          "value": "they",
+          "label": "Ikke-binær"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Mann",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "barn",
+      "formId": "relationinput_1",
+      "required": false,
+      "choices": [
+        {
+          "value": "child",
+          "label": "Barn"
+        },
+        {
+          "value": "partner",
+          "label": "Partner"
+        },
+        {
+          "value": "other",
+          "label": "Annet"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Barn",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "ja",
+      "formId": "physicalinput_1",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Ja",
+            "walk": "Required filled -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?"
+          }
+        }
+      ],
+      "label": "Ja",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "spesifiser_eventuelle_behov_for_tilrettelegging_3",
+      "formId": "phys_1",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Ja = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordringer",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "ja_2",
+      "formId": "mentalinput_1",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Skal familien delta på andre tilsvarende aktiviteter? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Ja",
+            "walk": "Required filled -Skal familien delta på andre tilsvarende aktiviteter?"
+          }
+        }
+      ],
+      "label": "Ja",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "spesifiser_eventuelle_behov_for_tilrettelegging_4",
+      "formId": "ment_1",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Ja = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [],
+      "label": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "kan_minst_en_av_de_foresatte_som_skal_vaere_med",
+      "formId": "radio_button_across_4b5a12b91b533410a78ca75ee54bcb33_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Kan minst en av de foresatte som skal være med på opphold snakke og forstå norsk?",
+            "walk": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?"
+          }
+        },
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Kan minst en av de foresatte som skal være med på opphold snakke og forstå norsk?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "skriv_inn_hvilke_sprak_de_n_foresatte_som_skal_d",
+      "formId": "provide_language",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Skriv inn hvilke språk de(n) foresatte som skal delta snakker",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "skal_familien_ha_med_egen_assistent_eller_tolk_p",
+      "formId": "radio_button_across_187f6f351be58110c133f585464bcb13_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Skal familien ha med egen assistent eller tolk på oppholdet?",
+            "walk": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?"
+          }
+        },
+        {
+          "property": "required",
+          "bySource": {
+            "html": false,
+            "walk": true
+          }
+        }
+      ],
+      "label": "Skal familien ha med egen assistent eller tolk på oppholdet?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_familien_deltatt_pa_ferie_for_alle_tidligere",
+      "formId": "radio_button_across_5ecbd6b91b533410a78ca75ee54bcbc4_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "No",
+          "label": "Nei"
+        },
+        {
+          "value": "Last year",
+          "label": "Ja, de siste 12 månedene"
+        },
+        {
+          "value": "Recently",
+          "label": "Ja, for 1-3 år siden"
+        },
+        {
+          "value": "Not Recently",
+          "label": "Ja, for mer enn 3 år siden"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Har familien deltatt på Ferie for alle tidligere?",
+            "walk": "Ja"
+          }
+        }
+      ],
+      "label": "Har familien deltatt på Ferie for alle tidligere?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_familien_sokt_pa_ferie_for_alle_tidligere_og",
+      "formId": "radio_button_across_337c5af91b533410a78ca75ee54bcb4b_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Har familien søkt på Ferie for alle tidligere og fått avslag?",
+            "walk": "Ja"
+          }
+        }
+      ],
+      "label": "Har familien søkt på Ferie for alle tidligere og fått avslag?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "er_den_foresatte_i_familien_aleneforsorger",
+      "formId": "radio_button_across_50ca56b91b533410a78ca75ee54bcba5_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": "Ja"
+        },
+        {
+          "value": "no",
+          "label": "Nei"
+        },
+        {
+          "value": "dont_know",
+          "label": "Ønsker ikke å oppgi"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Er den foresatte i familien aleneforsørger?",
+            "walk": "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?"
+          }
+        }
+      ],
+      "label": "Er den foresatte i familien aleneforsørger?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "har_familien_lite_sosialt_nettverk",
+      "formId": "radio_button_across_6e5b9eb91b533410a78ca75ee54bcb26_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "yes",
+          "label": "Ja"
+        },
+        {
+          "value": "no",
+          "label": "Nei"
+        },
+        {
+          "value": "dont_know",
+          "label": "Ønsker ikke å oppgi"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet? = Ja",
+        "dependsOn": null,
+        "values": [
+          "Ja"
+        ]
+      },
+      "disagreements": [
+        {
+          "property": "label",
+          "bySource": {
+            "html": "Har familien lite sosialt nettverk?",
+            "walk": "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?"
+          }
+        }
+      ],
+      "label": "Har familien lite sosialt nettverk?",
+      "type": "radio",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "samtykker_familien_til_at_rode_kors_kan_ta_konta",
+      "formId": "radio_button_across_97bc123d1b533410a78ca75ee54bcb4d_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "Yes",
+          "label": "Ja"
+        },
+        {
+          "value": "No",
+          "label": "Nei"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Samtykker familien til at Røde Kors kan ta kontakt dersom det skulle dukke opp andre relevante tilbud?",
+      "type": "radio",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "jeg_bekrefter_at_familien_jeg_soker_for_er_kjent",
+      "formId": "conditions",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg bekrefter at familien jeg søker for er kjent med aktiviteten, hva informasjonen som samles inn skal brukes til og hvor de kan lese mer om aktiviteten og behandling av personopplysninger",
+      "type": "checkbox",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "fornavn_3",
+      "formId": "provider_firstname",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "etternavn_2",
+      "formId": "provider_last_name",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "e_post_2",
+      "formId": "provider_email",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "gjenta_e_postadressen_2",
+      "formId": "provider_email2",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Gjenta e-postadressen",
+      "type": "email",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "telefon_2",
+      "formId": "provider_phone",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefon",
+      "type": "tel",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "hvilken_etat_organisasjon_jobber_du_i",
+      "formId": "s2id_autogen3",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvilken etat/organisasjon jobber du i?",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "hvilken_etat_organisasjon_jobber_du_i_2",
+      "formId": "s2id_autogen3_search",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvilken etat/organisasjon jobber du i?",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "hvilken_etat_organisasjon_jobber_du_i_3",
+      "formId": "select2-results-3",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvilken etat/organisasjon jobber du i?",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "hvilken_etat_organisasjon_jobber_du_i_4",
+      "formId": "provider_work",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "-- None --"
+        },
+        {
+          "value": "other_org",
+          "label": "Andre organisasjoner"
+        },
+        {
+          "value": "asylum_reception",
+          "label": "Asylmottak"
+        },
+        {
+          "value": "child_services",
+          "label": "Barnevern"
+        },
+        {
+          "value": "asylum",
+          "label": "Flyktningtjenesten"
+        },
+        {
+          "value": "health_center",
+          "label": "Helsestasjon"
+        },
+        {
+          "value": "welfare",
+          "label": "NAV"
+        },
+        {
+          "value": "school",
+          "label": "Skole/Skolehelsetjeneste"
+        },
+        {
+          "value": "adult_education",
+          "label": "Voksenopplæring"
+        },
+        {
+          "value": "other",
+          "label": "Annet"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvilken etat/organisasjon jobber du i?",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_6",
+      "formId": "s2id_autogen4",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_7",
+      "formId": "s2id_autogen4_search",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_8",
+      "formId": "select2-results-4",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kommune_9",
+      "formId": "provider_region",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "-- None --"
+        },
+        {
+          "value": "Alstahaug",
+          "label": "Alstahaug"
+        },
+        {
+          "value": "Alta",
+          "label": "Alta"
+        },
+        {
+          "value": "Alvdal",
+          "label": "Alvdal"
+        },
+        {
+          "value": "Alver",
+          "label": "Alver"
+        },
+        {
+          "value": "Andøy",
+          "label": "Andøy"
+        },
+        {
+          "value": "Aremark",
+          "label": "Aremark"
+        },
+        {
+          "value": "Arendal",
+          "label": "Arendal"
+        },
+        {
+          "value": "Asker",
+          "label": "Asker"
+        },
+        {
+          "value": "Askvoll",
+          "label": "Askvoll"
+        },
+        {
+          "value": "Askøy",
+          "label": "Askøy"
+        },
+        {
+          "value": "Aukra",
+          "label": "Aukra"
+        },
+        {
+          "value": "Aure",
+          "label": "Aure"
+        },
+        {
+          "value": "Aurland",
+          "label": "Aurland"
+        },
+        {
+          "value": "Aurskog-Høland",
+          "label": "Aurskog-Høland"
+        },
+        {
+          "value": "Austevoll",
+          "label": "Austevoll"
+        },
+        {
+          "value": "Austrheim",
+          "label": "Austrheim"
+        },
+        {
+          "value": "Averøy",
+          "label": "Averøy"
+        },
+        {
+          "value": "Balsfjord",
+          "label": "Balsfjord"
+        },
+        {
+          "value": "Bamble",
+          "label": "Bamble"
+        },
+        {
+          "value": "Bardu",
+          "label": "Bardu"
+        },
+        {
+          "value": "Beiarn",
+          "label": "Beiarn"
+        },
+        {
+          "value": "Bergen",
+          "label": "Bergen"
+        },
+        {
+          "value": "Berlevåg",
+          "label": "Berlevåg"
+        },
+        {
+          "value": "Bindal",
+          "label": "Bindal"
+        },
+        {
+          "value": "Birkenes",
+          "label": "Birkenes"
+        },
+        {
+          "value": "Bjerkreim",
+          "label": "Bjerkreim"
+        },
+        {
+          "value": "Bjørnafjorden",
+          "label": "Bjørnafjorden"
+        },
+        {
+          "value": "Bodø",
+          "label": "Bodø"
+        },
+        {
+          "value": "Bokn",
+          "label": "Bokn"
+        },
+        {
+          "value": "Bremanger",
+          "label": "Bremanger"
+        },
+        {
+          "value": "Brønnøy",
+          "label": "Brønnøy"
+        },
+        {
+          "value": "Bygland",
+          "label": "Bygland"
+        },
+        {
+          "value": "Bykle",
+          "label": "Bykle"
+        },
+        {
+          "value": "Bærum",
+          "label": "Bærum"
+        },
+        {
+          "value": "Bø",
+          "label": "Bø"
+        },
+        {
+          "value": "Bømlo",
+          "label": "Bømlo"
+        },
+        {
+          "value": "Båtsfjord",
+          "label": "Båtsfjord"
+        },
+        {
+          "value": "Dovre",
+          "label": "Dovre"
+        },
+        {
+          "value": "Drammen",
+          "label": "Drammen"
+        },
+        {
+          "value": "Drangedal",
+          "label": "Drangedal"
+        },
+        {
+          "value": "Dyrøy",
+          "label": "Dyrøy"
+        },
+        {
+          "value": "Dønna",
+          "label": "Dønna"
+        },
+        {
+          "value": "Eidfjord",
+          "label": "Eidfjord"
+        },
+        {
+          "value": "Eidskog",
+          "label": "Eidskog"
+        },
+        {
+          "value": "Eidsvoll",
+          "label": "Eidsvoll"
+        },
+        {
+          "value": "Eigersund",
+          "label": "Eigersund"
+        },
+        {
+          "value": "Elverum",
+          "label": "Elverum"
+        },
+        {
+          "value": "Enebakk",
+          "label": "Enebakk"
+        },
+        {
+          "value": "Engerdal",
+          "label": "Engerdal"
+        },
+        {
+          "value": "Etne",
+          "label": "Etne"
+        },
+        {
+          "value": "Etnedal",
+          "label": "Etnedal"
+        },
+        {
+          "value": "Evenes",
+          "label": "Evenes"
+        },
+        {
+          "value": "Evje og Hornnes",
+          "label": "Evje og Hornnes"
+        },
+        {
+          "value": "Farsund",
+          "label": "Farsund"
+        },
+        {
+          "value": "Fauske",
+          "label": "Fauske"
+        },
+        {
+          "value": "Fedje",
+          "label": "Fedje"
+        },
+        {
+          "value": "Fitjar",
+          "label": "Fitjar"
+        },
+        {
+          "value": "Fjaler",
+          "label": "Fjaler"
+        },
+        {
+          "value": "Fjord",
+          "label": "Fjord"
+        },
+        {
+          "value": "Flakstad",
+          "label": "Flakstad"
+        },
+        {
+          "value": "Flatanger",
+          "label": "Flatanger"
+        },
+        {
+          "value": "Flekkefjord",
+          "label": "Flekkefjord"
+        },
+        {
+          "value": "Flesberg",
+          "label": "Flesberg"
+        },
+        {
+          "value": "Flå",
+          "label": "Flå"
+        },
+        {
+          "value": "Folldal",
+          "label": "Folldal"
+        },
+        {
+          "value": "Fredrikstad",
+          "label": "Fredrikstad"
+        },
+        {
+          "value": "Frogn",
+          "label": "Frogn"
+        },
+        {
+          "value": "Froland",
+          "label": "Froland"
+        },
+        {
+          "value": "Frosta",
+          "label": "Frosta"
+        },
+        {
+          "value": "Frøya",
+          "label": "Frøya"
+        },
+        {
+          "value": "Fyresdal",
+          "label": "Fyresdal"
+        },
+        {
+          "value": "Færder",
+          "label": "Færder"
+        },
+        {
+          "value": "Gamvik",
+          "label": "Gamvik"
+        },
+        {
+          "value": "Gausdal",
+          "label": "Gausdal"
+        },
+        {
+          "value": "Gildeskål",
+          "label": "Gildeskål"
+        },
+        {
+          "value": "Giske",
+          "label": "Giske"
+        },
+        {
+          "value": "Gjemnes",
+          "label": "Gjemnes"
+        },
+        {
+          "value": "Gjerdrum",
+          "label": "Gjerdrum"
+        },
+        {
+          "value": "Gjerstad",
+          "label": "Gjerstad"
+        },
+        {
+          "value": "Gjesdal",
+          "label": "Gjesdal"
+        },
+        {
+          "value": "Gjøvik",
+          "label": "Gjøvik"
+        },
+        {
+          "value": "Gloppen",
+          "label": "Gloppen"
+        },
+        {
+          "value": "Gol",
+          "label": "Gol"
+        },
+        {
+          "value": "Gran",
+          "label": "Gran"
+        },
+        {
+          "value": "Grane",
+          "label": "Grane"
+        },
+        {
+          "value": "Gratangen",
+          "label": "Gratangen"
+        },
+        {
+          "value": "Grimstad",
+          "label": "Grimstad"
+        },
+        {
+          "value": "Grong",
+          "label": "Grong"
+        },
+        {
+          "value": "Grue",
+          "label": "Grue"
+        },
+        {
+          "value": "Gulen",
+          "label": "Gulen"
+        },
+        {
+          "value": "Hadsel",
+          "label": "Hadsel"
+        },
+        {
+          "value": "Halden",
+          "label": "Halden"
+        },
+        {
+          "value": "Hamar",
+          "label": "Hamar"
+        },
+        {
+          "value": "Hamarøy/Hábmer",
+          "label": "Hamarøy/Hábmer"
+        },
+        {
+          "value": "Hammerfest",
+          "label": "Hammerfest"
+        },
+        {
+          "value": "Haram",
+          "label": "Haram"
+        },
+        {
+          "value": "Hareid",
+          "label": "Hareid"
+        },
+        {
+          "value": "Harstad",
+          "label": "Harstad"
+        },
+        {
+          "value": "Hasvik",
+          "label": "Hasvik"
+        },
+        {
+          "value": "Hattfjelldal/Aarborte",
+          "label": "Hattfjelldal/Aarborte"
+        },
+        {
+          "value": "Haugesund",
+          "label": "Haugesund"
+        },
+        {
+          "value": "Heim",
+          "label": "Heim"
+        },
+        {
+          "value": "Hemnes",
+          "label": "Hemnes"
+        },
+        {
+          "value": "Hemsedal",
+          "label": "Hemsedal"
+        },
+        {
+          "value": "Herøy",
+          "label": "Herøy"
+        },
+        {
+          "value": "Hitra",
+          "label": "Hitra"
+        },
+        {
+          "value": "Hjartdal",
+          "label": "Hjartdal"
+        },
+        {
+          "value": "Hjelmeland",
+          "label": "Hjelmeland"
+        },
+        {
+          "value": "Hol",
+          "label": "Hol"
+        },
+        {
+          "value": "Hole",
+          "label": "Hole"
+        },
+        {
+          "value": "Holmestrand",
+          "label": "Holmestrand"
+        },
+        {
+          "value": "Holtålen",
+          "label": "Holtålen"
+        },
+        {
+          "value": "Horten",
+          "label": "Horten"
+        },
+        {
+          "value": "Hurdal",
+          "label": "Hurdal"
+        },
+        {
+          "value": "Hustadvika",
+          "label": "Hustadvika"
+        },
+        {
+          "value": "Hvaler",
+          "label": "Hvaler"
+        },
+        {
+          "value": "Hyllestad",
+          "label": "Hyllestad"
+        },
+        {
+          "value": "Hægebostad",
+          "label": "Hægebostad"
+        },
+        {
+          "value": "Høyanger",
+          "label": "Høyanger"
+        },
+        {
+          "value": "Høylandet",
+          "label": "Høylandet"
+        },
+        {
+          "value": "Hå",
+          "label": "Hå"
+        },
+        {
+          "value": "Ibestad",
+          "label": "Ibestad"
+        },
+        {
+          "value": "Inderøy",
+          "label": "Inderøy"
+        },
+        {
+          "value": "Indre Fosen",
+          "label": "Indre Fosen"
+        },
+        {
+          "value": "Indre Østfold",
+          "label": "Indre Østfold"
+        },
+        {
+          "value": "Iveland",
+          "label": "Iveland"
+        },
+        {
+          "value": "Jevnaker",
+          "label": "Jevnaker"
+        },
+        {
+          "value": "Karasjok/Kárášjohka",
+          "label": "Karasjok/Kárášjohka"
+        },
+        {
+          "value": "Karlsøy",
+          "label": "Karlsøy"
+        },
+        {
+          "value": "Karmøy",
+          "label": "Karmøy"
+        },
+        {
+          "value": "Kautokeino/Guovdageaidnu",
+          "label": "Kautokeino/Guovdageaidnu"
+        },
+        {
+          "value": "Kinn",
+          "label": "Kinn"
+        },
+        {
+          "value": "Klepp",
+          "label": "Klepp"
+        },
+        {
+          "value": "Kongsberg",
+          "label": "Kongsberg"
+        },
+        {
+          "value": "Kongsvinger",
+          "label": "Kongsvinger"
+        },
+        {
+          "value": "Kragerø",
+          "label": "Kragerø"
+        },
+        {
+          "value": "Kristiansand",
+          "label": "Kristiansand"
+        },
+        {
+          "value": "Kristiansund",
+          "label": "Kristiansund"
+        },
+        {
+          "value": "Krødsherad",
+          "label": "Krødsherad"
+        },
+        {
+          "value": "Kvam",
+          "label": "Kvam"
+        },
+        {
+          "value": "Kvinesdal",
+          "label": "Kvinesdal"
+        },
+        {
+          "value": "Kvinnherad",
+          "label": "Kvinnherad"
+        },
+        {
+          "value": "Kviteseid",
+          "label": "Kviteseid"
+        },
+        {
+          "value": "Kvitsøy",
+          "label": "Kvitsøy"
+        },
+        {
+          "value": "Kvæfjord",
+          "label": "Kvæfjord"
+        },
+        {
+          "value": "Kvænangen",
+          "label": "Kvænangen"
+        },
+        {
+          "value": "Kåfjord/Gáivuotna",
+          "label": "Kåfjord/Gáivuotna"
+        },
+        {
+          "value": "Larvik",
+          "label": "Larvik"
+        },
+        {
+          "value": "Lebesby",
+          "label": "Lebesby"
+        },
+        {
+          "value": "Leirfjord",
+          "label": "Leirfjord"
+        },
+        {
+          "value": "Leka",
+          "label": "Leka"
+        },
+        {
+          "value": "Lesja",
+          "label": "Lesja"
+        },
+        {
+          "value": "Levangen/Loabák",
+          "label": "Levangen/Loabák"
+        },
+        {
+          "value": "Levanger",
+          "label": "Levanger"
+        },
+        {
+          "value": "Lier",
+          "label": "Lier"
+        },
+        {
+          "value": "Lierne",
+          "label": "Lierne"
+        },
+        {
+          "value": "Lillehammer",
+          "label": "Lillehammer"
+        },
+        {
+          "value": "Lillesand",
+          "label": "Lillesand"
+        },
+        {
+          "value": "Lillestrøm",
+          "label": "Lillestrøm"
+        },
+        {
+          "value": "Lindesnes",
+          "label": "Lindesnes"
+        },
+        {
+          "value": "Lom",
+          "label": "Lom"
+        },
+        {
+          "value": "Loppa",
+          "label": "Loppa"
+        },
+        {
+          "value": "Lund",
+          "label": "Lund"
+        },
+        {
+          "value": "Lunner",
+          "label": "Lunner"
+        },
+        {
+          "value": "Lurøy",
+          "label": "Lurøy"
+        },
+        {
+          "value": "Luster",
+          "label": "Luster"
+        },
+        {
+          "value": "Lyngdal",
+          "label": "Lyngdal"
+        },
+        {
+          "value": "Lyngen",
+          "label": "Lyngen"
+        },
+        {
+          "value": "Lærdal",
+          "label": "Lærdal"
+        },
+        {
+          "value": "Lødingen",
+          "label": "Lødingen"
+        },
+        {
+          "value": "Lørenskog",
+          "label": "Lørenskog"
+        },
+        {
+          "value": "Løten",
+          "label": "Løten"
+        },
+        {
+          "value": "Malvik",
+          "label": "Malvik"
+        },
+        {
+          "value": "Marker",
+          "label": "Marker"
+        },
+        {
+          "value": "Masfjorden",
+          "label": "Masfjorden"
+        },
+        {
+          "value": "Melhus",
+          "label": "Melhus"
+        },
+        {
+          "value": "Meløy",
+          "label": "Meløy"
+        },
+        {
+          "value": "Meråker",
+          "label": "Meråker"
+        },
+        {
+          "value": "Midt-Telemark",
+          "label": "Midt-Telemark"
+        },
+        {
+          "value": "Midtre Gauldal",
+          "label": "Midtre Gauldal"
+        },
+        {
+          "value": "Modalen",
+          "label": "Modalen"
+        },
+        {
+          "value": "Modum",
+          "label": "Modum"
+        },
+        {
+          "value": "Molde",
+          "label": "Molde"
+        },
+        {
+          "value": "Moskenes",
+          "label": "Moskenes"
+        },
+        {
+          "value": "Moss",
+          "label": "Moss"
+        },
+        {
+          "value": "Målselv",
+          "label": "Målselv"
+        },
+        {
+          "value": "Måsøy",
+          "label": "Måsøy"
+        },
+        {
+          "value": "Namsos",
+          "label": "Namsos"
+        },
+        {
+          "value": "Namsskogan",
+          "label": "Namsskogan"
+        },
+        {
+          "value": "Nannestad",
+          "label": "Nannestad"
+        },
+        {
+          "value": "Narvik",
+          "label": "Narvik"
+        },
+        {
+          "value": "Nes",
+          "label": "Nes"
+        },
+        {
+          "value": "Nesbyen",
+          "label": "Nesbyen"
+        },
+        {
+          "value": "Nesna",
+          "label": "Nesna"
+        },
+        {
+          "value": "Nesodden",
+          "label": "Nesodden"
+        },
+        {
+          "value": "Nesseby/Unjárga",
+          "label": "Nesseby/Unjárga"
+        },
+        {
+          "value": "Nissedal",
+          "label": "Nissedal"
+        },
+        {
+          "value": "Nittedal",
+          "label": "Nittedal"
+        },
+        {
+          "value": "Nome",
+          "label": "Nome"
+        },
+        {
+          "value": "Nord-Aurdal",
+          "label": "Nord-Aurdal"
+        },
+        {
+          "value": "Nord-Fron",
+          "label": "Nord-Fron"
+        },
+        {
+          "value": "Nord-Odal",
+          "label": "Nord-Odal"
+        },
+        {
+          "value": "Nordkapp",
+          "label": "Nordkapp"
+        },
+        {
+          "value": "Nordre Follo",
+          "label": "Nordre Follo"
+        },
+        {
+          "value": "Nordre Land",
+          "label": "Nordre Land"
+        },
+        {
+          "value": "Nordreisa",
+          "label": "Nordreisa"
+        },
+        {
+          "value": "Nore og Uvdal",
+          "label": "Nore og Uvdal"
+        },
+        {
+          "value": "Notodden",
+          "label": "Notodden"
+        },
+        {
+          "value": "Nærøysund",
+          "label": "Nærøysund"
+        },
+        {
+          "value": "Oppdal",
+          "label": "Oppdal"
+        },
+        {
+          "value": "Orkland",
+          "label": "Orkland"
+        },
+        {
+          "value": "Os",
+          "label": "Os"
+        },
+        {
+          "value": "Osen",
+          "label": "Osen"
+        },
+        {
+          "value": "Oslo",
+          "label": "Oslo"
+        },
+        {
+          "value": "Osterøy",
+          "label": "Osterøy"
+        },
+        {
+          "value": "Overhalla",
+          "label": "Overhalla"
+        },
+        {
+          "value": "Porsanger/Porsáŋgu",
+          "label": "Porsanger/Porsáŋgu"
+        },
+        {
+          "value": "Porsgrunn",
+          "label": "Porsgrunn"
+        },
+        {
+          "value": "Rakkestad",
+          "label": "Rakkestad"
+        },
+        {
+          "value": "Rana",
+          "label": "Rana"
+        },
+        {
+          "value": "Randaberg",
+          "label": "Randaberg"
+        },
+        {
+          "value": "Rauma",
+          "label": "Rauma"
+        },
+        {
+          "value": "Rendalen",
+          "label": "Rendalen"
+        },
+        {
+          "value": "Rennebu",
+          "label": "Rennebu"
+        },
+        {
+          "value": "Rindal",
+          "label": "Rindal"
+        },
+        {
+          "value": "Ringebu",
+          "label": "Ringebu"
+        },
+        {
+          "value": "Ringerike",
+          "label": "Ringerike"
+        },
+        {
+          "value": "Ringsaker",
+          "label": "Ringsaker"
+        },
+        {
+          "value": "Risør",
+          "label": "Risør"
+        },
+        {
+          "value": "Rollag",
+          "label": "Rollag"
+        },
+        {
+          "value": "Rælingen",
+          "label": "Rælingen"
+        },
+        {
+          "value": "Rødøy",
+          "label": "Rødøy"
+        },
+        {
+          "value": "Røros",
+          "label": "Røros"
+        },
+        {
+          "value": "Røst",
+          "label": "Røst"
+        },
+        {
+          "value": "Røyrvik/Raarvihke",
+          "label": "Røyrvik/Raarvihke"
+        },
+        {
+          "value": "Råde",
+          "label": "Råde"
+        },
+        {
+          "value": "Salangen",
+          "label": "Salangen"
+        },
+        {
+          "value": "Saltdal",
+          "label": "Saltdal"
+        },
+        {
+          "value": "Samnanger",
+          "label": "Samnanger"
+        },
+        {
+          "value": "Sande",
+          "label": "Sande"
+        },
+        {
+          "value": "Sandefjord",
+          "label": "Sandefjord"
+        },
+        {
+          "value": "Sandnes",
+          "label": "Sandnes"
+        },
+        {
+          "value": "Sarpsborg",
+          "label": "Sarpsborg"
+        },
+        {
+          "value": "Sauda",
+          "label": "Sauda"
+        },
+        {
+          "value": "Sel",
+          "label": "Sel"
+        },
+        {
+          "value": "Selbu",
+          "label": "Selbu"
+        },
+        {
+          "value": "Seljord",
+          "label": "Seljord"
+        },
+        {
+          "value": "Senja",
+          "label": "Senja"
+        },
+        {
+          "value": "Sigdal",
+          "label": "Sigdal"
+        },
+        {
+          "value": "Siljan",
+          "label": "Siljan"
+        },
+        {
+          "value": "Sirdal",
+          "label": "Sirdal"
+        },
+        {
+          "value": "Skaun",
+          "label": "Skaun"
+        },
+        {
+          "value": "Skien",
+          "label": "Skien"
+        },
+        {
+          "value": "Skiptvet",
+          "label": "Skiptvet"
+        },
+        {
+          "value": "Skjervøy",
+          "label": "Skjervøy"
+        },
+        {
+          "value": "Skjåk",
+          "label": "Skjåk"
+        },
+        {
+          "value": "Smøla",
+          "label": "Smøla"
+        },
+        {
+          "value": "Snåsa/Snåase",
+          "label": "Snåsa/Snåase"
+        },
+        {
+          "value": "Sogndal",
+          "label": "Sogndal"
+        },
+        {
+          "value": "Sokndal",
+          "label": "Sokndal"
+        },
+        {
+          "value": "Sola",
+          "label": "Sola"
+        },
+        {
+          "value": "Solund",
+          "label": "Solund"
+        },
+        {
+          "value": "Sortland",
+          "label": "Sortland"
+        },
+        {
+          "value": "Stad",
+          "label": "Stad"
+        },
+        {
+          "value": "Stange",
+          "label": "Stange"
+        },
+        {
+          "value": "Stavanger",
+          "label": "Stavanger"
+        },
+        {
+          "value": "Steigen",
+          "label": "Steigen"
+        },
+        {
+          "value": "Steinkjer",
+          "label": "Steinkjer"
+        },
+        {
+          "value": "Stjørdal",
+          "label": "Stjørdal"
+        },
+        {
+          "value": "Stor-Elvdal",
+          "label": "Stor-Elvdal"
+        },
+        {
+          "value": "Stord",
+          "label": "Stord"
+        },
+        {
+          "value": "Storfjord",
+          "label": "Storfjord"
+        },
+        {
+          "value": "Strand",
+          "label": "Strand"
+        },
+        {
+          "value": "Stranda",
+          "label": "Stranda"
+        },
+        {
+          "value": "Stryn",
+          "label": "Stryn"
+        },
+        {
+          "value": "Sula",
+          "label": "Sula"
+        },
+        {
+          "value": "Suldal",
+          "label": "Suldal"
+        },
+        {
+          "value": "Sunndal",
+          "label": "Sunndal"
+        },
+        {
+          "value": "Sunnfjord",
+          "label": "Sunnfjord"
+        },
+        {
+          "value": "Surnadal",
+          "label": "Surnadal"
+        },
+        {
+          "value": "Sveio",
+          "label": "Sveio"
+        },
+        {
+          "value": "Sykkylven",
+          "label": "Sykkylven"
+        },
+        {
+          "value": "Sømna",
+          "label": "Sømna"
+        },
+        {
+          "value": "Søndre Land",
+          "label": "Søndre Land"
+        },
+        {
+          "value": "Sør-Aurdal",
+          "label": "Sør-Aurdal"
+        },
+        {
+          "value": "Sør-Fron",
+          "label": "Sør-Fron"
+        },
+        {
+          "value": "Sør-Odal",
+          "label": "Sør-Odal"
+        },
+        {
+          "value": "Sør-Varanger",
+          "label": "Sør-Varanger"
+        },
+        {
+          "value": "Sørfold",
+          "label": "Sørfold"
+        },
+        {
+          "value": "Sørreisa",
+          "label": "Sørreisa"
+        },
+        {
+          "value": "Tana/Deatnu",
+          "label": "Tana/Deatnu"
+        },
+        {
+          "value": "Time",
+          "label": "Time"
+        },
+        {
+          "value": "Tingvoll",
+          "label": "Tingvoll"
+        },
+        {
+          "value": "Tinn",
+          "label": "Tinn"
+        },
+        {
+          "value": "Tjeldsund/Dielddanuorri",
+          "label": "Tjeldsund/Dielddanuorri"
+        },
+        {
+          "value": "Tokke",
+          "label": "Tokke"
+        },
+        {
+          "value": "Tolga",
+          "label": "Tolga"
+        },
+        {
+          "value": "Tromsø",
+          "label": "Tromsø"
+        },
+        {
+          "value": "Trondheim",
+          "label": "Trondheim"
+        },
+        {
+          "value": "Trysil",
+          "label": "Trysil"
+        },
+        {
+          "value": "Træna",
+          "label": "Træna"
+        },
+        {
+          "value": "Tvedestrand",
+          "label": "Tvedestrand"
+        },
+        {
+          "value": "Tydal",
+          "label": "Tydal"
+        },
+        {
+          "value": "Tynset",
+          "label": "Tynset"
+        },
+        {
+          "value": "Tysnes",
+          "label": "Tysnes"
+        },
+        {
+          "value": "Tysvær",
+          "label": "Tysvær"
+        },
+        {
+          "value": "Tønsberg",
+          "label": "Tønsberg"
+        },
+        {
+          "value": "Ullensaker",
+          "label": "Ullensaker"
+        },
+        {
+          "value": "Ullensvang",
+          "label": "Ullensvang"
+        },
+        {
+          "value": "Ulstein",
+          "label": "Ulstein"
+        },
+        {
+          "value": "Ulvik",
+          "label": "Ulvik"
+        },
+        {
+          "value": "Utsira",
+          "label": "Utsira"
+        },
+        {
+          "value": "Vadsø",
+          "label": "Vadsø"
+        },
+        {
+          "value": "Vaksdal",
+          "label": "Vaksdal"
+        },
+        {
+          "value": "Valle",
+          "label": "Valle"
+        },
+        {
+          "value": "Vang",
+          "label": "Vang"
+        },
+        {
+          "value": "Vanylven",
+          "label": "Vanylven"
+        },
+        {
+          "value": "Vardø",
+          "label": "Vardø"
+        },
+        {
+          "value": "Vefsn",
+          "label": "Vefsn"
+        },
+        {
+          "value": "Vega",
+          "label": "Vega"
+        },
+        {
+          "value": "Vegårshei",
+          "label": "Vegårshei"
+        },
+        {
+          "value": "Vennesla",
+          "label": "Vennesla"
+        },
+        {
+          "value": "Verdal",
+          "label": "Verdal"
+        },
+        {
+          "value": "Vestby",
+          "label": "Vestby"
+        },
+        {
+          "value": "Vestnes",
+          "label": "Vestnes"
+        },
+        {
+          "value": "Vestre Slidre",
+          "label": "Vestre Slidre"
+        },
+        {
+          "value": "Vestre Toten",
+          "label": "Vestre Toten"
+        },
+        {
+          "value": "Vestvågøy",
+          "label": "Vestvågøy"
+        },
+        {
+          "value": "Vevelstad",
+          "label": "Vevelstad"
+        },
+        {
+          "value": "Vik",
+          "label": "Vik"
+        },
+        {
+          "value": "Vindafjord",
+          "label": "Vindafjord"
+        },
+        {
+          "value": "Vinje",
+          "label": "Vinje"
+        },
+        {
+          "value": "Volda",
+          "label": "Volda"
+        },
+        {
+          "value": "Voss",
+          "label": "Voss"
+        },
+        {
+          "value": "Værøy",
+          "label": "Værøy"
+        },
+        {
+          "value": "Vågan",
+          "label": "Vågan"
+        },
+        {
+          "value": "Vågå",
+          "label": "Vågå"
+        },
+        {
+          "value": "Våler",
+          "label": "Våler"
+        },
+        {
+          "value": "Øksnes",
+          "label": "Øksnes"
+        },
+        {
+          "value": "Ørland",
+          "label": "Ørland"
+        },
+        {
+          "value": "Ørsta",
+          "label": "Ørsta"
+        },
+        {
+          "value": "Østre Toten",
+          "label": "Østre Toten"
+        },
+        {
+          "value": "Øvre Eiker",
+          "label": "Øvre Eiker"
+        },
+        {
+          "value": "Øyer",
+          "label": "Øyer"
+        },
+        {
+          "value": "Øygarden",
+          "label": "Øygarden"
+        },
+        {
+          "value": "Øystre Slidre",
+          "label": "Øystre Slidre"
+        },
+        {
+          "value": "Åfjord",
+          "label": "Åfjord"
+        },
+        {
+          "value": "Ål",
+          "label": "Ål"
+        },
+        {
+          "value": "Ålesund",
+          "label": "Ålesund"
+        },
+        {
+          "value": "Åmli",
+          "label": "Åmli"
+        },
+        {
+          "value": "Åmot",
+          "label": "Åmot"
+        },
+        {
+          "value": "Årdal",
+          "label": "Årdal"
+        },
+        {
+          "value": "Ås",
+          "label": "Ås"
+        },
+        {
+          "value": "Åseral",
+          "label": "Åseral"
+        },
+        {
+          "value": "Åsnes",
+          "label": "Åsnes"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Kommune",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "hidden",
+      "formId": "main_current_section",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "HIDDEN",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "vacation_selection",
+      "formId": "vacations",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "VACATION_SELECTION",
+      "type": "textarea",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "family_members",
+      "formId": "family_members",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "FAMILY_MEMBERS",
+      "type": "textarea",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "hidden_2",
+      "formId": "main_physical_diseases",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "HIDDEN",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "main_p_diseases_checked",
+      "formId": "main_checked_physical_diseases",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Main P Diseases checked",
+      "type": "checkbox",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "main_m_diseases_checked",
+      "formId": "main_checked_mental_diseases",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Main M Diseases checked",
+      "type": "checkbox",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "hidden_3",
+      "formId": "main_mental_diseases",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "HIDDEN",
+      "type": "textarea",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "required_filled_i_hvilken_rolle_sender_du_inn_so",
+      "formId": "radio_button_across_d064a4551b17b010a78ca75ee54bcb7d_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "employed_in_school",
+          "label": "Ansatt i det lokale hjelpeapparat"
+        },
+        {
+          "value": "volunteer_in_organisation",
+          "label": "Frivillig i organisasjon/lag"
+        },
+        {
+          "value": "employed_in_organisation",
+          "label": "Ansatt i organisasjon/lag"
+        },
+        {
+          "value": "individual",
+          "label": "Som privatperson"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "Required -I hvilken rolle sender du inn søknad til Ferie for alle? = Ansatt i det lokale hjelpeapparat",
+        "dependsOn": null,
+        "values": [
+          "Ansatt i det lokale hjelpeapparat"
+        ]
+      },
+      "disagreements": [],
+      "label": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+      "type": "radio",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "required_filled_kjonn",
+      "formId": "radio_button_across_8c0d241d1b17b010a78ca75ee54bcb07_97e2a8d11b17b010a78ca75ee54bcb00",
+      "required": false,
+      "choices": [
+        {
+          "value": "he",
+          "label": "Mann"
+        },
+        {
+          "value": "she",
+          "label": "Kvinne"
+        },
+        {
+          "value": "they",
+          "label": "Ikke-binær"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": {
+        "text": "Required -Kjønn = Mann",
+        "dependsOn": null,
+        "values": [
+          "Mann"
+        ]
+      },
+      "disagreements": [],
+      "label": "Required filled -Kjønn",
+      "type": "radio",
+      "seenBy": [
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": [
+    {
+      "what": "step 2 and after",
+      "reason": "the walk stopped: test-value-refused: the step did not move on after the test values were typed"
+    }
+  ]
+}

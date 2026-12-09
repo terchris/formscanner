@@ -1,0 +1,63 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "unsure",
+    "detail": "fields shown, but no way on was found in the form's area",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "r2506640caf9e4990973f4b5c171fd01b",
+        "required": false,
+        "choices": [
+          {
+            "value": "Ja",
+            "label": "Ja"
+          },
+          {
+            "value": "Nei",
+            "label": "Nei"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+      "value": "Ja"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "1. Er du frivillig i Røde Kors Hjelpekorps? Enkeltvalg.",
+      "value": "Nei"
+    }
+  ],
+  "notes": []
+}

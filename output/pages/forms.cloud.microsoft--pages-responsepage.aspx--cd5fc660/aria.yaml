@@ -1,0 +1,98 @@
+### frame https://forms.cloud.microsoft/pages/responsepage.aspx
+- main "Påmelding til kurs - Agder Røde Kors":
+  - button "Skjemameny":
+    - img
+  - heading "Påmelding til kurs - Agder Røde Kors" [level=1]
+  - text: "I forbindelse med at Ressurssystemet ikke er tilgjengelig, har vi opprettet et alternativt påmeldingsskjema til kurs i Agder. Merk at kurs arrangert av Kristiansand Røde Kors har egen påmelding:"
+  - link "https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81tLmGI1MNRlOtTcs-ln0Bs9UNk1JNkhQNEpVU1dTSjVNTlROM0RRQkYyMy4u&route=shorturl":
+    - /url: https://forms.office.com/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81tLmGI1MNRlOtTcs-ln0Bs9UNk1JNkhQNEpVU1dTSjVNTlROM0RRQkYyMy4u&route=shorturl
+  - text: Er det kurs du savner på listen - ta kontakt med Ellen på distriktskontoret
+  - link "ellen.rekdal@redcross.no":
+    - /url: mailto:ellen.rekdal@redcross.no
+  - text: . Når du sender inn dette skjemaet, vil det ikke automatisk samle inn opplysninger som navn og e-postadresse, med mindre du oppgir det selv. Obligatorisk
+  - heading "1. Navn" [level=2]
+  - log
+  - textbox "1. Navn":
+    - /placeholder: Skriv inn svaret
+  - heading "2. Telefonnummer" [level=2]
+  - log
+  - textbox "2. Telefonnummer":
+    - /placeholder: Skriv inn et heltall.
+  - heading "3. E-postadresse" [level=2]
+  - log
+  - textbox "3. E-postadresse":
+    - /placeholder: Skriv inn en e-postadresse.
+  - heading "4. Postnummer" [level=2]
+  - log
+  - text: Bruks kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "4. Postnummer Bruks kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Skriv inn et heltall.
+  - heading "5. Fødselsår" [level=2]
+  - log
+  - text: Bruks kun til rapporter i forbindelse med offentlig tilskudd
+  - textbox "5. Fødselsår Bruks kun til rapporter i forbindelse med offentlig tilskudd":
+    - /placeholder: Skriv inn et heltall.
+  - heading "6. Kjønn" [level=2]
+  - log
+  - text: Brukes kun til rapporter i forbindelse med offentlig tilskudd
+  - radiogroup "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd":
+    - radio "Kvinne"
+    - text: Kvinne
+    - radio "Mann"
+    - text: Mann
+    - radio "Annet svar"
+    - img
+    - textbox "Annet svar":
+      - /placeholder: Annet
+  - heading "7. Relasjonsnummer (Hvis du vet hva dette er)" [level=2]
+  - log
+  - textbox "7. Relasjonsnummer (Hvis du vet hva dette er)":
+    - /placeholder: Skriv inn et heltall.
+  - heading "8. Lokalforening" [level=2]
+  - log
+  - button "8. Lokalforening": Velg svaret ditt
+  - heading "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov)" [level=2]
+  - log
+  - radiogroup "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov)":
+    - radio "Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00"
+    - text: Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00
+    - radio "Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21"
+    - text: Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21
+    - radio "Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18"
+    - text: Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18
+    - radio "Startkurs Arendal Røde Kors/Longum 4.januar kl 18"
+    - text: Startkurs Arendal Røde Kors/Longum 4.januar kl 18
+    - radio "Startkurs Arendal Røde Kors/Longum 25.januar kl 18"
+    - text: Startkurs Arendal Røde Kors/Longum 25.januar kl 18
+    - radio "Temakurs migrasjon Arendal Røde Kors/Longum kl 18"
+    - text: Temakurs migrasjon Arendal Røde Kors/Longum kl 18
+    - radio "Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18"
+    - text: Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18
+    - radio "Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18"
+    - text: Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18
+    - radio "Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18"
+    - text: Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18
+    - radio "Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18"
+    - text: Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18
+  - heading "10. Annen relevant informasjon" [level=2]
+  - log
+  - textbox "10. Annen relevant informasjon":
+    - /placeholder: Skriv inn svaret
+  - text: Du kan skrive ut en kopi av svaret ditt etter at du har sendt inn
+  - button "Send"
+  - text: Utlever aldri passordet ditt.
+  - link "Rapporter misbruk"
+  - link "Microsoft 365"
+  - contentinfo:
+    - text: Dette innholdet opprettes av skjemaeieren. Data du sender inn blir sendt til skjemaeieren. Microsoft er ikke ansvarlige for personvernet eller sikkerhetspraksisene til kundene deres, inkludert de som eier dette skjemaet. Oppgi aldri passordet ditt.
+    - link "Microsoft Forms"
+    - text: "| KI-genererte undersøkelser, tester og avstemninger enkelt"
+    - link "Opprett mitt eget skjema"
+    - link "Personvern og informasjonskapsler":
+      - /url: https://www.rodekors.no/om/personvern/
+    - text: "|"
+    - link "Personvern for brukeres helseopplysninger":
+      - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+    - text: "|"
+    - link "Bruksvilkår":
+      - /url: https://go.microsoft.com/fwlink/?linkid=866263

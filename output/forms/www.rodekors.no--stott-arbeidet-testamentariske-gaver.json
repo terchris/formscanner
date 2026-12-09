@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--stott-arbeidet-testamentariske-gaver",
+  "formUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+  "rows": [
+    9
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/"
+  ],
+  "platform": "episerver-forms",
+  "platformFormId": null,
+  "title": "Arv og testamentariske gaver til R&#248;de Kors - Røde Kors",
+  "read": {
+    "at": "2026-12-09T14:30:37.538Z",
+    "finalUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fornavn",
+      "formId": "__field_38952",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "__field_38953",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "telefon",
+      "formId": "__field_58242",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefon",
+      "type": "number",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "adresse",
+      "formId": "__field_58391",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Adresse",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "__field_38955",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "personlig_melding",
+      "formId": "__field_38956",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Personlig melding",
+      "type": "textarea",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_vil_gjerne_ha_tilsendt_mer_informasjon",
+      "formId": "__field_58241",
+      "required": false,
+      "choices": [
+        {
+          "value": "Jeg vil gjerne ha tilsendt mer informasjon",
+          "label": "Jeg vil gjerne ha tilsendt mer informasjon"
+        },
+        {
+          "value": "Jeg vil gjerne at dere kontakter meg",
+          "label": "Jeg vil gjerne at dere kontakter meg"
+        },
+        {
+          "value": "Jeg ønsker gratis advokathjelp for å skrive testament",
+          "label": "Jeg ønsker gratis advokathjelp for å skrive testament"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg vil gjerne ha tilsendt mer informasjon",
+      "type": "checkboxes",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_vil_gjerne_at_dere_kontakter_meg",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg vil gjerne at dere kontakter meg",
+      "type": "checkbox",
+      "seenBy": [
+        "snapshot"
+      ]
+    },
+    {
+      "name": "jeg_onsker_gratis_advokathjelp_for_a_skrive_test",
+      "formId": null,
+      "required": null,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg ønsker gratis advokathjelp for å skrive testament",
+      "type": "checkbox",
+      "seenBy": [
+        "snapshot"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "__FormGuid",
+      "value": "2dcaad5f-eb6e-46c1-9119-d38ee9410720",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__FormHostedPage",
+      "value": "84593",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__FormLanguage",
+      "value": "no",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__FormCurrentStepIndex",
+      "value": "0",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__FormSubmissionId",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "__RequestVerificationToken",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "fid",
+      "value": "84593",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

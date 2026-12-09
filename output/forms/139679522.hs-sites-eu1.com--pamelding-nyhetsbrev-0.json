@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "key": "139679522.hs-sites-eu1.com--pamelding-nyhetsbrev-0",
+  "formUrl": "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0",
+  "rows": [
+    19
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/nyhetsbrev/"
+  ],
+  "platform": "hubspot",
+  "platformFormId": "26e90439-54d1-4356-a067-f8f2a69cc016",
+  "title": "påmelding nyhetsbrev",
+  "read": {
+    "at": "2026-12-09T14:36:07.466Z",
+    "finalUrl": "https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "definition",
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Send\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "lastname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn",
+      "type": "text",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "email",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "jeg_godtar_a_motta_markedsforing_og_informasjon",
+      "formId": "LEGAL_CONSENT.subscription_type_234463203",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg godtar å motta markedsføring og informasjon fra Røde Kors Tøy og tekstil AS, og samtykker til at selskapet kan lagre og behandle mine personopplysninger.",
+      "type": "consent",
+      "seenBy": [
+        "definition",
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "hs_context",
+      "value": "{\"embedAtTimestamp\":\"1796826967894\",\"formDefinitionUpdatedAt\":\"1769076180242\",\"lang\":\"no-no\",\"legalConsentOptions\":\"{\\\"communicationConsentCheckboxes\\\":[{\\\"communicationTypeId\\\":234463203,\\\"label\\\":\\\"<p>Jeg godtar å motta markedsføring og informasjon fra Røde Kors Tøy og tekstil AS, og samtykker til at selskapet kan lagre og behandle mine personopplysninger.</p>\\\",\\\"required\\\":true}],\\\"legitimateInterestLegalBasis\\\":\\\"LEGITIMATE_INTEREST_PQL\\\",\\\"communicationConsentText\\\":\\\"<p>Jeg samtykker til at Røde Kors Tøy og tekstil AS bruker min e-postadresse til å sende meg nyhetsbrev med markedsføring og informasjon om bruk og gjenbruk av klær, om tøyinnsamling og om arbeidet til Røde Kors. Jeg samtykker også til at Røde Kors Tøy og tekstil AS behandler personopplysningene mine i tråd med <a href=\\\\\\\"https://www.rodekors.no/tekstil-personvern\\\\\\\" target=\\\\\\\"_blank\\\\\\\" rel=\\\\\\\"noopener\\\\\\\">personvernerklæringen</a>.</p>\\\",\\\"processingConsentType\\\":\\\"IMPLICIT\\\",\\\"processingConsentText\\\":\\\"<p>♻♻♻</p>\\\",\\\"processingConsentCheckboxLabel\\\":\\\"<p>Jeg tillater at Røde Kors Tøy og tekstil AS kan lagre og behandle mine personopplysninger.</p>\\\",\\\"privacyPolicyText\\\":\\\"<p>Du kan enkelt trekke tilbake samtykket i nyhetsbrevet du mottar, eller ved å sende en <a href=\\\\\\\"mailto:tekstil@redcross.no\\\\\\\" rel=\\\\\\\"noopener\\\\\\\">e-post</a>.</p>\\\",\\\"isLegitimateInterest\\\":false}\",\"notifyHubSpotOwner\":\"true\",\"userAgent\":\"formscanner/0.1.0\",\"pageTitle\":\"påmelding nyhetsbrev\",\"pageUrl\":\"https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0\",\"pageId\":\"85030935754\",\"isHubSpotCmsGeneratedPage\":true,\"canonicalUrl\":\"https://139679522.hs-sites-eu1.com/påmelding-nyhetsbrev-0\",\"contentType\":\"landing-page\",\"hutk\":\"7fee9a9cf8e1555185fa6f5ea40d464b\",\"__hsfp\":\"bbf9803fd6eb4f210fef9af373b158d6\",\"__hssc\":\"205882892.1.1796826968669\",\"__hstc\":\"205882892.7fee9a9cf8e1555185fa6f5ea40d464b.1796826968668.1796826968668.1796826968668.1\",\"formTarget\":\"#hs_form_target_widget_1699606603485\",\"formInstanceId\":\"2951\",\"pageName\":\"påmelding nyhetsbrev\",\"boolCheckBoxFields\":\"LEGAL_CONSENT.subscription_type_234463203\",\"rumScriptExecuteTime\":313.5,\"rumTotalRequestTime\":432.40000000596046,\"rumTotalRenderTime\":461.40000000596046,\"rumServiceResponseTime\":118.90000000596046,\"rumFormRenderTime\":29.099999994039536,\"connectionType\":\"4g\",\"firstContentfulPaint\":0,\"largestContentfulPaint\":0,\"locale\":\"no-no\",\"timestamp\":1796826968675,\"originalEmbedContext\":{\"portalId\":\"139679522\",\"formId\":\"26e90439-54d1-4356-a067-f8f2a69cc016\",\"region\":\"eu1\",\"target\":\"#hs_form_target_widget_1699606603485\",\"isBuilder\":false,\"isTestPage\":false,\"isPreview\":false,\"formInstanceId\":\"2951\",\"formsBaseUrl\":\"/_hcms/forms\",\"css\":\"\",\"redirectUrl\":\"https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/artikler/takk\",\"isMobileResponsive\":true,\"pageName\":\"påmelding nyhetsbrev\",\"pageId\":\"85030935754\",\"contentType\":\"landing-page\",\"formData\":{\"cssClass\":\"hs-form stacked hs-custom-form\"},\"isCMSModuleEmbed\":true},\"correlationId\":\"e37bcf6b-0490-4aad-9e8c-93b1e59a8c07\",\"renderedFieldsIds\":[\"firstname\",\"lastname\",\"email\",\"LEGAL_CONSENT.subscription_type_234463203\"],\"captchaStatus\":\"NOT_APPLICABLE\",\"emailResubscribeStatus\":\"NOT_APPLICABLE\",\"isInsideCrossOriginFrame\":false,\"source\":\"forms-embed-1.11666\",\"sourceName\":\"forms-embed\",\"sourceVersion\":\"1.11666\",\"sourceVersionMajor\":\"1\",\"sourceVersionMinor\":\"11666\",\"allPageIds\":{\"embedContextPageId\":\"85030935754\",\"analyticsPageId\":\"85030935754\",\"contentPageId\":85030935754,\"contentAnalyticsPageId\":\"85030935754\"},\"_debug_embedLogLines\":[{\"clientTimestamp\":1796826967942,\"level\":\"INFO\",\"message\":\"Retrieved customer callbacks used on embed context: [\\\"getExtraMetaDataBeforeSubmit\\\"]\"},{\"clientTimestamp\":1796826967942,\"level\":\"INFO\",\"message\":\"Retrieved pageContext values which may be overriden by the embed context: {\\\"pageTitle\\\":\\\"påmelding nyhetsbrev\\\",\\\"pageUrl\\\":\\\"https://139679522.hs-sites-eu1.com/p%C3%A5melding-nyhetsbrev-0\\\",\\\"userAgent\\\":\\\"formscanner/0.1.0\\\",\\\"pageId\\\":\\\"85030935754\\\",\\\"contentAnalyticsPageId\\\":\\\"85030935754\\\",\\\"contentPageId\\\":85030935754,\\\"isHubSpotCmsGeneratedPage\\\":true}\"},{\"clientTimestamp\":1796826967943,\"level\":\"INFO\",\"message\":\"Retrieved countryCode property from normalized embed definition response: \\\"NO\\\"\"},{\"clientTimestamp\":1796826968672,\"level\":\"INFO\",\"message\":\"Retrieved analytics values from API response which may be overriden by the embed context: {\\\"hutk\\\":\\\"7fee9a9cf8e1555185fa6f5ea40d464b\\\",\\\"canonicalUrl\\\":\\\"https://139679522.hs-sites-eu1.com/påmelding-nyhetsbrev-0\\\",\\\"contentType\\\":\\\"landing-page\\\",\\\"pageId\\\":\\\"85030935754\\\"}\"}],\"recaptchaVersion\":\"v2\"}",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

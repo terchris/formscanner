@@ -1,0 +1,170 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "final-submit",
+    "detail": "the step's way on is \"Bekreft registrering\", a final submit",
+    "step": 3
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 2,
+        "title": null,
+        "condition": null
+      },
+      {
+        "number": 3,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": "email",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "E-post",
+        "type": "email",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "firstname",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Fornavn*",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "surname",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Etternavn*",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "phone",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Telefon (valgfritt)",
+        "type": "tel",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "consent_fields.0",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 3,
+        "condition": null,
+        "disagreements": [],
+        "label": "Jeg godtar at Røde Kors lagrer og behandler mine opplysninger for å administrere deltakelse i det digitale kurset, i henhold til personvernerklæringen.*",
+        "type": "consent",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "consent_fields.1",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 3,
+        "condition": null,
+        "disagreements": [],
+        "label": "Valgfritt: Jeg samtykker også til å bli kontaktet om frivillighet og andre måter å støtte Røde Kors på. (valgfritt)",
+        "type": "consent",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Fortsett registreringen"
+    },
+    {
+      "step": 1,
+      "what": "typed",
+      "target": "E-post",
+      "value": "formscanner-test@example.invalid"
+    },
+    {
+      "step": 1,
+      "what": "pressed",
+      "target": "Fortsett registreringen"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Fornavn*",
+      "value": "Formscanner"
+    },
+    {
+      "step": 2,
+      "what": "typed",
+      "target": "Etternavn*",
+      "value": "Test"
+    },
+    {
+      "step": 2,
+      "what": "pressed",
+      "target": "Neste"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "key": "rodekors.webinargeek.com--forstehjelpskurs",
+  "formUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+  "rows": [
+    27
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/forstehjelp/kurs/"
+  ],
+  "platform": "webinargeek",
+  "platformFormId": null,
+  "title": "Digitalt førstehjelpskurs - 1 time",
+  "read": {
+    "at": "2026-12-09T14:37:26.711Z",
+    "finalUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+    "httpStatus": 200,
+    "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Bekreft registrering\", a final submit",
+        "step": 3
+      }
+    },
+    "typedTestValues": true
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 2,
+      "title": null,
+      "condition": null
+    },
+    {
+      "number": 3,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "e_post",
+      "formId": "email",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "fornavn",
+      "formId": "firstname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn*",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "surname",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn*",
+      "type": "text",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "telefon_valgfritt",
+      "formId": "phone",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefon (valgfritt)",
+      "type": "tel",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "obligatorisk_jeg_godtar_at_rode_kors_lagrer_og_b",
+      "formId": "consent_fields.0",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": null,
+      "disagreements": [],
+      "label": "Obligatorisk: Jeg godtar at Røde Kors lagrer og behandler mine opplysninger for å administrere min deltakelse på det digitale kurset. Dette vil være i henhold til Røde Kors sin personvernerklæring, spesifikt det som gjelder deltakelse på arrangement i regi av Røde Kors.*",
+      "type": "consent",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "valgfritt_jeg_samtykker_ogsa_til_a_bli_kontaktet",
+      "formId": "consent_fields.1",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": null,
+      "disagreements": [],
+      "label": "Valgfritt: Jeg samtykker også til å bli kontaktet om frivillighet og andre måter å støtte Røde Kors på. (valgfritt)",
+      "type": "consent",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "valgfritt_jeg_vil_melde_meg_pa_nyhetsbrev_for_a",
+      "formId": "consent_fields.2",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 3,
+      "condition": null,
+      "disagreements": [],
+      "label": "Valgfritt: Jeg vil melde meg på nyhetsbrev for å få informasjon om Røde Kors (valgfritt)",
+      "type": "checkbox",
+      "seenBy": [
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [],
+  "notRead": []
+}

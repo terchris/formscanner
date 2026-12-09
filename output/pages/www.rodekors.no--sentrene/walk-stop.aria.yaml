@@ -1,0 +1,200 @@
+### frame https://www.rodekors.no/sentrene/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - navigation:
+    - link "Røde Kors Sentrene":
+      - /url: /sentrene/
+      - img "Røde Kors"
+    - list:
+      - listitem:
+        - link "Eidene":
+          - /url: /sentrene/eidene/
+      - listitem:
+        - link "Haraldvigen":
+          - /url: /sentrene/haraldvigen/
+      - listitem:
+        - link "Merket":
+          - /url: /sentrene/merket/
+      - listitem:
+        - link "Om Røde Kors Sentrene":
+          - /url: /sentrene/om/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /sentrene/kontakt-sentrene/
+      - listitem:
+        - link "Røde Kors":
+          - /url: /
+- main:
+  - heading "Velkommen til Røde Kors Sentrene AS" [level=1]
+  - figure "Røde Kors Sentrene. Gode opplevelser for store og små.":
+    - img "To barn husker"
+    - text: Røde Kors Sentrene. Gode opplevelser for store og små.
+  - heading "Velkommen til Røde Kors Sentrene AS" [level=1]
+  - paragraph:
+    - img "Røde Kors Sentrene logo"
+  - heading "Vårt hovedformål er å tilby opphold for ulike grupper og personer som har behov for tilrettelegging." [level=2]
+  - paragraph: I tillegg har vi gode tilbud til bedrifter, organisasjoner, foreninger og private, hvor aktiviteter, opplevelser, overnatting og mat står i fokus. Bruk av sentrenes ulike aktiviteter og det å komme ut og bruke naturen er sentrene viktigste verktøy!
+  - paragraph: Hver gang man benytter seg av tilbudene på sentrene våre, bidrar man også til det humanitære arbeidet som vi gjør her – og er med på å gjøre en forskjell!
+  - heading "Vårt mål er å skape gode opplevelser for alle!" [level=2]
+  - paragraph: Røde Kors Sentrene består av tre sentre; Eidene i Vestfold, Merket i Valdres og Haraldvigen utenfor Kristiansand. Under finner du en oversikt over hva de ulike sentrene tilbyr.
+  - heading "Nybygg på Eidene" [level=2]
+  - paragraph: 1. august 2025 åpnet vi vårt nye overnattingsbygg - "Nye Søndre". Bygget består av 26 rom med bad, en stor oppholdsstue, samt en stor sydvent terrasse. Bygget er i tre etasjer med alle fasiliteter, miljøtilpasninger av tekniske installasjoner og alle utvendige takflater består av integrert solcellepanel! Vi gleder oss til å ta i mot både tidligere og nye gjestegrupper, og vise frem vårt flotte nybygg! Velkommen!
+  - paragraph:
+    - img "IMG_2199.jpeg"
+  - paragraph:
+    - img "wp-wp-content_uploads_2017_06_Miljfyrtarn-norsk-farger 2.png"
+    - text: Røde Kors Sentrene - Eidene og Haraldvigen ble sertifisert som Miljøfyrtårn 2024.
+  - img "kanopadling på eidene, sjø og svaberg"
+  - heading "Eidene på Tjøme" [level=2]:
+    - link "Eidene på Tjøme":
+      - /url: /sentrene/eidene/
+      - strong: Eidene på Tjøme
+  - paragraph: Eidene ligger usjenert og vakkert til på Tjøme i Vestfold. Vi tilbyr opphold til grupper for private, bedrifter, foreninger og lag.
+  - heading "Eidene tilbud og fasiliteter" [level=2]
+  - button "Helge-aktivitetsgrupper, egne leire og andre tilrettelagte opphold +"
+  - button "Kurs og konferanse +"
+  - button "Bryllup, selskaper og catering +"
+  - button "Aktiviteter og opplegg +"
+  - button "Andre typer opphold +"
+  - button "Fasiliteter +"
+  - img "Graskog og skiløype, snå solnedgang"
+  - heading "Merket i Valdres" [level=2]:
+    - link "Merket i Valdres":
+      - /url: /sentrene/merket/
+      - strong: Merket i Valdres
+  - paragraph: Sentralt plassert i Tisleidalen finner du Røde Kors Sentrene AS - Merket. Et overnattingssted med lange tradisjoner og et historisk sus over tunet.
+  - heading "Merket tilbud og fasiliteter" [level=2]
+  - button "Tilrettelagte opphold og egne leire +"
+  - button "Kurs og konferanser +"
+  - button "Bryllup, selskaper, firmafester og catering +"
+  - button "Aktiviteter og opplegg +"
+  - button "Andre type opphold +"
+  - button "Fasiliteter +"
+  - heading "Haraldvigen – Indre Kalvøy utenfor Kristiansand" [level=2]:
+    - link "Haraldvigen – Indre Kalvøy utenfor Kristiansand":
+      - /url: /sentrene/haraldvigen/
+      - strong: Haraldvigen – Indre Kalvøy utenfor Kristiansand
+  - paragraph: På en øy rett utenfor Kristiansand ligger Røde Kors Sentrene, Haraldvigen. Vi har mer enn 55 års erfaring med leirskoledrift, og med et maritimt fokus på alle aktiviteter.
+  - heading "Haraldvigen tilbud og fasiliteter" [level=2]
+  - button "Leirskole +"
+  - button "Feriekoloni +"
+  - button "Bedrifts events +"
+  - button "Aktiviteter og opplegg +"
+  - button "Andre tilrettelagte opphold +"
+  - button "Fasiliteter +"
+  - heading "Eidene tilbud og fasiliteter" [level=2]
+  - button "Opphold +"
+  - button "Kurs og konferanse +"
+  - button "Bryllup, selskaper og catering +"
+  - button "Fasiliteter +"
+  - heading "Kontakt Røde Kors Sentrene" [level=2]
+  - complementary: Send oss gjerne en uforpliktende forespørsel eller annen henvendelse.
+  - text: Velg senter
+  - combobox "Velg senter":
+    - option "Velg sted" [disabled]
+    - option "Eidene"
+    - option "Haraldvigen"
+    - option "Merket"
+    - option "Administrasjonen" [selected]
+  - text: Hva det gjelder
+  - combobox "Hva det gjelder":
+    - option "Velg" [disabled]
+    - option "Konferanse/møter"
+    - option "Bryllup"
+    - option "Selskap"
+    - option "Catering"
+    - option "Tilrettelagte leire"
+    - option "Helgeavlastning"
+    - option "Leirskole"
+    - option "Feriekoloni"
+    - option "Andre typer opphold"
+    - option "Annet" [selected]
+  - text: Antall personer
+  - spinbutton "Antall personer"
+  - group "Dato":
+    - text: Dato Start
+    - textbox "Start":
+      - /placeholder: Fra
+    - text: ": Slutt"
+    - textbox "Slutt"
+  - text: Navn
+  - textbox "Navn":
+    - /placeholder: Ditt navn
+  - text: Telefon
+  - spinbutton "Telefon"
+  - text: E-post
+  - textbox "E-post":
+    - /placeholder: kari@nordmann.no
+  - text: Personlig melding
+  - textbox "Personlig melding":
+    - /placeholder: Maks 500 tegn
+  - paragraph:
+    - text: Jeg har lest
+    - link "personvernerklæringen":
+      - /url: /sentrene/personvernregler-rks/
+    - text: og samtykker til at Røde Kors Sentrene AS behandler mine opplysninger.
+  - group:
+    - radio "Jeg samtykker" [checked]
+    - text: Jeg samtykker
+  - button "Send inn"
+- contentinfo:
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - paragraph:
+    - strong: Røde Kors Senterne - Eidene - Tjøme
+    - text: "Telefon: 33 30 32 32 E-post:"
+    - link "booking@eidene.no":
+      - /url: mailto:booking@eidene.no
+    - link "Følg Eidene på facebook":
+      - /url: https://www.facebook.com/RKEidene/
+  - paragraph:
+    - strong: Røde Kors Sentrene - Merket - Valdres
+    - text: "Telefon: 61 36 29 00 E-post:"
+    - link "booking@merket.no":
+      - /url: mailto:booking@merket.no
+    - link "Følg Merket på facebook":
+      - /url: https://www.facebook.com/HeiaMerket/
+  - paragraph:
+    - strong: Røde Kors Sentrene - Haraldvigen - Kristiansand
+    - text: "Telefon: 38 10 30 80 E-post:"
+    - link "booking@haraldvigen.no":
+      - /url: mailto:haraldvigen@redcross.no
+    - link "Følg Haraldvigen på facebook":
+      - /url: https://www.facebook.com/HeiaHaraldvigen
+  - paragraph:
+    - strong: Røde Kors Sentrene AS - Hovedkontor - Oslo
+    - text: "Telefon: 22 05 40 00"
+  - list:
+    - listitem:
+      - link "Personvern Røde Kors Sentrene":
+        - /url: /sentrene/personvernregler-rks/
+    - listitem:
+      - link "Røde Kors nettsider":
+        - /url: /
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

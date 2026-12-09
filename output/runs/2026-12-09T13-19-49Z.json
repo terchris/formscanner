@@ -1,0 +1,737 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T13:19:49.971Z",
+  "finished": "2026-12-09T13:24:24.441Z",
+  "forms": [
+    {
+      "key": "rodekors.service-now.com--ffa--22d4c55f",
+      "formUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+      "at": "2026-12-09T13:19:50.071Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
+      "platform": "servicenow",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://rodekors.service-now.com/ffa",
+          "controls": 96
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-1.html",
+        "walk-2.html"
+      ],
+      "scrubbed": {
+        "tokens": 8,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/widget/65b15f181b23f410a78ca75ee54bcb73",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/xmlhttp.do",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/widget/65b15f181b23f410a78ca75ee54bcb73",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "test-value-refused",
+          "detail": "the step did not move on after the test values were typed",
+          "step": 2
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i det lokale hjelpeapparat"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Frivillig i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Som privatperson"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Ja"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Frivillig i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Ansatt i organisasjon/lag"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
+            "value": "Som privatperson"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Har familien minst ett barn mellom 6 og 13 år?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Har familien hatt økonomiske utfordringer i 3 år eller mer?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Klarer familien seg selv uten behov for tett oppfølging fra våre frivillige?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 1,
+            "what": "chose",
+            "target": "Required filled -Skal familien delta på andre tilsvarende aktiviteter?",
+            "value": "Nei"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Kjønn",
+            "value": "Mann"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Kjønn",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Kjønn",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Mann",
+            "value": "Mann"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Mann",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Mann",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Barn",
+            "value": "Barn"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Barn",
+            "value": "Partner"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Barn",
+            "value": "Annet"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Ja"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Ja",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Kjønn",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Kjønn",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Har personen fysiske utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Required filled -Har personen psykiske eller andre type utfordringer hvor det er behov for tilpasninger under oppholdet?",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "genderinput_1",
+            "value": "Kvinne"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "genderinput_1",
+            "value": "Ikke-binær"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "relationinput_1",
+            "value": "Partner"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "relationinput_1",
+            "value": "Annet"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "physicalinput_1",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "mentalinput_1",
+            "value": "Nei"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Fornavn",
+            "value": "Formscanner"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Etternavn",
+            "value": "Test"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Alder",
+            "value": "10"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til fysiske utfordinger",
+            "value": "Formscanner Test"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Spesifiser eventuelle behov for tilrettelegging knyttet til psykiske eller andre utfordringer",
+            "value": "Formscanner Test"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "E-post",
+            "value": "formscanner-test@example.invalid"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Gjenta e-postadressen",
+            "value": "formscanner-test@example.invalid"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Telefon",
+            "value": "00000000"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Postnummer",
+            "value": "0001"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Adresse",
+            "value": "Testveien 1"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    },
+    {
+      "key": "www.rodekors.no--bli-medlem",
+      "formUrl": "https://www.rodekors.no/bli-medlem/",
+      "at": "2026-12-09T13:23:50.476Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://www.rodekors.no/bli-medlem/",
+      "platform": "rodekors-script",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://www.rodekors.no/bli-medlem/",
+          "controls": 9
+        },
+        {
+          "url": "https://policy.app.cookieinformation.com/cookiesharingiframe.html",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-3.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-3.html"
+      ],
+      "scrubbed": {
+        "tokens": 0,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        },
+        {
+          "method": "POST",
+          "url": "https://pagead2.googlesyndication.com/ccm/collect",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Betal med\nvipps\", a final submit",
+          "step": 3
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "/^Meg selv$/i"
+          },
+          {
+            "step": 2,
+            "what": "opened",
+            "target": "/^Voksen\\s*300 kr$/i"
+          }
+        ],
+        "notes": [
+          "not opened: \"Ung (13-30 år)\" (taken to lead to the same payment step) (a second branch needs a second visit; one visit per run)"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "key": "rodekors.webinargeek.com--forstehjelpskurs",
+      "formUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "at": "2026-12-09T13:24:07.586Z",
+      "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "platform": "webinargeek",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://rodekors.webinargeek.com/forstehjelpskurs",
+          "controls": 1
+        }
+      ],
+      "shadowRoots": 2,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-3.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-3.html"
+      ],
+      "scrubbed": {
+        "tokens": 2,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://o4507763401424896.ingest.de.sentry.io/api/4507782132531280/envelope/",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "unsure",
+          "detail": "the step did not move on, and there was nothing left to fill",
+          "step": 3
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Fortsett registreringen"
+          },
+          {
+            "step": 1,
+            "what": "typed",
+            "target": "E-post",
+            "value": "formscanner-test@example.invalid"
+          },
+          {
+            "step": 1,
+            "what": "pressed",
+            "target": "Fortsett registreringen"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Fornavn*",
+            "value": "Formscanner"
+          },
+          {
+            "step": 2,
+            "what": "typed",
+            "target": "Etternavn*",
+            "value": "Test"
+          },
+          {
+            "step": 2,
+            "what": "pressed",
+            "target": "Neste"
+          },
+          {
+            "step": 3,
+            "what": "pressed",
+            "target": "Fortsett registreringen"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

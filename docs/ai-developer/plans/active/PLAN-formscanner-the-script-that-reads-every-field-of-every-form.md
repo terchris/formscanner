@@ -2,10 +2,11 @@
 schema: urb-plan/1
 kind: plan
 ref: formscanner-the-script-that-reads-every-field-of-every-form
-status: backlog
+status: active
 owner: formscanner
 created: 2026-12-09
 investigation: how-does-formscanner-read-every-field-of-every-form-in-input
+started: 2026-12-09
 ---
 
 # formscanner: the script that reads every field of every form
@@ -50,15 +51,21 @@ What it builds on, by the investigation's labels:
   Never a real person's name, address or number.
 - **Politeness:** one visit per FormURL per run, 8 s between forms, at most one browser page open at a time.
 
+### Decided while building
+
+- **Q17 = "b"** (Terje, 2026-12-09): a Microsoft Forms owner's user id names a person and is masked everywhere as `[OWNER]`, like a token: as `"ownerId"`, in `/users/<id>/`, and wherever else the form's files name it. All five Microsoft Forms definitions carry one. The check refuses any left. (Asked because form 02's page and definition named its owner's id; the organisation's tenant id is public by design and kept.)
+
+- **Q18 = "a"** (Terje, 2026-12-09): where a form has a second branch that only a fresh page reaches, the page is loaded a second time in the same run to walk it: the giving pages' *Gi med AvtaleGiro* (`rode-kors-giver`, `nodhjelp-til-sudan`) and *bli-medlem*'s *Ung (13-30 år)*. An exception to "each URL once per run", for these second branches only. (Asked because Vipps supplies a giver's details on the Vipps path, so a giver's own fields are likely only on the AvtaleGiro path.)
+
 ## Phase 1: the project
 
-- [ ] 1.1 `package.json`, `tsconfig.json`, `src/`, Playwright pinned, `npm run scan` (all forms) and `npm run scan -- <form key>` (one form)
-- [ ] 1.2 `npm test` with Vitest; the tests read saved pages from `test/fixtures/`, made from the pass of 2026-12-09 with every token replaced (phase 3's scrubber), so the tests run without the network
-- [ ] 1.3 `.gitignore`: `node_modules/` stays ignored; `output/` is narrowed in 3.6, not here
+- [x] 1.1 `package.json`, `tsconfig.json`, `src/`, Playwright pinned, `npm run scan` (all forms) and `npm run scan -- <form key>` (one form)
+- [x] 1.2 `npm test` with Vitest; the tests read saved pages from `test/fixtures/`, made from the pass of 2026-12-09 with every token replaced (phase 3's scrubber), so the tests run without the network
+- [x] 1.3 `.gitignore`: `node_modules/` stays ignored; `output/` is narrowed in 3.6, not here
 
 ## Phase 2: the schema
 
-- [ ] 2.1 `output/schema/form.schema.json` (JSON Schema). For each form:
+- [x] 2.1 `output/schema/form.schema.json` (JSON Schema). For each form:
   - FormURL, form key, the rows it came from, platform, platform form id;
   - when it was read, and how (definition, HTML, snapshot, walk);
   - its fields, its hidden fields, and what could not be read.
@@ -68,58 +75,59 @@ What it builds on, by the investigation's labels:
   - the Norwegian label, type, required, choices, length limit;
   - the condition that shows it, the step it is on;
   - which source each value came from.
-- [ ] 2.2 A check that every file in `output/forms/` meets the schema, run by `npm run scan` before it ends and by `npm test`
+- [x] 2.2 A check that every file in `output/forms/` meets the schema, run by `npm run scan` before it ends and by `npm test`
 
 ## Phase 3: the visit and the pages
 
-- [ ] 3.1 One visit per FormURL: final address, status, redirects; `raw.html` (as the server sent it), `rendered.html` (after scripts, **with shadow roots**), `aria.yaml` (every frame); the client name `formscanner/<version>`, browser-like for Webinargeek only (D7)
-- [ ] 3.2 D8: from a landing page (ServiceNow *varsle*, eqtiming), follow the one link that leads to the form; stop at a login (D16)
-- [ ] 3.3 The definitions:
+- [x] 3.1 One visit per FormURL: final address, status, redirects; `raw.html` (as the server sent it), `rendered.html` (after scripts, **with shadow roots**), `aria.yaml` (every frame); the client name `formscanner/<version>`, browser-like for Webinargeek only (D7)
+- [x] 3.2 D8: from a landing page (ServiceNow *varsle*, eqtiming), follow the one link that leads to the form; stop at a login (D16)
+- [x] 3.3 The definitions:
   - Microsoft Forms: `runtimeForms`, through `prefetchFormUrl` or built from the platform form id; tried on all five, and what does not answer is written down;
   - HubSpot: through the `forms-eu1` redirect;
   - Typeform: `"fields"` in the page.
-- [ ] 3.4 The scrubber: every session or form token and every script nonce replaced by `[TOKEN]` / `[NONCE]` before a page is written, and a check that refuses to write a page with anything token-like left; it covers the 14 + 7 pages of 2026-12-09
-- [ ] 3.5 `runs/<date>.json`: per form, what the visit did, what it clicked and typed, and every request that left the browser that was not a GET (gap 18), so the forms' owners can find anything saved
-- [ ] 3.6 `.gitignore` narrowed: `output/` is committed once the scrubber's check passes on every page
+- [x] 3.4 The scrubber: every session or form token and every script nonce replaced by `[TOKEN]` / `[NONCE]` before a page is written, and a check that refuses to write a page with anything token-like left; it covers the 14 + 7 pages of 2026-12-09
+- [x] 3.5 `runs/<date>.json`: per form, what the visit did, what it clicked and typed, and every request that left the browser that was not a GET (gap 18), so the forms' owners can find anything saved
+- [x] 3.6 `.gitignore` narrowed: `output/` is committed once the scrubber's check passes on every page
 
 ## Phase 4: the readers
 
-- [ ] 4.1 Definition readers: Microsoft Forms (questions, type, required, choices from `questionInfo`, branches), HubSpot (fields and `legalConsentOptions`), Typeform (fields, choices, logic)
-- [ ] 4.2 HTML reader: Episerver Forms (`__field_`), `medlem-giro` (`data-val-required`, `data-val-length`), `bli-blodgiver` (`data-steps`), mittrodekors.no, dialogapi, ICRC; `maxlength` as length limit; hidden fields by name, value kept only when not token-like; the spam trap `hpot` and its kind left out
-- [ ] 4.3 Snapshot reader: the form's own region only (cookie banner, *Fant du det du lette etter?*, search and the other site chrome left out); the label a person sees for every field
-- [ ] 4.4 One field list per form from 4.1–4.3: matched by field id or label, each value with its source; where sources disagree, both kept and the form named in `not-read.md` as "sources disagree"
+- [x] 4.1 Definition readers: Microsoft Forms (questions, type, required, choices from `questionInfo`, branches), HubSpot (fields and `legalConsentOptions`), Typeform (fields, choices, logic)
+- [x] 4.2 HTML reader: Episerver Forms (`__field_`), `medlem-giro` (`data-val-required`, `data-val-length`), `bli-blodgiver` (`data-steps`), mittrodekors.no, dialogapi, ICRC; `maxlength` as length limit; hidden fields by name, value kept only when not token-like; the spam trap `hpot` and its kind left out
+- [x] 4.3 Snapshot reader: the form's own region only (cookie banner, *Fant du det du lette etter?*, search and the other site chrome left out); the label a person sees for every field
+- [x] 4.4 One field list per form from 4.1–4.3: matched by field id or label, each value with its source; where sources disagree, both kept and the form named in `not-read.md` as "sources disagree"
 
 ## Phase 5: the step walker
 
-- [ ] 5.1 Opens conditions and steps (D14, D17): chooses each option that shows more, clicks *Neste* / *Next* / *Gi med Vipps* / *AvtaleGiro*, takes a snapshot at every step; each field records its step and the choice that showed it
-- [ ] 5.2 Types the test values of `src/testvalues.ts` only where a step will not open otherwise (D15); a field that refuses them is written down, and the walk stops there (gap 19)
-- [ ] 5.3 The stops (D16), each a rule with its own test:
+- [x] 5.1 Opens conditions and steps (D14, D17): chooses each option that shows more, clicks *Neste* / *Next* / *Gi med Vipps* / *AvtaleGiro*, takes a snapshot at every step; each field records its step and the choice that showed it
+- [x] 5.2 Types the test values of `src/testvalues.ts` only where a step will not open otherwise (D15); a field that refuses them is written down, and the walk stops there (gap 19)
+- [x] 5.3 The stops (D16), each a rule with its own test:
   - a final submit, by label (*Send*, *Registrer*, *Submit*, *Fullfør*, *Bekreft*, *Betal* …) and by being the last step;
   - an address at Vipps, BankID or a bank;
   - a login (a password field, or a sign-in address);
   - a CAPTCHA that asks to be solved.
 
   When unsure, it stops.
-- [ ] 5.4 A walk ends as complete, or as stopped with the reason and the step; both go into the form's file
+- [x] 5.4 A walk ends as complete, or as stopped with the reason and the step; both go into the form's file
+- [x] 5.5 Q18: a second branch (`others` of an opener: *Gi med AvtaleGiro*, *Ung (13-30 år)*) is walked on a second load of the page in the same run, recorded as such
 
 ## Phase 6: the output
 
-- [ ] 6.1 `forms/<form key>.json` for each of the 32, checked against the schema (2.2)
-- [ ] 6.2 `overview.csv`: forms across, fields down, by formscanner's field name
-- [ ] 6.3 `not-read.md`: per form, what was not read and why, including the workbook's notes from the briefing (*Agenda* given as `mittrodekors.no/innmelding`, reported not corrected)
-- [ ] 6.4 `output/README.md`, `project.md` and `priority.md` say what the script makes and how to run it
+- [x] 6.1 `forms/<form key>.json` for each of the 32, checked against the schema (2.2)
+- [x] 6.2 `overview.csv`: forms across, fields down, by formscanner's field name
+- [x] 6.3 `not-read.md`: per form, what was not read and why, including the workbook's notes from the briefing (*Agenda* given as `mittrodekors.no/innmelding`, reported not corrected)
+- [x] 6.4 `output/README.md`, `project.md` and `priority.md` say what the script makes and how to run it
 
 ## Phase 7: the first full run
 
-- [ ] 7.1 `npm run scan` over all 32 on this machine; the run's own record in `runs/`
-- [ ] 7.2 Read against the pass of 2026-12-09 and the definitions:
+- [x] 7.1 `npm run scan` over all 32 on this machine; the run's own record in `runs/`
+- [x] 7.2 Read against the pass of 2026-12-09 and the definitions:
   - Microsoft Forms 02 has its 11 questions with choices;
   - HubSpot has 3 fields and the consent;
   - Typeform has 2 questions;
   - every rodekors.no form shows more than its site chrome.
 
   Each difference is explained or fixed.
-- [ ] 7.3 Terje reads `forms/`, `overview.csv`, `not-read.md` and `runs/` (which forms got test input) before anything is committed
+- [x] 7.3 Terje reads `forms/`, `overview.csv`, `not-read.md` and `runs/` (which forms got test input) before anything is committed
 
 ## Acceptance Criteria
 

@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "key": "www.rodekors.no--bli-medlem-medlem-giro",
+  "formUrl": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+  "rows": [
+    14
+  ],
+  "linkedFrom": [],
+  "platform": "rodekors-server",
+  "platformFormId": null,
+  "title": "Bli medlem - giro - Røde Kors",
+  "read": {
+    "at": "2026-12-09T14:33:55.392Z",
+    "finalUrl": "https://www.rodekors.no/bli-medlem/medlem-giro/",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html",
+      "snapshot",
+      "walk"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "final-submit",
+        "detail": "the step's way on is \"Bli medlem\", a final submit",
+        "step": 1
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [
+    {
+      "name": "fornavn",
+      "formId": "Member.FirstName",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Fornavn *",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "etternavn",
+      "formId": "Member.LastName",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Etternavn *",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "adresse",
+      "formId": "Member.Address",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Adresse *",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "postnr_4_sifre",
+      "formId": "Member.PostalCode",
+      "required": true,
+      "choices": null,
+      "maxLength": 4,
+      "pattern": "\\d*",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Postnr (4 sifre) *",
+      "type": "postcode",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "sted",
+      "formId": "Member.City",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Sted *",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "velg_distrikt_fylke",
+      "formId": "county",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "..."
+        },
+        {
+          "value": "D011",
+          "label": "Sogn og Fjordane"
+        },
+        {
+          "value": "D012",
+          "label": "Møre og Romsdal"
+        },
+        {
+          "value": "D013",
+          "label": "Sør-Trøndelag"
+        },
+        {
+          "value": "D008",
+          "label": "Telemark"
+        },
+        {
+          "value": "D001",
+          "label": "Østfold"
+        },
+        {
+          "value": "D005",
+          "label": "Oppland"
+        },
+        {
+          "value": "D015",
+          "label": "Nordland"
+        },
+        {
+          "value": "D017",
+          "label": "Finnmark"
+        },
+        {
+          "value": "D009",
+          "label": "Rogaland"
+        },
+        {
+          "value": "D016",
+          "label": "Troms"
+        },
+        {
+          "value": "D018",
+          "label": "Agder"
+        },
+        {
+          "value": "D003",
+          "label": "Oslo"
+        },
+        {
+          "value": "D010",
+          "label": "Hordaland"
+        },
+        {
+          "value": "D002",
+          "label": "Akershus"
+        },
+        {
+          "value": "D004",
+          "label": "Hedmark"
+        },
+        {
+          "value": "D006",
+          "label": "Buskerud"
+        },
+        {
+          "value": "D007",
+          "label": "Vestfold"
+        },
+        {
+          "value": "D014",
+          "label": "Nord-Trøndelag"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Velg distrikt (fylke)",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "velg_en_lokalforening",
+      "formId": "localbranch",
+      "required": false,
+      "choices": [
+        {
+          "value": "",
+          "label": "..."
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Velg en lokalforening:",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "dag",
+      "formId": "Member.BirthDay",
+      "required": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        },
+        {
+          "value": "6",
+          "label": "6"
+        },
+        {
+          "value": "7",
+          "label": "7"
+        },
+        {
+          "value": "8",
+          "label": "8"
+        },
+        {
+          "value": "9",
+          "label": "9"
+        },
+        {
+          "value": "10",
+          "label": "10"
+        },
+        {
+          "value": "11",
+          "label": "11"
+        },
+        {
+          "value": "12",
+          "label": "12"
+        },
+        {
+          "value": "13",
+          "label": "13"
+        },
+        {
+          "value": "14",
+          "label": "14"
+        },
+        {
+          "value": "15",
+          "label": "15"
+        },
+        {
+          "value": "16",
+          "label": "16"
+        },
+        {
+          "value": "17",
+          "label": "17"
+        },
+        {
+          "value": "18",
+          "label": "18"
+        },
+        {
+          "value": "19",
+          "label": "19"
+        },
+        {
+          "value": "20",
+          "label": "20"
+        },
+        {
+          "value": "21",
+          "label": "21"
+        },
+        {
+          "value": "22",
+          "label": "22"
+        },
+        {
+          "value": "23",
+          "label": "23"
+        },
+        {
+          "value": "24",
+          "label": "24"
+        },
+        {
+          "value": "25",
+          "label": "25"
+        },
+        {
+          "value": "26",
+          "label": "26"
+        },
+        {
+          "value": "27",
+          "label": "27"
+        },
+        {
+          "value": "28",
+          "label": "28"
+        },
+        {
+          "value": "29",
+          "label": "29"
+        },
+        {
+          "value": "30",
+          "label": "30"
+        },
+        {
+          "value": "31",
+          "label": "31"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Dag",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "maned",
+      "formId": "Member.BirthMonth",
+      "required": false,
+      "choices": [
+        {
+          "value": "0",
+          "label": "Januar"
+        },
+        {
+          "value": "1",
+          "label": "Februar"
+        },
+        {
+          "value": "2",
+          "label": "Mars"
+        },
+        {
+          "value": "3",
+          "label": "April"
+        },
+        {
+          "value": "4",
+          "label": "Mai"
+        },
+        {
+          "value": "5",
+          "label": "Juni"
+        },
+        {
+          "value": "6",
+          "label": "Juli"
+        },
+        {
+          "value": "7",
+          "label": "August"
+        },
+        {
+          "value": "8",
+          "label": "September"
+        },
+        {
+          "value": "9",
+          "label": "Oktober"
+        },
+        {
+          "value": "10",
+          "label": "November"
+        },
+        {
+          "value": "11",
+          "label": "Desember"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Måned",
+      "type": "select",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "ar_4_sifre",
+      "formId": "Member.BirthYear",
+      "required": true,
+      "choices": null,
+      "maxLength": 4,
+      "pattern": "\\d*",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "År (4 sifre) *",
+      "type": "text",
+      "seenBy": [
+        "html",
+        "snapshot",
+        "walk"
+      ]
+    },
+    {
+      "name": "hvilket_medlemskap_onsker_du",
+      "formId": "Member.MembershipType",
+      "required": true,
+      "choices": [
+        {
+          "value": "Adult",
+          "label": "Voksen (300 kr)"
+        },
+        {
+          "value": "Child",
+          "label": "Barn (60 kr)"
+        },
+        {
+          "value": "Youth",
+          "label": "Ungdom (100 kr)"
+        },
+        {
+          "value": "Family",
+          "label": "Familiemedlemskap for de jeg bor sammen med (600 kr)"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Hvilket medlemskap ønsker du?",
+      "type": "radio",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "jeg_vil_melde_inn",
+      "formId": "Member.NumberOfFamilyMembers",
+      "required": false,
+      "choices": [
+        {
+          "value": "1",
+          "label": "1 person"
+        },
+        {
+          "value": "2",
+          "label": "2 personer"
+        },
+        {
+          "value": "3",
+          "label": "3 personer"
+        },
+        {
+          "value": "4",
+          "label": "4 personer"
+        },
+        {
+          "value": "5",
+          "label": "5 personer"
+        },
+        {
+          "value": "6",
+          "label": "6 personer"
+        },
+        {
+          "value": "7",
+          "label": "7 personer"
+        },
+        {
+          "value": "8",
+          "label": "8 personer"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Jeg vil melde inn",
+      "type": "select",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "fornavn_2",
+      "formId": "Member.FamilyMembers[n].FirstName",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "repeated 8 times on the page, once per person added (Member.FamilyMembers[n].FirstName)",
+        "dependsOn": null,
+        "values": []
+      },
+      "disagreements": [],
+      "label": "Fornavn *",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "etternavn_2",
+      "formId": "Member.FamilyMembers[n].LastName",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "repeated 8 times on the page, once per person added (Member.FamilyMembers[n].LastName)",
+        "dependsOn": null,
+        "values": []
+      },
+      "disagreements": [],
+      "label": "Etternavn *",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "fodsels_dd_mm_yyyy",
+      "formId": "Member.FamilyMembers[n].BirthDate",
+      "required": true,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "^\\d{2}.\\d{2}.\\d{4}$",
+      "step": 1,
+      "condition": {
+        "text": "repeated 8 times on the page, once per person added (Member.FamilyMembers[n].BirthDate)",
+        "dependsOn": null,
+        "values": []
+      },
+      "disagreements": [],
+      "label": "Fødselsdato (dd.mm.yyyy) *",
+      "type": "text",
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "telefon_8_sifre",
+      "formId": "Member.FamilyMembers[n].Phone",
+      "required": true,
+      "choices": null,
+      "maxLength": 8,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "repeated 8 times on the page, once per person added (Member.FamilyMembers[n].Phone)",
+        "dependsOn": null,
+        "values": []
+      },
+      "disagreements": [],
+      "label": "Telefon (8 sifre) *",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "snapshot"
+      ]
+    },
+    {
+      "name": "e_post",
+      "formId": "Member.FamilyMembers[n].Email",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": {
+        "text": "repeated 8 times on the page, once per person added (Member.FamilyMembers[n].Email)",
+        "dependsOn": null,
+        "values": []
+      },
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "snapshot"
+      ]
+    },
+    {
+      "name": "telefon_8_sifre_2",
+      "formId": "Member.Phone",
+      "required": true,
+      "choices": null,
+      "maxLength": 8,
+      "pattern": "^\\+?[- _0-9]+$",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "Telefon (8 sifre) *",
+      "type": "tel",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "e_post_2",
+      "formId": "Member.Email",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "E-post",
+      "type": "email",
+      "seenBy": [
+        "html",
+        "walk"
+      ]
+    }
+  ],
+  "hiddenFields": [
+    {
+      "name": "token",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "CampaignCode",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "Member.FormType",
+      "value": "Member",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "Member.LocalBranchId",
+      "value": "",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "fid",
+      "value": "76646",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "sites",
+      "value": "www.rodekors.no/",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kh",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kn",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "kac",
+      "value": "1",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": []
+}

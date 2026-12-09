@@ -1,0 +1,213 @@
+### frame https://www.rodekors.no/stott-arbeidet/underskriftskampanje/ferie-barn/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Vis ditt engasjement: signer nå!"':
+      - /url: /stott-arbeidet/underskriftskampanje/
+  - heading "Ingen barn skal grue seg til ferien" [level=1]
+  - paragraph: Flere barn i Norge lever i fattigdom. Før ferien har mange en klump i halsen - ikke sommerfugler i magen. Ingen barn skal grue seg til ferien. Signer om du er enig!
+  - paragraph
+  - 'figure "Foto til venstre: Kjersti Veel Krauss / Røde Kors. Illustrasjonsfoto til høyre: Cappi Thompson / Moment via Getty Images."':
+    - img "Barn leker i vannet og fisker ute"
+    - text: "Foto til venstre: Kjersti Veel Krauss / Røde Kors. Illustrasjonsfoto til høyre: Cappi Thompson / Moment via Getty Images."
+  - heading "Signer nå!" [level=2]
+  - text: Fornavn
+  - textbox "Fornavn"
+  - text: Etternavn *
+  - textbox "Etternavn *":
+    - /placeholder: Etternavn
+  - text: E-post *
+  - textbox "E-post *":
+    - /placeholder: E-post
+  - text: Mobiltelefon *
+  - textbox "Mobiltelefon *":
+    - /placeholder: "Skriv ditt nummer slik:  +47 xxxxxxxx"
+  - paragraph:
+    - text: Når du signerer vil Røde Kors sende deg informasjon om arbeidet for barn og unge, og kontakte deg om hvordan du kan støtte vårt arbeid. Les mer om hvordan Røde Kors
+    - link "samler inn og behandler personopplysninger her.":
+      - /url: https://www.rodekors.no/om/personvern/
+  - checkbox "Jeg vil gjerne også motta nyhetsbrev på e-post og sms"
+  - paragraph: Jeg vil gjerne også motta nyhetsbrev på e-post og sms
+  - paragraph
+  - button "Signer her"
+  - heading "Mange barn gruer seg til ferien" [level=2]
+  - paragraph: Sånn skal det ikke være. For barna handler det ikke om flyreiser eller dyre turer. Det handler om å få være med. Om å ha minner å dele og se tilbake på. Om å slippe å føle seg annerledes.
+  - paragraph: Antall barnefamilier i fattigdom øker. Dette påvirker barnas levekår og livskvalitet negativt. Når økonomien ikke strekker til, er det ofte ferie og fritid det første som ryker.
+  - 'figure "Ferie- og fritidsaktiviteter er viktig for felleskap og tilhørighet. Lavterskeltilbud er nødvendig. Illustrasjonsfoto: Mrs / Moment via Getty Images"':
+    - img "Jente ute på basketballbane"
+    - text: "Ferie- og fritidsaktiviteter er viktig for felleskap og tilhørighet. Lavterskeltilbud er nødvendig. Illustrasjonsfoto: Mrs / Moment via Getty Images"
+  - heading "Er du enig i at ingen barn skal grue seg til ferien?" [level=3]
+  - paragraph:
+    - text: Signer om du er enig og hjelp oss å spre ordet på
+    - link "Facebook her":
+      - /url: https://www.facebook.com/share.php?title=Opprop%20-%20R%C3%B8de%20Kors&u=https%3A%2F%2Fwww.rodekors.no%2Foppropferie
+    - text: . Sammen kan vi skape mer oppmerksomhet rundt denne saken og gjøre ferien bedre for barn i Norge. Ditt engasjement er viktig. Tusen takk!
+  - heading "Hva gjør Røde Kors?" [level=2]
+  - 'figure "Røde Kors arrangerer ulike aktiviteter for å gi barn og unge gode ferieopplevelser. Foto: Aleksander Båtnes / Røde Kors"':
+    - img "Dame fra Røde Kors på tur med barn i skogen"
+    - text: "Røde Kors arrangerer ulike aktiviteter for å gi barn og unge gode ferieopplevelser. Foto: Aleksander Båtnes / Røde Kors"
+  - paragraph: Røde Kors mener at alle barn og unge skal ha mulighet til å delta i fritids- og ferieaktiviteter. Vi tilbyr mange ulike aktiviteter i sommer for å gi barn en følelse av samhold og tilhørighet, og gode ferieopplevelser de kan se tilbake på.
+  - paragraph: Rundt omkring i landet arrangerer våre frivillige små og store utflukter, besøk til klatrepark, turer til besøksgård, lek i naturen og forskjellige vannaktiviteter. Vi har leiropphold for barn og tilbyr ferieopphold for barnefamilier som ellers ikke har råd til å reise på ferie. Mange av våre aktivitetshus for ungdom holdes også åpnet gjennom sommeren, hvor ungdom kan møtes, delta i ulike aktiviteter og få arbeidstrening.
+  - paragraph: I tillegg jobber vi politisk for at alle barn skal ha like muligheter til deltakelse og utvikling, uavhengig av familiens økonomiske situasjon. Vi ber blant annet myndighetene øke barnetrygden og sørge for nok gratis møteplasser og ferie- og fritidsaktiviteter.
+  - heading "Hva kan du gjøre?" [level=2]
+  - paragraph: Støtt saken ved å signere! Sammen kan vi påvirke og gjøre en forskjell for barna som gruer seg til ferien. Det betyr mye for mange.
+  - paragraph:
+    - text: For økt oppmerksomhet rundt saken,
+    - link "del på Facebook her!f_logo_RGB-Blue 30px.png":
+      - /url: https://www.facebook.com/share.php?title=Opprop%20-%20R%C3%B8de%20Kors&u=https%3A%2F%2Fwww.rodekors.no%2Foppropferie
+      - text: del på Facebook her!
+      - img "f_logo_RGB-Blue 30px.png"
+  - link "Signer nå!":
+    - /url: /link/86fbc726bb5845058bb28ea23527233f.aspx#signer
+    - text: Signer nå!
+    - img
+  - paragraph
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+

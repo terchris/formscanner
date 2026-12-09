@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "key": "signup.eqtiming.com--blodomlopet-2027-g295.61335--7e89c101",
+  "formUrl": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
+  "rows": [
+    36
+  ],
+  "linkedFrom": [
+    "https://www.rodekors.no/gi-blod/nyheter/blodomlopet/blodomlopet-akershus/"
+  ],
+  "platform": "eqtiming",
+  "platformFormId": null,
+  "title": "Blodomløpet 2027",
+  "read": {
+    "at": "2026-12-09T14:42:11.285Z",
+    "finalUrl": "https://signup.eqtiming.com/blodomlopet-2027/g295.61335?Event=Blodomlopet",
+    "httpStatus": 200,
+    "clientName": "formscanner/0.1.0",
+    "sources": [
+      "html"
+    ],
+    "walk": {
+      "result": "stopped",
+      "stoppedAt": {
+        "reason": "unsure",
+        "detail": "the step shows no form controls and no way on",
+        "step": 2
+      }
+    },
+    "typedTestValues": false
+  },
+  "steps": [
+    {
+      "number": 1,
+      "title": null,
+      "condition": null
+    }
+  ],
+  "fields": [],
+  "hiddenFields": [
+    {
+      "name": "csrftoken",
+      "value": null,
+      "tokenLike": true,
+      "seenBy": [
+        "html"
+      ]
+    },
+    {
+      "name": "cmd",
+      "value": "Signup.User_Logout",
+      "tokenLike": false,
+      "seenBy": [
+        "html"
+      ]
+    }
+  ],
+  "notRead": [
+    {
+      "what": "step 2 and after",
+      "reason": "the walk stopped: unsure: the step shows no form controls and no way on"
+    },
+    {
+      "what": "\"Meld på\" for the four other classes",
+      "reason": "not walked"
+    },
+    {
+      "what": "every field",
+      "reason": "no field was found on the pages read"
+    }
+  ]
+}

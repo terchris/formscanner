@@ -1,0 +1,318 @@
+{
+  "result": "stopped",
+  "stoppedAt": {
+    "reason": "unsure",
+    "detail": "fields shown, but no way on was found in the form's area",
+    "step": 1
+  },
+  "reading": {
+    "source": "walk",
+    "title": null,
+    "steps": [
+      {
+        "number": 1,
+        "title": null,
+        "condition": null
+      }
+    ],
+    "fields": [
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "1. Navn Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "2. Telefonnummer Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "3. E-postadresse Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "4. Postnummer Bruks kun til rapporter i forbindelse med offentlig tilskudd Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": true,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "5. Fødselsår Bruks kun til rapporter i forbindelse med offentlig tilskudd Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "rc968e6326de947d3a87976d157a262eb",
+        "required": false,
+        "choices": [
+          {
+            "value": "Kvinne",
+            "label": "Kvinne"
+          },
+          {
+            "value": "Mann",
+            "label": "Mann"
+          },
+          {
+            "value": "",
+            "label": "Annet svar"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 1000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Annet svar",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "7. Relasjonsnummer (Hvis du vet hva dette er) Tekst med én linje.",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": "r0324ab6ffef243f8aa654dafa9481a42",
+        "required": false,
+        "choices": [
+          {
+            "value": "Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00",
+            "label": "Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00"
+          },
+          {
+            "value": "Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21",
+            "label": "Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21"
+          },
+          {
+            "value": "Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18",
+            "label": "Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18"
+          },
+          {
+            "value": "Startkurs Arendal Røde Kors/Longum 4.januar kl 18",
+            "label": "Startkurs Arendal Røde Kors/Longum 4.januar kl 18"
+          },
+          {
+            "value": "Startkurs Arendal Røde Kors/Longum 25.januar kl 18",
+            "label": "Startkurs Arendal Røde Kors/Longum 25.januar kl 18"
+          },
+          {
+            "value": "Temakurs migrasjon Arendal Røde Kors/Longum kl 18",
+            "label": "Temakurs migrasjon Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "value": "Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18",
+            "label": "Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "value": "Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18",
+            "label": "Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "value": "Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18",
+            "label": "Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18"
+          },
+          {
+            "value": "Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18",
+            "label": "Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18"
+          }
+        ],
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+        "type": "radio",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": 4000,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "10. Annen relevant informasjon Flerlinjet tekst.",
+        "type": "textarea",
+        "seenBy": [
+          "walk"
+        ]
+      }
+    ],
+    "hiddenFields": [],
+    "notes": []
+  },
+  "actions": [
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd Enkeltvalg.",
+      "value": "Kvinne"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd Enkeltvalg.",
+      "value": "Mann"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "6. Kjønn Brukes kun til rapporter i forbindelse med offentlig tilskudd Enkeltvalg.",
+      "value": "Annet svar"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Praktisk førstehjelp kurs Arendal Røde Kors/Longum Park 3.desember kl 18.00"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Psykososial førstehjelp grunnkurs Arendal Røde Kors/Longum park 8.desember kl 18-21"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Besøkskurs Tromøy Røde Kors 19.januar 2027 kl 18"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Startkurs Arendal Røde Kors/Longum 4.januar kl 18"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Startkurs Arendal Røde Kors/Longum 25.januar kl 18"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Temakurs migrasjon Arendal Røde Kors/Longum kl 18"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Grunnkurs beredskap 14.januar Arendal Røde Kors/Longum kl 18"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Treffpunkt kurs 19.januar Arendal Røde Kors/Longum kl 18"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Grunnkurs psykososial førstehjelp 21.januar Arendal Røde Kors/Longum kl 18"
+    },
+    {
+      "step": 1,
+      "what": "chose",
+      "target": "9. Hvilket kurs ønsker du å delta på? (Dette er kurs som er opprettet i Ressurssystemet. Dere legge til flere kurs eller slette kurs, etter behov) Enkeltvalg.",
+      "value": "Praktisk førstehjelp 28.januar Arendal Røde Kors/Longum kl 18"
+    }
+  ],
+  "notes": []
+}

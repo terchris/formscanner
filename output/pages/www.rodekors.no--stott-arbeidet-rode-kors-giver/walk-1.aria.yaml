@@ -1,0 +1,233 @@
+### frame https://www.rodekors.no/stott-arbeidet/rode-kors-giver/
+- banner:
+  - dialog "Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke \"Detaljer\". Om cookies Googles retningslinjer for personvern":
+    - heading "Rodekors.no bruker cookies" [level=2]
+    - text: Vi bruker cookies til å forbedre og tilpasse nettstedet. Du kan enkelt endre innstillingene dine ved å klikke "Detaljer".
+    - link "Om cookies":
+      - /url: javascript:TogglePage(this, 'coiPage-3');
+    - link "Googles retningslinjer for personvern":
+      - /url: https://business.safety.google/privacy/
+    - button "Detaljer"
+    - navigation "menu":
+      - alert "KUN NØDVENDIGE"
+      - button "TILLAT ALLE"
+    - checkbox "Nødvendige" [checked] [disabled]
+    - text: Nødvendige
+    - checkbox "Funksjonelle"
+    - text: Funksjonelle
+    - checkbox "Statistiske"
+    - text: Statistiske
+    - checkbox "Markedsføring"
+    - text: "Markedsføring powered by:"
+    - link "Cookie Information":
+      - /url: https://cookieinformation.com/
+- banner:
+  - link "Gå til hovedinnhold":
+    - /url: "#main-content-area"
+  - list:
+    - listitem:
+      - link "Frivillig logg inn":
+        - /url: https://mittrodekors.no/signin
+    - listitem:
+      - link "Korsveien":
+        - /url: https://www.korsveien.no/
+  - navigation:
+    - link "Til forsiden":
+      - /url: /
+      - img "Til forsiden"
+    - list:
+      - listitem:
+        - link "Tilbudene":
+          - /url: /tilbudene/
+      - listitem:
+        - link "Bli frivillig":
+          - /url: /bli-frivillig/
+      - listitem:
+        - link "Vårt arbeid":
+          - /url: /vart-arbeid/
+      - listitem:
+        - link "Om Røde Kors":
+          - /url: /om/
+      - listitem:
+        - link "Støtt arbeidet":
+          - /url: /stott-arbeidet/
+      - listitem:
+        - link "Kontakt oss":
+          - /url: /kontakt/
+- main:
+  - navigation "Brødsmulesti":
+    - 'link "Tilbake til: Støtt arbeidet vårt!"':
+      - /url: /stott-arbeidet/
+  - heading "Bli fast giver i Røde Kors" [level=1]
+  - paragraph: Bidra til å hjelpe de som trenger det mest – både her hjemme og i land rammet av krig og kriser. Med din støtte kan vi sammen sørge for at flere får det bedre.
+  - 'figure "Røde Kors er der for mennesker i vanskelige situasjoner, som da et kraftig jordskjelv rammet Venezuela sommeren 2026. Foto: Venezuela Røde Kors (2026)."':
+    - img "En Frivillig i Venezuela Røde Kors gir helsehjelp til en kvinne iført caps."
+    - text: "Røde Kors er der for mennesker i vanskelige situasjoner, som da et kraftig jordskjelv rammet Venezuela sommeren 2026. Foto: Venezuela Røde Kors (2026)."
+  - heading "Gi en gave" [level=2]
+  - paragraph: Støtt vårt hjelpearbeid i Norge og internasjonalt. Ditt bidrag betyr mye for mange.
+  - group "Velg ønsket beløp":
+    - text: Velg ønsket beløp
+    - radio "200 kr"
+    - text: 200 kr
+    - radio "300 kr" [checked]
+    - text: 300 kr
+    - radio "500 kr"
+    - text: 500 kr Valgfritt beløp
+    - textbox "Valgfritt beløp":
+      - /placeholder: Skriv inn et valgfritt beløp
+  - group
+  - text: Jeg godkjenner Røde Kors'
+  - link "personvernsregler":
+    - /url: https://www.rodekors.no/om/personvern/
+  - text: .
+  - button "Gi med Vipps"
+  - button "Gi med AvtaleGiro"
+  - link "Gi som bedrift":
+    - /url: https://www.rodekors.no/stott-arbeidet/for-bedrifter/
+  - heading "Ditt bidrag kan gjøre en forskjell" [level=2]
+  - paragraph: Røde Kors’ arbeid strekker seg fra lokale tiltak og aktiviteter i ditt nærmiljø her i Norge, til å gi akutt og livsviktig helsehjelp i land hvor mennesker er rammet av krig, konflikt eller naturkatastrofer som flom, jordskjelv og tørke.
+  - paragraph: Som fast giver bidrar du til vårt arbeid både i inn- og utland. Med deg på laget kan vi være der for dem som trenger det mest og gi hjelp der behovet er størst.
+  - paragraph: Takk for at du bryr deg!
+  - 'figure "Ferie for alle er et tilbud for barnefamilier med dårlig økonomi i Norge. Her får hele familien reise sammen og delta på aktiviteter i regi av Røde Kors. Foto: Kjersti Veel Krauss / Røde Kors."':
+    - img "Et barn med redningsvest holder hendene løftet over hodet mens han sklir ned i vannet på en vannsklie."
+    - text: "Ferie for alle er et tilbud for barnefamilier med dårlig økonomi i Norge. Her får hele familien reise sammen og delta på aktiviteter i regi av Røde Kors. Foto: Kjersti Veel Krauss / Røde Kors."
+  - heading "Dette bidrar du til som fast giver:" [level=2]
+  - list:
+    - listitem: • Barn og unge får leksehjelp, fritidstilbud og gode ferieopplevelser
+    - listitem: • Eldre og ensomme kan være mer sammen med andre mennesker
+    - listitem: • Tidligere innsatte kan få et støtteapparat for å hindre tilbakefall til kriminalitet
+    - listitem: • Hjelpekorpset kan rykke ut på kort varsel for å hjelpe skadde og savnede
+    - listitem: • Mennesker i nød får livreddende helsehjelp
+    - listitem: • Flere får rent vann og bedre sanitærforhold
+  - paragraph: Støtten din kan dermed én dag bidra til ferietilbud for barnefamilier i Norge med dårlig råd – og neste dag gi livreddende helsehjelp i en krise.
+  - paragraph:
+    - text: Som fast giver velger du selv hvor mye du vil gi, fra 100 kroner og oppover. Du kan når som helst endre beløpet eller si opp avtalen ved å
+    - link "kontakte oss på e-post.":
+      - /url: mailto:giver@redcross.no
+  - heading "Møt noen av dem som har fått hjelp" [level=2]
+  - figure:
+    - img "En mann i ullgenser står på en balkong og smiler."
+  - paragraph: Vemund Blomkvist var på tur i Otta da han på hjemveien forlot stien for å nå tilbake til sentrum før det ble mørkt. Han skled nedover isen i det som viste seg å være starten på en frossen foss. Til slutt ble han stående fast, midt i den frosne fossen. Heldigvis var Røde Kors Hjelpekorps klare til å rykke ut, og han kom seg trygt tilbake igjen.
+  - paragraph:
+    - link "Les mer om Vemund":
+      - /url: /lokalforeninger/oppland/om/aktuelt/2026/redningsaksjon_otta/
+  - 'figure "Foto: Truls Brekke / Røde Kors."':
+    - img "Et barn sitter på fanget til sin mor, mens moren forbereder mat. Barnet ser i kamera."
+    - text: "Foto: Truls Brekke / Røde Kors."
+  - paragraph: I Libanon ble området Zahraa og familien bodde i ble utsatt for et bombeangrep, og de måtte flykte fra huset sitt. De fikk støtte fra Røde Kors, og fikk husly på en skole utenfor Beirut.
+  - heading "Hva går donasjonen min til?" [level=2]
+  - paragraph: Som fast giver i Røde Kors, bidrar du til våre aktiviteter i Norge og ute i verden, der behovet er størst. Med din støtte kan flere barn og voksne få hjelp. Av donasjoner fra givere som deg går 90 prosent til å gjennomføre hjelpearbeidet. 6 prosent går til å skaffe nye midler og 4 prosent til administrasjon.
+  - link "Bli fast giver":
+    - /url: /link/19b9e9effc9a4cd7b71fd46ecde67847.aspx
+    - text: Bli fast giver
+    - img
+  - heading "Mer enn 90 prosent går til formålet" [level=2]
+  - paragraph: Av alle donasjoner fra medlemmer, givere, faddere og næringslivspartnere går over 90 prosent til de som trenger det mest. De siste årene har fem prosent gått til å skaffe nye midler og to prosent til administrasjon.
+  - paragraph:
+    - img "Red Arrow link 25"
+    - link "Les mer om økonomien i Røde Kors":
+      - /url: /om/rode-kors-okonomi/
+  - link "Grafikk som viser prosentfordeling av innsamlede midler":
+    - /url: /om/rode-kors-okonomi/
+    - img "Grafikk som viser prosentfordeling av innsamlede midler"
+  - heading "Spørsmål og svar om Røde Kors-giver" [level=2]
+  - button "Hva er forskjellen på å være medlem, frivillig og fast giver i Røde Kors? +"
+  - button "Hva brukes pengene jeg bidrar med til? +"
+  - button "Hvordan fordeles pengene jeg bidrar med? +"
+  - button "Hvor mye koster det å være fast giver i Røde Kors? +"
+  - button "Får jeg skattefradrag som fast giver hos Røde Kors? +"
+  - strong: Fant du det du lette etter?
+  - radiogroup "Fant du det du lette etter?":
+    - radio "Ja"
+    - text: Ja
+    - radio "Nei"
+    - text: Nei
+- contentinfo:
+  - link "Til forsiden":
+    - /url: /
+    - img "Til forsiden"
+  - text: "Søk etter:"
+  - textbox "Søk etter:":
+    - /placeholder: Søk
+  - button "Søk"
+  - list:
+    - listitem:
+      - link "Tilbudene":
+        - /url: /tilbudene/
+    - listitem:
+      - link "Bli frivillig":
+        - /url: /bli-frivillig/
+    - listitem:
+      - link "Vårt arbeid":
+        - /url: /vart-arbeid/
+    - listitem:
+      - link "Om Røde Kors":
+        - /url: /om/
+    - listitem:
+      - link "Støtt arbeidet":
+        - /url: /stott-arbeidet/
+    - listitem:
+      - link "Kontakt oss":
+        - /url: /kontakt/
+  - table:
+    - rowgroup:
+      - row "(+47) 22 05 40 00 English pages":
+        - cell "(+47) 22 05 40 00":
+          - paragraph:
+            - strong: (+47) 22 05 40 00
+        - cell "English pages":
+          - paragraph:
+            - link "English pages":
+              - /url: /en/
+      - row "post@redcross.no For presse":
+        - cell "post@redcross.no":
+          - paragraph:
+            - strong:
+              - link "post@redcross.no":
+                - /url: mailto:post@redcross.no
+        - cell "For presse":
+          - paragraph:
+            - link "For presse":
+              - /url: /om/presse/
+      - 'row "Gavekonto: 8200.06.10190 Ledige stillinger"':
+        - 'cell "Gavekonto: 8200.06.10190"':
+          - paragraph: "Gavekonto: 8200.06.10190"
+        - cell "Ledige stillinger":
+          - paragraph:
+            - link "Ledige stillinger":
+              - /url: https://candidate.webcruiter.com/nb-no/Home/companyadverts?&link_source_ID=0&companylock=303030#search
+      - 'row "Vipps til: 2272 Varsling/Misconduct"':
+        - 'cell "Vipps til: 2272"':
+          - paragraph: "Vipps til: 2272"
+        - cell "Varsling/Misconduct":
+          - paragraph:
+            - link "Varsling/Misconduct":
+              - /url: /kontakt/varsling/
+  - list:
+    - listitem:
+      - link "Følg oss på X":
+        - /url: https://x.com/rodekorsnorge
+    - listitem:
+      - link "Følg oss på Facebook":
+        - /url: https://nb-no.facebook.com/rodekors/
+    - listitem:
+      - link "Følg oss på LinkedIn":
+        - /url: https://www.linkedin.com/company/715852/
+    - listitem:
+      - link "Følg oss på Instagram":
+        - /url: https://www.instagram.com/rodekorsnorge/
+    - listitem:
+      - link "Følg oss på YouTube":
+        - /url: https://www.youtube.com/user/rodekorsnorge
+  - separator
+  - button "Verify DigiCert TLS certificate for this site"
+  - paragraph:
+    - img "Innsamlingskontrollen"
+    - text: Medlem av
+    - link "Innsamlingskontrollen":
+      - /url: https://www.innsamlingskontrollen.no/organisasjoner/norges-rode-kors/
+  - paragraph:
+    - link "Personvern":
+      - /url: /om/personvern/
+### frame https://policy.app.cookieinformation.com/cookiesharingiframe.html
+
