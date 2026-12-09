@@ -1,0 +1,62 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T20:56:51.461Z",
+  "finished": "2026-12-09T20:56:55.225Z",
+  "forms": [
+    {
+      "key": "rodekors.webinargeek.com--forstehjelpskurs",
+      "formUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "at": "2026-12-09T20:56:51.542Z",
+      "clientName": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.webinargeek.com/forstehjelpskurs",
+      "platform": "webinargeek",
+      "followedLink": null,
+      "frames": [
+        {
+          "url": "https://rodekors.webinargeek.com/forstehjelpskurs",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 2,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-1.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 2,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://o4507763401424896.ingest.de.sentry.io/api/4507782132531280/envelope/",
+          "stopped": false,
+          "phase": "visit"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "unsure",
+          "detail": "the step shows no form controls and no way on",
+          "step": 1
+        },
+        "actions": [],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

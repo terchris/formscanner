@@ -3,11 +3,9 @@
 - button "NB"
 - button "Bytt til mørkt tema"
 - img "Digitalt førstehjelpskurs header image"
-- button "Del"
+- text: Ikke lenger tilgjengelig
 - heading "Digitalt førstehjelpskurs" [level=1]
-- text: onsdag 09 desember 2026 - 20.00 CET Minutter Sekunder
-- heading "Dato og varighet" [level=2]
-- text: onsdag 09 desember 2026 - 20.00 CET 1 time
+- text: Webinaret er ikke tilgjengelig
 - heading "Om digitale førstehjelpskurs fra Røde Kors" [level=2]
 - paragraph: "Dette skal vi snakke om på kurset:"
 - list:
@@ -36,33 +34,9 @@
 - paragraph: Røde Kors er Norges største, frivillige humanitære organisasjon. Vi er en støtteaktør for norske myndigheter, og aktivitetene våre støtter og utfyller det offentlige tjenestetilbudet.
 - link "Facebook":
   - /url: https://www.facebook.com/rodekors
-- textbox "E-post": formscanner-test@example.invalid
-- text: E-post
-- button "Fortsett registreringen"
-- separator
-- text: eller
-- separator
-- button "Fortsett med Google"
-- button "Fortsett med Microsoft"
+- img
+- heading "Dette webinaret er ikke lenger tilgjengelig." [level=2]
 - link "Driftet av":
   - /url: https://www.webinargeek.com/try/made-with-webinargeek
   - text: Driftet av
   - img
-- dialog "Digitalt førstehjelpskurs":
-  - button "Lukk boks"
-  - img "Norges Røde Kors logo"
-  - heading "Digitalt førstehjelpskurs" [level=2]
-  - paragraph: onsdag 09 desember 2026 - 20.00 CET
-  - separator
-  - 'checkbox "Obligatorisk: Jeg godtar at Røde Kors lagrer og behandler mine opplysninger for å administrere min deltakelse på det digitale kurset. Dette vil være i henhold til Røde Kors sin personvernerklæring, spesifikt det som gjelder deltakelse på arrangement i regi av Røde Kors."'
-  - text: "Obligatorisk: Jeg godtar at Røde Kors lagrer og behandler mine opplysninger for å administrere min deltakelse på det digitale kurset. Dette vil være i henhold til Røde Kors sin personvernerklæring, spesifikt det som gjelder deltakelse på arrangement i regi av Røde Kors."
-  - paragraph:
-    - link "Les Røde Kors sin personvernerklæring.":
-      - /url: https://www.rodekors.no/om/personvern/
-  - text: "* påkrevd"
-  - 'checkbox "Valgfritt: Jeg samtykker også til å bli kontaktet om frivillighet og andre måter å støtte Røde Kors på. (valgfritt)"'
-  - text: "Valgfritt: Jeg samtykker også til å bli kontaktet om frivillighet og andre måter å støtte Røde Kors på. (valgfritt)"
-  - 'checkbox "Valgfritt: Jeg vil melde meg på nyhetsbrev for å få informasjon om Røde Kors (valgfritt)"'
-  - text: "Valgfritt: Jeg vil melde meg på nyhetsbrev for å få informasjon om Røde Kors (valgfritt)"
-  - button "Forrige"
-  - button "Bekreft registrering"

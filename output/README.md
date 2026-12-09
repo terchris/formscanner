@@ -56,10 +56,14 @@ One JSON file per FormURL, made from everything saved for it: the definition, th
 | `npm run scan -- <key> …` | the same for the forms named; the output is still made for all 32, from what is saved |
 | `npm run scan -- --no-walk` | visits only: no clicks, no typing, nothing sent but GETs |
 | `npm run output` | remakes the output from the saved pages, with no visit |
+| `npm run diff` | what changed in `forms/` against the last commit, field by field (`npm run diff -- <ref or folder>` for another) |
 | `npm run scan -- --list` | the forms and their keys |
 | `npm run check` | checks `forms/` against the schema |
 | `npm test` | the tests, offline |
+| `FORMSCANNER_DEBUG=1 npm run scan -- <key>` | prints, at each step of a walk, the controls and the buttons the walker sees |
 
 Headless Chromium through Playwright, client name `formscanner/<version>` (a normal browser's name for Webinargeek only, D7). The rules it reads by are in [`project.md`](../docs/ai-developer/project.md): never a final submit, Vipps, BankID, a bank, a login or a CAPTCHA; test values (`src/walk/testvalues.ts`) only where a step will not open otherwise, and every one typed is in the run record.
 
-Known limits: Microsoft Forms' definition has no e-mail or phone type, so those fields are `text`; a field the page does not label is named from its id.
+**Repeatable.** Two full runs on 2026-12-09, with the same code, gave the same `forms/` for all 32 forms. When a later run differs, `not-read.md` says what changed in that form since the previous run.
+
+**Known limits.** Microsoft Forms' definition has no e-mail or phone type, so those fields are `text`. A field the page does not label is named from its id. Three walks stop before the form's end, each with the page's reason in `not-read.md`: ServiceNow *Ferie for alle* (select2 drop-downs that take no choice made by script), a Webinargeek date step, eqtiming's basket. A webinar that has taken place shows no form (*Dette webinaret er ikke lenger tilgjengelig*), and its file then has no field.

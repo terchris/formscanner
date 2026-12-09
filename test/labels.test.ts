@@ -10,6 +10,7 @@ const VARSLE = `<!doctype html><html><body><div class="form-group">
   <div class="input-group"><input id="sp_formfield_" name="" aria-label=" 09 December 2026 18:15:27 Wednesday" type="text" value="09/12/2026 18:15:27" placeholder="DD/MM/YYYY HH:mm:ss"></div>
 </div>
 <div><label for="navn">Navn</label><input id="navn" name="navn"></div>
+<div><input type="checkbox" id="info" name="info" value="Jeg vil gjerne ha tilsendt mer informasjon"><label for="info">Jeg vil gjerne ha tilsendt mer informasjon</label></div>
 <div><label for="s2id_autogen4">Hvor?</label><div class="select2-container"><input id="s2id_autogen4" type="text"></div>
 <select id="sted" name="sted" aria-label="Hvor?"><option value="a">A</option></select></div></body></html>`;
 
@@ -22,8 +23,8 @@ describe('a label that is a value', () => {
     const page = await browser.newPage();
     await page.setContent(VARSLE);
     const r = readHtml(await readControls(page));
-    expect(r.fields.map(f => f.label)).toEqual(['* When did the incident take place?', 'Navn', 'Hvor?']);
-    expect(r.fields[2]).toMatchObject({ type: 'select', formId: 'sted' });
+    expect(r.fields.map(f => f.label)).toEqual(['* When did the incident take place?', 'Navn', 'Jeg vil gjerne ha tilsendt mer informasjon', 'Hvor?']);
+    expect(r.fields[3]).toMatchObject({ type: 'select', formId: 'sted' });
     expect(r.fields[0].formId).toBe('sp_formfield_');
     expect(r.fields[0].required).toBe(true);
     await page.close();

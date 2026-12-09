@@ -136,7 +136,7 @@ What it builds on, by the investigation's labels:
 - [x] No page in `output/pages/` holds a token: the scrubber's check passes on all of them
 - [x] The run record shows no final submit pressed, and no page past Vipps, BankID, a bank, a login or a CAPTCHA; the stop rules have tests that pass
 - [x] `npm test` passes without the network
-- [ ] ~~A second `npm run scan` on the same day gives the same `forms/` files, apart from when they were read~~ **Not met** (2026-12-09): walks that choose and click vary between runs; ServiceNow *varsle* read 45 fields in one walk and 34 in the next. Taken on by [PLAN-repeatable-runs-and-the-walks-that-end-unsure](../active/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), on Terje's word "a, close it and make the new plan".
+- [ ] ~~A second `npm run scan` on the same day gives the same `forms/` files, apart from when they were read~~ **Not met** (2026-12-09): walks that choose and click vary between runs; ServiceNow *varsle* read 45 fields in one walk and 34 in the next. Taken on by [PLAN-repeatable-runs-and-the-walks-that-end-unsure](PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), on Terje's word "a, close it and make the new plan".
 - [x] `urb plan check` says nothing is out of place
 
 ## How it ended
@@ -145,4 +145,4 @@ Built and first full run made (2026-12-09, commit 0b8f932): 32 forms, 394 fields
 
 ## Closed
 
-2026-12-09. Every numbered box is ticked; of the acceptance criteria, the one on repeatable runs is struck through as not met and handed to [PLAN-repeatable-runs-and-the-walks-that-end-unsure](../active/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md). The change is carried by commit `0b8f932` on `main` (not pushed; there are no releases). Documentation updated: `output/README.md`, `project.md`, `priority.md`.
+2026-12-09. Every numbered box is ticked; of the acceptance criteria, the one on repeatable runs is struck through as not met and handed to [PLAN-repeatable-runs-and-the-walks-that-end-unsure](PLAN-repeatable-runs-and-the-walks-that-end-unsure.md). The change is carried by commit `0b8f932` on `main` (not pushed; there are no releases). Documentation updated: `output/README.md`, `project.md`, `priority.md`.

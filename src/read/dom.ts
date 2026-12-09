@@ -43,7 +43,9 @@ export const READ_CONTROLS = `(() => {
   const text = el => clean(el && (el.innerText || el.textContent));
   // A label that is the field's own value, or a date or a time, is not a label: ServiceNow labels a
   // date box with the date it holds, so the name would change every run. (\\d is \\d in this string.)
-  const isValue = (t, el) => !!t && ((el.value && t === el.value.trim())
+  // Only for a field one types into: a checkbox's or radio's value is often its own label text.
+  const typed = el => !/^(checkbox|radio|button|submit|reset|image|hidden)$/i.test(el.type || '') && el.tagName !== 'SELECT';
+  const isValue = (t, el) => !!t && typed(el) && ((el.value && t === el.value.trim())
     || /^\\d{1,2}[ .\\/-](\\d{1,2}|[A-Za-zæøåÆØÅ]+)[ .\\/-]\\d{2,4}/.test(t) || /\\b\\d{1,2}:\\d{2}(:\\d{2})?\\b/.test(t));
   const ok = (t, el) => (t && !isValue(t, el) ? t : null);
   // The nearest <label> or <legend> above the field, in a container with no other field.

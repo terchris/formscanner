@@ -14,7 +14,7 @@
   "platformFormId": null,
   "title": "Innmelding | Mitt Røde Kors",
   "read": {
-    "at": "2026-12-09T17:58:41.762Z",
+    "at": "2026-12-09T20:41:08.616Z",
     "finalUrl": "https://www.mittrodekors.no/innmelding/",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -142,7 +142,8 @@
       "label": "Fødselsdato",
       "type": "text",
       "seenBy": [
-        "html"
+        "html",
+        "walk"
       ]
     },
     {

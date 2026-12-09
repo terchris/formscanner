@@ -6,13 +6,15 @@ Updated 2026-12-09.
 
 ## The order
 
-1. **Repeatable runs, and the walks that end unsure**: [PLAN-repeatable-runs-and-the-walks-that-end-unsure](plans/active/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), made 2026-12-09 on closing the plan that built formscanner. Waits in `backlog/` for Terje to approve it.
+Nothing in flight (2026-12-09). The last plan, [PLAN-repeatable-runs-and-the-walks-that-end-unsure](plans/completed/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), is closed. The known faults below have no plan yet; which to take on is Terje's call.
 
 ## Waiting on Terje
 
-- Reading and approving that plan.
+- Whether to plan any of the known faults below, and whether to push `main`.
 
 ## Known faults with no plan
 
-- ServiceNow *Ferie for alle*: the walk stops in step 2 on two drop-downs drawn by script (*Alder*, *Bydel*) and a family member's unnamed *Fornavn*; sections 3–4 are read from the page but not walked.
-- eqtiming: the walk reports *complete* with no field read after *Meld på*; to be looked at in the full run.
+- ServiceNow *Ferie for alle*: the walk stops in step 2 on select2 drop-downs that take no choice made by script; sections 3–4 are read from the page but not walked.
+- One Webinargeek course: its date step (unnamed custom radios) does not move on.
+- eqtiming: the basket link appears only after a reload, so the participant's details are not read.
+- Webinargeek *førstehjelpskurs* of 2026-12-09 has taken place; its page shows no form until a new date is set.

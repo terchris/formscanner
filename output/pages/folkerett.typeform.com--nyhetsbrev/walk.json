@@ -55,27 +55,7 @@
         "choices": [
           {
             "value": "b526cddf-f2a5-4491-bd70-765fd46ae7b5",
-            "label": "b526cddf-f2a5-4491-bd70-765fd46ae7b5"
-          },
-          {
-            "value": "ff1797a5-8c66-47a0-a123-6b2c9ca16934",
-            "label": "ff1797a5-8c66-47a0-a123-6b2c9ca16934"
-          },
-          {
-            "value": "1b8820e9-8521-449c-b5cb-644b781bada7",
-            "label": "1b8820e9-8521-449c-b5cb-644b781bada7"
-          },
-          {
-            "value": "dfc2aad4-f3cb-43f8-9bf7-757941dce613",
-            "label": "dfc2aad4-f3cb-43f8-9bf7-757941dce613"
-          },
-          {
-            "value": "a7b8cdde-8f51-4d76-97f4-0c1e0a7cc0c3",
-            "label": "a7b8cdde-8f51-4d76-97f4-0c1e0a7cc0c3"
-          },
-          {
-            "value": "c02ad374-ecd0-4055-9452-90179edc64a5",
-            "label": "c02ad374-ecd0-4055-9452-90179edc64a5"
+            "label": "Hvilket trinn underviser du på (primært)?"
           }
         ],
         "maxLength": null,
@@ -98,7 +78,7 @@
       "step": 1,
       "what": "chose",
       "target": "Hvilket trinn underviser du på (primært)?",
-      "value": "b526cddf-f2a5-4491-bd70-765fd46ae7b5"
+      "value": "Hvilket trinn underviser du på (primært)?"
     }
   ],
   "notes": []

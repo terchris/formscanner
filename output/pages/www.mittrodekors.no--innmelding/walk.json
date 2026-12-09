@@ -82,6 +82,22 @@
       },
       {
         "name": "",
+        "formId": "nrx_dateofbirth_datepicker_description",
+        "required": true,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "Fødselsdato",
+        "type": "text",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
         "formId": "nrx_dateofbirth_dob_day",
         "required": true,
         "choices": null,

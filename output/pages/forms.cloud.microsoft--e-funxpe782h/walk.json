@@ -180,7 +180,7 @@
           },
           {
             "value": "Usikker (vi tek kontakt med deg) ",
-            "label": "Usikker (vi tek kontakt med deg)"
+            "label": "Usikker (vi tek kontakt med deg) "
           }
         ],
         "maxLength": null,
@@ -225,7 +225,7 @@
           },
           {
             "value": "Eg veit ikkje enno (vi tek kontakt med deg) ",
-            "label": "Eg veit ikkje enno (vi tek kontakt med deg)"
+            "label": "Eg veit ikkje enno (vi tek kontakt med deg) "
           }
         ],
         "maxLength": null,
@@ -332,7 +332,7 @@
       "step": 1,
       "what": "chose",
       "target": "10. Reise til leiren for frivillige på søndag før leiren For dei som treng det organisera vi felles transport for frivillige frå Førde til leirstaden på søndagen. På måndag er det mogleg å sitte på med bussen med deltakarar frå Førde til leirstaden. Enkeltvalg.",
-      "value": "Eg veit ikkje enno (vi tek kontakt med deg)"
+      "value": "Eg veit ikkje enno (vi tek kontakt med deg) "
     }
   ],
   "notes": []

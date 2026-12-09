@@ -241,7 +241,7 @@
         "step": 1,
         "condition": null,
         "disagreements": [],
-        "label": "Jeg samtykker",
+        "label": null,
         "type": "radio",
         "seenBy": [
           "walk"
@@ -255,7 +255,7 @@
     {
       "step": 1,
       "what": "chose",
-      "target": "Jeg samtykker",
+      "target": "__field_49230",
       "value": "Jeg samtykker"
     },
     {

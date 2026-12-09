@@ -153,9 +153,11 @@ vipps", a final submit
 
 ## Digitalt førstehjelpskurs - 1 time
 
-`rodekors.webinargeek.com--forstehjelpskurs` · webinargeek · 7 field(s), 3 step(s) · https://rodekors.webinargeek.com/forstehjelpskurs
+`rodekors.webinargeek.com--forstehjelpskurs` · webinargeek · 0 field(s), 1 step(s) · https://rodekors.webinargeek.com/forstehjelpskurs
 
-- Walk: stopped at step 3 (final-submit): the step's way on is "Bekreft registrering", a final submit; test values were typed (see the run record)
+- Walk: stopped at step 1 (unsure): the step shows no form controls and no way on
+- **Not read:** step 1 and after: the walk stopped: unsure: the step shows no form controls and no way on
+- **Not read:** every field: the page says: "Ikke lenger tilgjengelig"
 
 ## Psykososialt førstehjelpskurs - 1 time
 
@@ -198,7 +200,7 @@ vipps", a final submit
 
 ## Varsling - Varsling
 
-`rodekors.service-now.com--varsle` · servicenow · 11 field(s), 2 step(s) · https://rodekors.service-now.com/varsle
+`rodekors.service-now.com--varsle` · servicenow · 12 field(s), 2 step(s) · https://rodekors.service-now.com/varsle
 
 - Walk: stopped at step 2 (final-submit): the step's way on is "Report incident", a final submit
 

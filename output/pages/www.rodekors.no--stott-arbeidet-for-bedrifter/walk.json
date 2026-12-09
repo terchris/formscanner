@@ -60,7 +60,7 @@
         "step": 1,
         "condition": null,
         "disagreements": [],
-        "label": "1 000",
+        "label": "Eller skriv inn beløp (minimum 1 000 kroner)",
         "type": "text",
         "seenBy": [
           "walk"

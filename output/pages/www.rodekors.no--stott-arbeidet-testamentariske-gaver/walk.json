@@ -135,7 +135,7 @@
         "step": 1,
         "condition": null,
         "disagreements": [],
-        "label": "Jeg vil gjerne ha tilsendt mer informasjon",
+        "label": null,
         "type": "checkboxes",
         "seenBy": [
           "walk"

@@ -159,6 +159,22 @@
       },
       {
         "name": "",
+        "formId": null,
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "8. Lokalforening Enkeltvalg.",
+        "type": "select",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
         "formId": "r0324ab6ffef243f8aa654dafa9481a42",
         "required": false,
         "choices": [

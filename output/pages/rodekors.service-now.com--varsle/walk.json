@@ -231,6 +231,22 @@
       },
       {
         "name": "",
+        "formId": "fileToUpload",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 2,
+        "condition": null,
+        "disagreements": [],
+        "label": "Upload...",
+        "type": "file",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
         "formId": "burde_saken_politianmeldes",
         "required": true,
         "choices": [

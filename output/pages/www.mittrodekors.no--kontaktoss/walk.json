@@ -171,6 +171,22 @@
       },
       {
         "name": "",
+        "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile",
+        "required": false,
+        "choices": null,
+        "maxLength": null,
+        "pattern": null,
+        "step": 1,
+        "condition": null,
+        "disagreements": [],
+        "label": "LEGG VED EN FIL",
+        "type": "file",
+        "seenBy": [
+          "walk"
+        ]
+      },
+      {
+        "name": "",
         "formId": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$nrx_digitalsolution",
         "required": false,
         "choices": [

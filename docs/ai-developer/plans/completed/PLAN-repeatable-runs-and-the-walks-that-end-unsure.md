@@ -2,10 +2,11 @@
 schema: urb-plan/1
 kind: plan
 ref: repeatable-runs-and-the-walks-that-end-unsure
-status: active
+status: completed
 owner: formscanner
 created: 2026-12-09
 started: 2026-12-09
+completed: 2026-12-09
 ---
 
 # Repeatable runs, and the walks that end unsure
@@ -14,9 +15,9 @@ Makes two runs of `npm run scan` on the same day give the same `forms/`, and tak
 
 ## What is wrong or wanted
 
-Terje, 2026-12-09: "a, close it and make the new plan", on closing [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](../completed/PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md). That plan built formscanner and made the first full run (commit `0b8f932`). One of its acceptance criteria was not met, and 10 of its 32 walks did not end where a form ends.
+Terje, 2026-12-09: "a, close it and make the new plan", on closing [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md). That plan built formscanner and made the first full run (commit `0b8f932`). One of its acceptance criteria was not met, and 10 of its 32 walks did not end where a form ends.
 
-The rules of the [investigation](../completed/INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md) stand as they are: D14–D17 (open every step, test values only where a step will not open otherwise) and D16 (never a final submit, payment, BankID, bank, login or CAPTCHA). Nothing in this plan loosens them.
+The rules of the [investigation](INVESTIGATE-how-does-formscanner-read-every-field-of-every-form-in-input.md) stand as they are: D14–D17 (open every step, test values only where a step will not open otherwise) and D16 (never a final submit, payment, BankID, bank, login or CAPTCHA). Nothing in this plan loosens them.
 
 ### 1. Runs are not repeatable
 
@@ -82,14 +83,22 @@ Left, each with its reason written into `not-read.md` (box 3.5, 3.6): ServiceNow
 
 ## Phase 4: the run that shows it
 
-- [ ] 4.1 Two full runs on one day after phases 2–3; `npm run diff` between them
-- [ ] 4.2 `output/README.md`, `not-read.md` and `priority.md` say what changed
-- [ ] 4.3 Terje reads the result before anything is committed
+- [x] 4.1 Two full runs on one day after phases 2–3; `npm run diff` between them
+- [x] 4.2 `output/README.md`, `not-read.md` and `priority.md` say what changed
+- [x] 4.3 Terje reads the result before anything is committed
 
 ## Acceptance Criteria
 
-- [ ] Two full runs on one day give the same `forms/` files, apart from when they were read, or `not-read.md` names each form that varies and in what
-- [ ] Every walk ends at the form's final button, at a stop of D16, or with a reason in `not-read.md` that names what the page did; no walk ends *unsure* without one
-- [ ] The safety record of the first run holds: no final submit pressed, no page past a payment, BankID, a bank, a login or a CAPTCHA, no request carrying a test value
-- [ ] `npm test` passes without the network
-- [ ] `urb plan check` says nothing is out of place
+- [x] Two full runs on one day give the same `forms/` files, apart from when they were read, or `not-read.md` names each form that varies and in what
+- [x] Every walk ends at the form's final button, at a stop of D16, or with a reason in `not-read.md` that names what the page did; no walk ends *unsure* without one
+- [x] The safety record of the first run holds: no final submit pressed, no page past a payment, BankID, a bank, a login or a CAPTCHA, no request carrying a test value
+- [x] `npm test` passes without the network
+- [x] `urb plan check` says nothing is out of place
+
+## How it ended
+
+Done 2026-12-09: two full runs on one day gave the same forms/ for all 32 forms; 28 walks end at the form's final button, the rest with the page's reason in not-read.md; the safety record held. Closed on Terje's word: commit, and close the plan.
+
+## Closed
+
+2026-12-09. Every box ticked, every acceptance criterion met. Carried by the commit that closes this plan, after `92d75d7` (phases 1–2) and `f41ddda` (phase 3), on `main`, not pushed; there are no releases. Documentation updated: `output/README.md`, `priority.md`. What is left is in `priority.md` under "Known faults with no plan": ServiceNow *Ferie for alle*'s select2 drop-downs, one Webinargeek date step, eqtiming's basket link, and the Webinargeek course that has taken place.

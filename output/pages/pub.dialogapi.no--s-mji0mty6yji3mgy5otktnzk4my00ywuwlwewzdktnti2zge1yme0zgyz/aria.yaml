@@ -24,8 +24,8 @@
 
 ### frame https://www.recaptcha.net/recaptcha/api2/bframe
 - dialog:
-  - text: Velg alle bildene som inneholder
-  - strong: fotgjengeroverganger
+  - text: Velg alle bildene som inneholder en
+  - strong: buss
   - text: Klikk på Bekreft når det ikke er noen igjen.
   - button "Få en ny utfordring"
   - button "Få en lydutfordring"

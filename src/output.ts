@@ -106,7 +106,14 @@ export async function buildForm(ctx: Parameters<typeof readSaved>[0], form: Form
   for (const n of walk?.notes ?? []) if (/^not opened/.test(n)) notRead.push({ what: n.replace(/^not opened: /, '').replace(/ \(.*$/, ''), reason: n.replace(/^not opened: [^(]*/, '').replace(/^\(|\)$/g, '') || 'not opened' });
   notes.push(...(walk?.notes ?? []).filter(n => /^branch /.test(n)).map(n => `Walked a second branch (a second load of the page, Q18): ${n.replace(/^branch /, '')}`));
   if (!walk) notRead.push({ what: 'conditions and later steps', reason: 'the form was not walked (visit only)' });
-  if (merged.fields.length === 0) notRead.push({ what: 'every field', reason: 'no field was found on the pages read' });
+  if (merged.fields.length === 0) {
+    // When the page says why it shows no form (a webinar that has taken place, a closed sign-up), say so.
+    const said = ['walk-stop.aria.yaml', 'aria.yaml'].map(f => join(dir, f)).filter(existsSync)
+      .flatMap(f => readFileSync(f, 'utf8').split('\n'))
+      .map(l => /"([^"]*(ikke lenger tilgjengelig|stengt|avsluttet|fulltegnet|utsolgt|not available|no longer available|closed|sold out)[^"]*)"/i.exec(l)?.[1] ?? /:\s*(.*(ikke lenger tilgjengelig|stengt|avsluttet|fulltegnet|not available|no longer available).*)$/i.exec(l)?.[1])
+      .find(Boolean);
+    notRead.push({ what: 'every field', reason: said ? `the page says: "${said.trim()}"` : 'no field was found on the pages read' });
+  }
   const unlabelled = merged.fields.filter(f => !f.label);
   if (unlabelled.length) notes.push(`${unlabelled.length} field(s) the page does not label, named from their id: ${unlabelled.map(f => { const id = f.formId ?? f.name; return '`' + (id.length > 40 ? '…' + id.slice(-36) : id) + '`'; }).join(', ')}`);
   const disagree = merged.fields.filter(f => f.disagreements.length);

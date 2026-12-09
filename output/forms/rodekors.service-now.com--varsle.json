@@ -12,7 +12,7 @@
   "platformFormId": null,
   "title": "Varsling - Varsling",
   "read": {
-    "at": "2026-12-09T18:37:13.567Z",
+    "at": "2026-12-09T20:54:12.682Z",
     "finalUrl": "https://rodekors.service-now.com/varsle?id=kb_article_with_cat_item&sys_id=64e33f501b0c4d10a78ca75ee54bcb36&className=yellow-card",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -246,6 +246,22 @@
       "disagreements": [],
       "label": "No",
       "type": "radio",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "upload",
+      "formId": "fileToUpload",
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Upload...",
+      "type": "file",
       "seenBy": [
         "walk"
       ]
