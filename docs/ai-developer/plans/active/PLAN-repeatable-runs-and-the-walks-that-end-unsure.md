@@ -2,9 +2,10 @@
 schema: urb-plan/1
 kind: plan
 ref: repeatable-runs-and-the-walks-that-end-unsure
-status: backlog
+status: active
 owner: formscanner
 created: 2026-12-09
+started: 2026-12-09
 ---
 
 # Repeatable runs, and the walks that end unsure
@@ -35,15 +36,25 @@ Measured on 2026-12-09: ServiceNow *varsle* read 45 fields in one walk and 34 in
 
 ## Phase 1: measure
 
-- [ ] 1.1 `npm run diff`: what changed in `forms/` against the last commit, field by field (added, gone, changed label, type, required, choices, step, condition), apart from when the forms were read
-- [ ] 1.2 Two full runs on one day, the second after the first is committed or set aside; `npm run diff` between them, written into this plan: which forms vary, in what, and the cause where it shows
+- [x] 1.1 `npm run diff`: what changed in `forms/` against the last commit, field by field (added, gone, changed label, type, required, choices, step, condition), apart from when the forms were read
+- [x] 1.2 Two full runs on one day, the second after the first is committed or set aside; `npm run diff` between them, written into this plan: which forms vary, in what, and the cause where it shows
+
+### What phase 1 measured (2026-12-09)
+
+Two full runs on one day with the same code (B, then C), each compared with the one before by `npm run diff`; B also with the committed `forms/` (`0b8f932`, run that afternoon):
+
+- **C against B: 31 of 32 forms the same.** **B against the commit: 31 of 32 the same.**
+- **The one that differs, both times: ServiceNow *varsle*, one field.** *When did the incident take place?* is filled in by the page with the time it is opened, and the page labels the box with that value (`aria-labelledby`), not with the question: so the field's label and name are a new timestamp each run (`felt_09_december_2026_17_56_07_wednesday` → `…18_15_27…`).
+- **The 45 → 34 fields on *varsle* noted when this plan was made came from runs with different code** (the walker changed between them), not from a run repeated. With the code unchanged, it does not recur.
+
+So the walks are, as measured, repeatable already; what drifts is a label that is a value. 2.1 and 2.2 are kept as guards, smaller than planned; 2.3 is the fix that matters.
 
 ## Phase 2: repeatable walks
 
-- [ ] 2.1 Waits that follow the page, not the clock: a step is settled when the network is quiet and the page has stopped changing for a while (a mutation observer), with the fixed wait as the upper bound
-- [ ] 2.2 The same order every run: choices tried in the page's order, and the page brought back to the first choice before the walk goes on, checked to be so
-- [ ] 2.3 A field's identity that does not drift: the key built from the field id where there is one, and from the label only as it is once the page has settled
-- [ ] 2.4 What still varies after 2.1–2.3 is written into `not-read.md` for that form, with what varied
+- [x] 2.1 Waits that follow the page, not the clock: a step is settled when the network is quiet and the page has stopped changing for a while (a mutation observer), with the fixed wait as the upper bound
+- [x] 2.2 The same order every run: choices tried in the page's order, and the page brought back to the first choice before the walk goes on, checked to be so
+- [x] 2.3 A field's identity that does not drift: the key built from the field id where there is one, and from the label only as it is once the page has settled
+- [x] 2.4 What still varies after 2.1–2.3 is written into `not-read.md` for that form, with what varied
 
 ## Phase 3: the walks that end unsure
 

@@ -39,13 +39,30 @@ export const READ_CONTROLS = `(() => {
   const rootOf = el => { let n = el; while (n.parentNode) n = n.parentNode; return n; };
   const byId = (el, id) => { const r = rootOf(el); return r.getElementById ? r.getElementById(id) : r.querySelector('#' + CSS.escape(id)); };
   const text = el => clean(el && (el.innerText || el.textContent));
+  // A label that is the field's own value, or a date or a time, is not a label: ServiceNow labels a
+  // date box with the date it holds, so the name would change every run. (\\d is \\d in this string.)
+  const isValue = (t, el) => !!t && ((el.value && t === el.value.trim())
+    || /^\\d{1,2}[ .\\/-](\\d{1,2}|[A-Za-zæøåÆØÅ]+)[ .\\/-]\\d{2,4}/.test(t) || /\\b\\d{1,2}:\\d{2}(:\\d{2})?\\b/.test(t));
+  const ok = (t, el) => (t && !isValue(t, el) ? t : null);
+  // The nearest <label> or <legend> above the field, in a container with no other field.
+  const nearLabel = el => {
+    let n = el.parentElement;
+    for (let i = 0; n && i < 5; i++, n = n.parentElement) {
+      const others = [...n.querySelectorAll('input:not([type=hidden]), select, textarea')].filter(x => x !== el);
+      if (others.length) return null;
+      // Every label of the container, joined: ServiceNow puts its required "*" in a label of its own.
+      const ls = [...n.querySelectorAll('label, legend')].filter(l => !l.contains(el));
+      if (ls.length) return clean(ls.map(text).join(' '));
+    }
+    return null;
+  };
   const labelOf = el => {
     const lb = el.getAttribute('aria-labelledby');
-    if (lb) { const t = clean(lb.split(/\\s+/).map(id => text(byId(el, id)) || '').join(' ')); if (t) return t; }
-    if (el.labels && el.labels.length) { const t = clean([...el.labels].map(text).join(' ')); if (t) return t; }
-    const al = clean(el.getAttribute('aria-label')); if (al) return al;
-    const wrap = el.closest('label'); if (wrap) { const t = text(wrap); if (t) return t; }
-    return clean(el.getAttribute('title'));
+    if (lb) { const t = ok(clean(lb.split(/\\s+/).map(id => text(byId(el, id)) || '').join(' ')), el); if (t) return t; }
+    if (el.labels && el.labels.length) { const t = ok(clean([...el.labels].map(text).join(' ')), el); if (t) return t; }
+    const al = ok(clean(el.getAttribute('aria-label')), el); if (al) return al;
+    const wrap = el.closest('label'); if (wrap) { const t = ok(text(wrap), el); if (t) return t; }
+    return ok(nearLabel(el), el) || ok(clean(el.getAttribute('title')), el);
   };
   const groupOf = el => {
     const fs = el.closest('fieldset'); if (fs) { const lg = fs.querySelector('legend'); if (lg) return text(lg); }
@@ -62,6 +79,8 @@ export const READ_CONTROLS = `(() => {
     const name = (el.getAttribute('name') || '').toLowerCase();
     if (name === 'hpot' || /spamfilter/i.test(el.getAttribute('title') || '')) return 'spam trap';
     if (/^(g-recaptcha|h-captcha|cf-turnstile)-response$/.test(name)) return 'captcha';
+    // select2's search box: the <select> it stands for is read as the field.
+    if (/^s2id_/.test(el.getAttribute('id') || '') || el.closest('.select2-container, .select2-drop')) return 'widget helper';
     if (/ikke for mennesker|not for humans|leave (this )?(field )?(empty|blank)|honeypot/i.test(labelOf(el) || '')) return 'spam trap';
     const form = el.closest('form');
     const action = (form && form.getAttribute('action')) || '';

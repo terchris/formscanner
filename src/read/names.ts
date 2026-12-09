@@ -23,6 +23,7 @@ export function normLabel(s: string | null): string {
     .replace(/\s*\(?\s*(påkrevd|obligatorisk|required)\s*\)?\s*$/i, '')
     .replace(/(krever svar|this question is required\.?)$/i, '')
     .replace(/[*:]+\s*$/g, '')
+    .replace(/^\s*\*\s*/, '')
     .replace(/^\s*\d+\.\s*/, '')
     .replace(/\s+/g, ' ')
     .trim()

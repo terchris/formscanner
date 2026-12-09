@@ -6,7 +6,7 @@ Updated 2026-12-09.
 
 ## The order
 
-1. **Repeatable runs, and the walks that end unsure**: [PLAN-repeatable-runs-and-the-walks-that-end-unsure](plans/backlog/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), made 2026-12-09 on closing the plan that built formscanner. Waits in `backlog/` for Terje to approve it.
+1. **Repeatable runs, and the walks that end unsure**: [PLAN-repeatable-runs-and-the-walks-that-end-unsure](plans/active/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md), made 2026-12-09 on closing the plan that built formscanner. Waits in `backlog/` for Terje to approve it.
 
 ## Waiting on Terje
 

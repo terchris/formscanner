@@ -16,8 +16,11 @@
 ### frame nullblank
 
 ### frame https://www.recaptcha.net/recaptcha/api2/bframe
-- button "Få en ny utfordring"
-- button "Få en lydutfordring"
-- button "Få en bildeutfordring"
-- button "Hjelp"
-- button "Bekreft"
+- dialog:
+  - text: Velg alle bildene som inneholder
+  - strong: en brannhydrant
+  - text: Klikk på Bekreft når det ikke er noen igjen.
+  - button "Få en ny utfordring"
+  - button "Få en lydutfordring"
+  - button "Hjelp"
+  - button "Bekreft"

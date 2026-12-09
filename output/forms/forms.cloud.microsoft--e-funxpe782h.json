@@ -12,7 +12,7 @@
   "platformFormId": "nvRN0_SP1ka3jTzvMmG81rwmD2VoX6ZJuITtOtiE6vtUMUFIVTg4NjNaUUEzS01RM05FMkxTMkpCWSQlQCN0PWcu",
   "title": "Meld interesse som frivillig på Ferie for alle 2026",
   "read": {
-    "at": "2026-12-09T14:25:21.353Z",
+    "at": "2026-12-09T17:59:23.426Z",
     "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81rwmD2VoX6ZJuITtOtiE6vtUMUFIVTg4NjNaUUEzS01RM05FMkxTMkpCWSQlQCN0PWcu&route=shorturl",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -218,6 +218,7 @@
       "seenBy": [
         "definition",
         "html",
+        "snapshot",
         "walk"
       ]
     },

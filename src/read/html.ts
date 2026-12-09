@@ -56,7 +56,7 @@ export function readHtml(controls: DomControl[], title: string | null = null): H
       let f = groups.get(key);
       if (!f) {
         f = newField('html', {
-          label: c.group ?? c.label, type: c.type === 'checkbox' ? 'checkboxes' : 'radio', formId: c.name,
+          label: c.group ?? c.label, type: c.type === 'checkbox' ? 'checkboxes' : 'radio', formId: c.name || null,
           required: c.required, choices: [], step,
         });
         groups.set(key, f);
@@ -68,13 +68,13 @@ export function readHtml(controls: DomControl[], title: string | null = null): H
       continue;
     }
     fields.push(newField('html', {
-      label: c.label ?? c.placeholder, type: fieldType(c), formId: c.name ?? c.id, required: c.required,
+      label: c.label ?? c.placeholder, type: fieldType(c), formId: c.name || c.id || null, required: c.required,
       maxLength: c.maxLength, pattern: c.pattern, step,
       choices: c.options ? c.options.filter(o => o.value !== '' || o.label !== '').map(o => ({ value: o.value, label: o.label })) : null,
     }));
   }
   // A label ending in * marks the field required, whatever the attributes say.
-  for (const f of fields) if (/\*\s*$/.test(f.label ?? '') || /^(required|mandatory)\s*-/i.test(f.label ?? '')) f.required = true;
+  for (const f of fields) if (/\*\s*$/.test(f.label ?? '') || /^\s*\*/.test(f.label ?? '') || /^(required|mandatory)\s*-/i.test(f.label ?? '')) f.required = true;
 
   // An indexed set (Member.FamilyMembers[0..7].FirstName) is one field per detail, repeated.
   const byPattern = new Map<string, Field[]>();

@@ -10,7 +10,7 @@
   "platformFormId": "nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu",
   "title": "Påmelding til kurs - Akershus Røde Kors",
   "read": {
-    "at": "2026-12-09T14:48:02.781Z",
+    "at": "2026-12-09T18:14:50.300Z",
     "finalUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=nvRN0_SP1ka3jTzvMmG81raBkvPMeyFKmmGKlQv6RyBUQlREUUtFNUUxOVhFUENWUlE0WVNRRzdINyQlQCN0PWcu&route=shorturl",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -220,6 +220,7 @@
       "seenBy": [
         "definition",
         "html",
+        "snapshot",
         "walk"
       ]
     },

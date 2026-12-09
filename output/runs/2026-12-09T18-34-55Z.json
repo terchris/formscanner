@@ -1,0 +1,268 @@
+{
+  "formscanner": "0.1.0",
+  "started": "2026-12-09T18:34:55.588Z",
+  "finished": "2026-12-09T18:35:24.708Z",
+  "forms": [
+    {
+      "key": "rodekors.service-now.com--varsle",
+      "formUrl": "https://rodekors.service-now.com/varsle",
+      "at": "2026-12-09T18:34:55.675Z",
+      "clientName": "formscanner/0.1.0",
+      "httpStatus": 200,
+      "redirects": [],
+      "finalUrl": "https://rodekors.service-now.com/varsle?id=kb_article_with_cat_item&sys_id=64e33f501b0c4d10a78ca75ee54bcb36&className=yellow-card",
+      "platform": "servicenow",
+      "followedLink": "the link under \"I want to report non-compliance at the Norwegian Red Cross\"",
+      "frames": [
+        {
+          "url": "https://rodekors.service-now.com/varsle",
+          "controls": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "definition": null,
+      "files": [
+        "raw.html",
+        "rendered.html",
+        "aria.yaml",
+        "walk.json",
+        "walk-1.aria.yaml",
+        "walk-2.aria.yaml",
+        "walk-1.html",
+        "walk-2.html",
+        "walk-stop.aria.yaml",
+        "walk-stop.html"
+      ],
+      "scrubbed": {
+        "tokens": 8,
+        "nonces": 0,
+        "owners": 0
+      },
+      "requestsNotGet": [
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/angular.do",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        },
+        {
+          "method": "POST",
+          "url": "https://rodekors.service-now.com/api/now/sp/rectangle/e6dfb0f9dbcd64103b6b1ded0b96192e",
+          "stopped": false,
+          "phase": "walk"
+        }
+      ],
+      "leftForWalker": [],
+      "reloads": [],
+      "walk": {
+        "result": "stopped",
+        "stoppedAt": {
+          "reason": "final-submit",
+          "detail": "the step's way on is \"Report incident\", a final submit",
+          "step": 2
+        },
+        "actions": [
+          {
+            "step": 1,
+            "what": "opened",
+            "target": "/^Report Sheet$/i"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "No",
+            "value": "No"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "No",
+            "value": "Yes"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "No",
+            "value": "Don't know"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Red Cross employee"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Red Cross delegate"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Red Cross voluenteer"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Public"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Red Cross elected representative"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Red Cross elected union representative"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Safety representative"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Collaborating partner"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Others"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "Which role do you have?",
+            "value": "Wish to be anonymous"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Danger to life or health"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Danger to climate and environment"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Corruption or other financial crime"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Harassment and Bullying"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Sexual harrasment or abuse"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Abuse of authority"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Negative organizational culture"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Breach of personal data protection"
+          },
+          {
+            "step": 2,
+            "what": "chose",
+            "target": "What kind of reprehensible condition are you warning about?",
+            "value": "Other"
+          }
+        ],
+        "notes": []
+      },
+      "errors": []
+    }
+  ]
+}

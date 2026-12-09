@@ -12,7 +12,7 @@
   "platformFormId": null,
   "title": "Bedrift - Røde Kors",
   "read": {
-    "at": "2026-12-09T14:34:37.852Z",
+    "at": "2026-12-09T18:08:55.489Z",
     "finalUrl": "https://www.rodekors.no/stott-arbeidet/for-bedrifter/",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "name": "felt_1_000",
+      "name": "eller_skriv_inn_belop_minimum_1_000_kroner",
       "formId": null,
       "required": false,
       "choices": null,
@@ -80,12 +80,10 @@
       "step": 1,
       "condition": null,
       "disagreements": [],
-      "label": "1 000",
+      "label": "Eller skriv inn beløp (minimum 1 000 kroner)",
       "type": "text",
       "seenBy": [
-        "html",
-        "snapshot",
-        "walk"
+        "html"
       ]
     },
     {
@@ -319,6 +317,23 @@
       "type": "checkbox",
       "seenBy": [
         "html",
+        "walk"
+      ]
+    },
+    {
+      "name": "felt_1_000",
+      "formId": null,
+      "required": false,
+      "choices": null,
+      "maxLength": null,
+      "pattern": "[0-9]*",
+      "step": 1,
+      "condition": null,
+      "disagreements": [],
+      "label": "1 000",
+      "type": "text",
+      "seenBy": [
+        "snapshot",
         "walk"
       ]
     }

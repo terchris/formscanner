@@ -12,7 +12,7 @@
   "platformFormId": null,
   "title": "Vi henter gjerne kl&#230;rne du ikke bruker - Røde Kors",
   "read": {
-    "at": "2026-12-09T14:46:39.308Z",
+    "at": "2026-12-09T18:10:34.237Z",
     "finalUrl": "https://www.rodekors.no/stott-arbeidet/toy-og-tekstiler/hent-hjemme/",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -40,7 +40,7 @@
   ],
   "fields": [
     {
-      "name": "react_select_r6d6_input",
+      "name": "adresse",
       "formId": "react-select-:R6d6:-input",
       "required": false,
       "choices": null,
@@ -49,7 +49,7 @@
       "step": 1,
       "condition": null,
       "disagreements": [],
-      "label": null,
+      "label": "Adresse",
       "type": "text",
       "seenBy": [
         "html",

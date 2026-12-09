@@ -68,6 +68,12 @@ export function merge(readings: (Reading | null)[]): Merged {
     const taken = new Set<Field>();
     const unmatched: Field[] = [];
     for (const f of r.fields) {
+      // A single box whose label is one of a checkboxes or radio field's choices is that choice, not a field.
+      if (f.type === 'checkbox' || f.type === 'radio') {
+        const l = normLabel(f.label);
+        const owner = l && fields.find(b => (b.type === 'checkboxes' || b.type === 'radio') && b.choices?.some(c => normLabel(c.label) === l));
+        if (owner && !(f.type === 'radio' && f.choices?.length)) { if (!owner.seenBy.includes(r.source)) owner.seenBy.push(r.source); continue; }
+      }
       const m = findMatch(fields, f, taken);
       if (m) { taken.add(m); fold(m, f, r.source); } else unmatched.push(f);
     }

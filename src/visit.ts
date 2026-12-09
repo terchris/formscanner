@@ -140,9 +140,24 @@ export async function visit(browser: Browser, form: FormEntry, clientName: strin
 /** How long a page is given to draw after it is quiet. Tests on local pages set it short. */
 const SETTLE_MS = Number(process.env.FORMSCANNER_SETTLE_MS ?? 2_500);
 
+/**
+ * A step is settled when the network is quiet and the page has not changed for half a second
+ * (or a tenth of SETTLE_MS when it is short), with SETTLE_MS as the upper bound of that second wait.
+ */
 export async function settle(page: Page): Promise<void> {
   await page.waitForLoadState('networkidle', { timeout: 15_000 }).catch(() => {});
-  await sleep(SETTLE_MS);
+  const quiet = Math.min(500, Math.max(50, Math.round(SETTLE_MS / 5)));
+  const waited = await page.evaluate(`new Promise(done => {
+    const start = Date.now(); let last = Date.now();
+    const mo = new MutationObserver(() => { last = Date.now(); });
+    mo.observe(document, { subtree: true, childList: true, attributes: true, characterData: true });
+    const tick = () => {
+      if (Date.now() - last >= ${quiet} || Date.now() - start >= ${SETTLE_MS}) { mo.disconnect(); done(Date.now() - start); }
+      else setTimeout(tick, 50);
+    };
+    setTimeout(tick, 50);
+  })`).catch(() => null);
+  if (waited === null) await sleep(SETTLE_MS);
 }
 
 async function findDefinition(

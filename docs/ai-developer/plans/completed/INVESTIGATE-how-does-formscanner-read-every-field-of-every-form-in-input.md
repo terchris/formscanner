@@ -232,4 +232,4 @@ The plan made from it has shipped: PLAN-formscanner-the-script-that-reads-every-
 
 ## Closed
 
-2026-12-09, on Terje's word "close the investigation". The plan made from it, [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md), has shipped (commit `0b8f932`); what it left open is [PLAN-repeatable-runs-and-the-walks-that-end-unsure](../backlog/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md). Its questions are all decided (D1–D18). Documentation: `project.md` points here.
+2026-12-09, on Terje's word "close the investigation". The plan made from it, [PLAN-formscanner-the-script-that-reads-every-field-of-every-form](PLAN-formscanner-the-script-that-reads-every-field-of-every-form.md), has shipped (commit `0b8f932`); what it left open is [PLAN-repeatable-runs-and-the-walks-that-end-unsure](../active/PLAN-repeatable-runs-and-the-walks-that-end-unsure.md). Its questions are all decided (D1–D18). Documentation: `project.md` points here.

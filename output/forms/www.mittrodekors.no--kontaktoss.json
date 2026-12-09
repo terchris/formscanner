@@ -14,7 +14,7 @@
   "platformFormId": null,
   "title": "Kontakt oss | Mitt Røde Kors",
   "read": {
-    "at": "2026-12-09T14:30:12.575Z",
+    "at": "2026-12-09T18:04:21.262Z",
     "finalUrl": "https://www.mittrodekors.no/kontaktoss/",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -406,7 +406,7 @@
     },
     {
       "name": "ctl00$ContentContainer$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851$EntityFormControl_0ffcec6be1f5ef11be1f7c1e5236e851_EntityFormView$AttachFile_HiddenField_InstanceId",
-      "value": "4wgc05y5UP5+c7eAuk5MhJTVcl0tvqnAA9FNL6slTRqWROUmnRQo+/DO+31KuKbyPYwM+1jSL+njXgJdJqNt+wFfov/mi6eE+hGe/N5sa8+tgCQnvti9SJFcKHj6rvD4I6a+SlG7nYO0AFBPZ7k9t+P2gumJQ51TCvMpBF8bWPPpcGPQB9F7PldxYJdWUNu1P6ok1oAp/SF38AsYjm8aGQ==",
+      "value": "iEAwcqJwevnKdTnCKNL0n2D0lVkyruaUuxCr42QwCNmT45IImNPfvmttEUsvow1HDQclMgvTjegJUVEDSxlvpbgBoMIJ+vj4CFZEEdq/CQxgw7ESnBOhnTIcma/hWi9lJIaIfw1dvzMUk7mJSKUKv5bsdcg3jBL7i0CmRYsnhKDGF3r5LgDCG1Lms7dfFf2Sx0hNS+ptaoFixzeQJdI3QA==",
       "tokenLike": false,
       "seenBy": [
         "html"

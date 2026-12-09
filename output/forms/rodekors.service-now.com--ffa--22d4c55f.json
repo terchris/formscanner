@@ -12,7 +12,7 @@
   "platformFormId": "97e2a8d11b17b010a78ca75ee54bcb00",
   "title": "Røde Kors - Ferie for alle | Røde Kors",
   "read": {
-    "at": "2026-12-09T14:26:09.724Z",
+    "at": "2026-12-09T18:00:18.265Z",
     "finalUrl": "https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -251,55 +251,6 @@
     },
     {
       "name": "alder",
-      "formId": "s2id_autogen1",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Alder",
-      "type": "text",
-      "seenBy": [
-        "html",
-        "walk"
-      ]
-    },
-    {
-      "name": "alder_2",
-      "formId": "s2id_autogen1_search",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Alder",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "alder_3",
-      "formId": "select2-results-1",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Alder",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "alder_4",
       "formId": "main_age",
       "required": false,
       "choices": [
@@ -847,70 +798,6 @@
     },
     {
       "name": "distrikt",
-      "formId": null,
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Distrikt",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "distrikt_2",
-      "formId": "s2id_autogen5",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Distrikt",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "distrikt_3",
-      "formId": "s2id_autogen5_search",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Distrikt",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "distrikt_4",
-      "formId": "select2-results-5",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Distrikt",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "distrikt_5",
       "formId": "district",
       "required": false,
       "choices": null,
@@ -1019,54 +906,6 @@
     },
     {
       "name": "bydel",
-      "formId": "s2id_autogen2",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Bydel",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "bydel_2",
-      "formId": "s2id_autogen2_search",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Bydel",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "bydel_3",
-      "formId": "select2-results-2",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Bydel",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "bydel_4",
       "formId": "city_district",
       "required": false,
       "choices": [
@@ -1148,70 +987,6 @@
     },
     {
       "name": "kommune",
-      "formId": null,
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Kommune",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "kommune_2",
-      "formId": "s2id_autogen6",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Kommune",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "kommune_3",
-      "formId": "s2id_autogen6_search",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Kommune",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "kommune_4",
-      "formId": "select2-results-6",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Kommune",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "kommune_5",
       "formId": "municipality",
       "required": false,
       "choices": null,
@@ -1269,7 +1044,7 @@
       ]
     },
     {
-      "name": "alder_5",
+      "name": "alder_2",
       "formId": "age_1",
       "required": false,
       "choices": [
@@ -2261,54 +2036,6 @@
     },
     {
       "name": "hvilken_etat_organisasjon_jobber_du_i",
-      "formId": "s2id_autogen3",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Hvilken etat/organisasjon jobber du i?",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "hvilken_etat_organisasjon_jobber_du_i_2",
-      "formId": "s2id_autogen3_search",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Hvilken etat/organisasjon jobber du i?",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "hvilken_etat_organisasjon_jobber_du_i_3",
-      "formId": "select2-results-3",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Hvilken etat/organisasjon jobber du i?",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "hvilken_etat_organisasjon_jobber_du_i_4",
       "formId": "provider_work",
       "required": false,
       "choices": [
@@ -2365,55 +2092,7 @@
       ]
     },
     {
-      "name": "kommune_6",
-      "formId": "s2id_autogen4",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Kommune",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "kommune_7",
-      "formId": "s2id_autogen4_search",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Kommune",
-      "type": "text",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "kommune_8",
-      "formId": "select2-results-4",
-      "required": false,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Kommune",
-      "type": "select",
-      "seenBy": [
-        "html"
-      ]
-    },
-    {
-      "name": "kommune_9",
+      "name": "kommune_2",
       "formId": "provider_region",
       "required": false,
       "choices": [
@@ -4000,6 +3679,427 @@
       "disagreements": [],
       "label": "Required filled -I hvilken rolle sender du inn søknad til Ferie for alle?",
       "type": "radio",
+      "seenBy": [
+        "walk"
+      ]
+    },
+    {
+      "name": "alder_3",
+      "formId": "age_1",
+      "required": false,
+      "choices": [
+        {
+          "value": "Ingen",
+          "label": "-- Ingen --"
+        },
+        {
+          "value": "0",
+          "label": "0"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        },
+        {
+          "value": "5",
+          "label": "5"
+        },
+        {
+          "value": "6",
+          "label": "6"
+        },
+        {
+          "value": "7",
+          "label": "7"
+        },
+        {
+          "value": "8",
+          "label": "8"
+        },
+        {
+          "value": "9",
+          "label": "9"
+        },
+        {
+          "value": "10",
+          "label": "10"
+        },
+        {
+          "value": "11",
+          "label": "11"
+        },
+        {
+          "value": "12",
+          "label": "12"
+        },
+        {
+          "value": "13",
+          "label": "13"
+        },
+        {
+          "value": "14",
+          "label": "14"
+        },
+        {
+          "value": "15",
+          "label": "15"
+        },
+        {
+          "value": "16",
+          "label": "16"
+        },
+        {
+          "value": "17",
+          "label": "17"
+        },
+        {
+          "value": "18",
+          "label": "18"
+        },
+        {
+          "value": "19",
+          "label": "19"
+        },
+        {
+          "value": "20",
+          "label": "20"
+        },
+        {
+          "value": "21",
+          "label": "21"
+        },
+        {
+          "value": "22",
+          "label": "22"
+        },
+        {
+          "value": "23",
+          "label": "23"
+        },
+        {
+          "value": "24",
+          "label": "24"
+        },
+        {
+          "value": "25",
+          "label": "25"
+        },
+        {
+          "value": "26",
+          "label": "26"
+        },
+        {
+          "value": "27",
+          "label": "27"
+        },
+        {
+          "value": "28",
+          "label": "28"
+        },
+        {
+          "value": "29",
+          "label": "29"
+        },
+        {
+          "value": "30",
+          "label": "30"
+        },
+        {
+          "value": "31",
+          "label": "31"
+        },
+        {
+          "value": "32",
+          "label": "32"
+        },
+        {
+          "value": "33",
+          "label": "33"
+        },
+        {
+          "value": "34",
+          "label": "34"
+        },
+        {
+          "value": "35",
+          "label": "35"
+        },
+        {
+          "value": "36",
+          "label": "36"
+        },
+        {
+          "value": "37",
+          "label": "37"
+        },
+        {
+          "value": "38",
+          "label": "38"
+        },
+        {
+          "value": "39",
+          "label": "39"
+        },
+        {
+          "value": "40",
+          "label": "40"
+        },
+        {
+          "value": "41",
+          "label": "41"
+        },
+        {
+          "value": "42",
+          "label": "42"
+        },
+        {
+          "value": "43",
+          "label": "43"
+        },
+        {
+          "value": "44",
+          "label": "44"
+        },
+        {
+          "value": "45",
+          "label": "45"
+        },
+        {
+          "value": "46",
+          "label": "46"
+        },
+        {
+          "value": "47",
+          "label": "47"
+        },
+        {
+          "value": "48",
+          "label": "48"
+        },
+        {
+          "value": "49",
+          "label": "49"
+        },
+        {
+          "value": "50",
+          "label": "50"
+        },
+        {
+          "value": "51",
+          "label": "51"
+        },
+        {
+          "value": "52",
+          "label": "52"
+        },
+        {
+          "value": "53",
+          "label": "53"
+        },
+        {
+          "value": "54",
+          "label": "54"
+        },
+        {
+          "value": "55",
+          "label": "55"
+        },
+        {
+          "value": "56",
+          "label": "56"
+        },
+        {
+          "value": "57",
+          "label": "57"
+        },
+        {
+          "value": "58",
+          "label": "58"
+        },
+        {
+          "value": "59",
+          "label": "59"
+        },
+        {
+          "value": "60",
+          "label": "60"
+        },
+        {
+          "value": "61",
+          "label": "61"
+        },
+        {
+          "value": "62",
+          "label": "62"
+        },
+        {
+          "value": "63",
+          "label": "63"
+        },
+        {
+          "value": "64",
+          "label": "64"
+        },
+        {
+          "value": "65",
+          "label": "65"
+        },
+        {
+          "value": "66",
+          "label": "66"
+        },
+        {
+          "value": "67",
+          "label": "67"
+        },
+        {
+          "value": "68",
+          "label": "68"
+        },
+        {
+          "value": "69",
+          "label": "69"
+        },
+        {
+          "value": "70",
+          "label": "70"
+        },
+        {
+          "value": "71",
+          "label": "71"
+        },
+        {
+          "value": "72",
+          "label": "72"
+        },
+        {
+          "value": "73",
+          "label": "73"
+        },
+        {
+          "value": "74",
+          "label": "74"
+        },
+        {
+          "value": "75",
+          "label": "75"
+        },
+        {
+          "value": "76",
+          "label": "76"
+        },
+        {
+          "value": "77",
+          "label": "77"
+        },
+        {
+          "value": "78",
+          "label": "78"
+        },
+        {
+          "value": "79",
+          "label": "79"
+        },
+        {
+          "value": "80",
+          "label": "80"
+        },
+        {
+          "value": "81",
+          "label": "81"
+        },
+        {
+          "value": "82",
+          "label": "82"
+        },
+        {
+          "value": "83",
+          "label": "83"
+        },
+        {
+          "value": "84",
+          "label": "84"
+        },
+        {
+          "value": "85",
+          "label": "85"
+        },
+        {
+          "value": "86",
+          "label": "86"
+        },
+        {
+          "value": "87",
+          "label": "87"
+        },
+        {
+          "value": "88",
+          "label": "88"
+        },
+        {
+          "value": "89",
+          "label": "89"
+        },
+        {
+          "value": "90",
+          "label": "90"
+        },
+        {
+          "value": "91",
+          "label": "91"
+        },
+        {
+          "value": "92",
+          "label": "92"
+        },
+        {
+          "value": "93",
+          "label": "93"
+        },
+        {
+          "value": "94",
+          "label": "94"
+        },
+        {
+          "value": "95",
+          "label": "95"
+        },
+        {
+          "value": "96",
+          "label": "96"
+        },
+        {
+          "value": "97",
+          "label": "97"
+        },
+        {
+          "value": "98",
+          "label": "98"
+        },
+        {
+          "value": "99",
+          "label": "99"
+        }
+      ],
+      "maxLength": null,
+      "pattern": null,
+      "step": 2,
+      "condition": null,
+      "disagreements": [],
+      "label": "Alder:",
+      "type": "select",
       "seenBy": [
         "walk"
       ]

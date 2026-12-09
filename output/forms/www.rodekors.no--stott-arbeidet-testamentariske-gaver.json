@@ -12,7 +12,7 @@
   "platformFormId": null,
   "title": "Arv og testamentariske gaver til R&#248;de Kors - Røde Kors",
   "read": {
-    "at": "2026-12-09T14:30:37.538Z",
+    "at": "2026-12-09T18:04:47.375Z",
     "finalUrl": "https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/",
     "httpStatus": 200,
     "clientName": "formscanner/0.1.0",
@@ -176,38 +176,6 @@
         "html",
         "snapshot",
         "walk"
-      ]
-    },
-    {
-      "name": "jeg_vil_gjerne_at_dere_kontakter_meg",
-      "formId": null,
-      "required": null,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Jeg vil gjerne at dere kontakter meg",
-      "type": "checkbox",
-      "seenBy": [
-        "snapshot"
-      ]
-    },
-    {
-      "name": "jeg_onsker_gratis_advokathjelp_for_a_skrive_test",
-      "formId": null,
-      "required": null,
-      "choices": null,
-      "maxLength": null,
-      "pattern": null,
-      "step": 1,
-      "condition": null,
-      "disagreements": [],
-      "label": "Jeg ønsker gratis advokathjelp for å skrive testament",
-      "type": "checkbox",
-      "seenBy": [
-        "snapshot"
       ]
     }
   ],

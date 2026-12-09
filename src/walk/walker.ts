@@ -215,8 +215,11 @@ export async function walk(page: Page, context: BrowserContext, formKey: string,
         if ((stop = stop ?? await checkPage())) return;
         await collect({ text: `${groupLabel} = ${o.label ?? o.value}`, dependsOn: null, values: [o.label ?? o.value ?? ''] });
       }
-      // Leave the first choice chosen: the form goes on from there.
-      try { await press(locate(opts[0])); } catch { /* gone */ }
+      // Leave the first choice chosen: the form goes on from there. Checked, so every run goes on alike.
+      try {
+        await press(locate(opts[0]));
+        if (!(await locate(opts[0]).isChecked({ timeout: ACTION_MS }).catch(() => true))) notes.push(`the first choice of "${groupLabel}" could not be chosen again`);
+      } catch { /* gone */ }
     }
     for (const c of controls.filter(c => c.type === 'select' && c.options && c.options.length > 1 && c.options.length <= MAX_CHOICES)) {
       if (stop) return;

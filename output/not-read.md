@@ -23,7 +23,7 @@ Per form: what was not read and why, and remarks a reader of `forms/` should kno
 
 - Walk: stopped at step 1 (final-submit): the step's way on is "Send", a final submit
 - html shows 1 control(s) the definition does not name: "Annet svar"
-- snapshot shows 5 control(s) the definition does not name: "Annet svar", "Leir 1 i sommarferien 29. juni-3. juli (veke 27)", "Leir 2 i sommarferien 6.-10. juli (veke 28)", "Leir 3 i sommarferien 13.-17. juli (veke 29)", "Usikker (vi tek kontakt med deg)"
+- snapshot shows 1 control(s) the definition does not name: "Annet svar"
 - walk shows 1 control(s) the definition does not name: "Annet svar"
 
 ## Takk for at du vil engasjere deg! - Røde Kors
@@ -34,7 +34,7 @@ Per form: what was not read and why, and remarks a reader of `forms/` should kno
 
 ## Røde Kors - Ferie for alle | Røde Kors
 
-`rodekors.service-now.com--ffa--22d4c55f` · servicenow · 76 field(s), 2 step(s) · https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00
+`rodekors.service-now.com--ffa--22d4c55f` · servicenow · 57 field(s), 2 step(s) · https://rodekors.service-now.com/ffa?sys_id=97e2a8d11b17b010a78ca75ee54bcb00
 
 - Walk: stopped at step 2 (test-value-refused): the step did not move on after the test values were typed; test values were typed (see the run record)
 - **Not read:** step 2 and after: the walk stopped: test-value-refused: the step did not move on after the test values were typed
@@ -48,9 +48,10 @@ Per form: what was not read and why, and remarks a reader of `forms/` should kno
 
 ## Arv og testamentariske gaver til R&#248;de Kors - Røde Kors
 
-`www.rodekors.no--stott-arbeidet-testamentariske-gaver` · episerver-forms · 9 field(s), 1 step(s) · https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/
+`www.rodekors.no--stott-arbeidet-testamentariske-gaver` · episerver-forms · 7 field(s), 1 step(s) · https://www.rodekors.no/stott-arbeidet/testamentariske-gaver/
 
 - Walk: stopped at step 1 (final-submit): the step's way on is "Send", a final submit
+- Changed since the previous run: `- jeg_vil_gjerne_ha_tilsendt_mer_informasjon_2 (checkbox, step 1) "Jeg vil gjerne ha tilsendt mer informasjon"`; `- jeg_vil_gjerne_at_dere_kontakter_meg (checkbox, step 1) "Jeg vil gjerne at dere kontakter meg"`; `- jeg_onsker_gratis_advokathjelp_for_a_skrive_test (checkbox, step 1) "Jeg ønsker gratis advokathjelp for å skrive testament"`
 
 ## Contact Form
 
@@ -91,7 +92,7 @@ vipps", a final submit
 
 ## Bedrift - Røde Kors
 
-`www.rodekors.no--stott-arbeidet-for-bedrifter` · rodekors-script · 15 field(s), 1 step(s) · https://www.rodekors.no/stott-arbeidet/for-bedrifter/
+`www.rodekors.no--stott-arbeidet-for-bedrifter` · rodekors-script · 16 field(s), 1 step(s) · https://www.rodekors.no/stott-arbeidet/for-bedrifter/
 
 - Walk: stopped at step 2 (final-submit): the step's way on is "Send", a final submit
 - 2 field(s) the page does not label, named from their id: `postalCode`, `contact-person-job-title`
@@ -126,7 +127,7 @@ vipps", a final submit
 
 - Walk: stopped at step 1 (unsure): fields shown, but no way on was found in the form's area
 - **Not read:** step 1 and after: the walk stopped: unsure: fields shown, but no way on was found in the form's area
-- 2 field(s) the page does not label, named from their id: `react-select-:R6d6:-input`, `felt`
+- 1 field(s) the page does not label, named from their id: `felt`
 
 ## Påmelding til Førstehjelpsinfo
 
@@ -196,12 +197,12 @@ vipps", a final submit
 - Walk: stopped at step 1 (unsure): fields shown, but no way on was found in the form's area
 - **Not read:** step 1 and after: the walk stopped: unsure: fields shown, but no way on was found in the form's area
 - html shows 2 control(s) the definition does not name: "Annet svar", "Annet svar"
-- snapshot shows 8 control(s) the definition does not name: "Annet svar", "Besøkstjenesten - Oppegård og Ski Røde Kors - 11.01.2027 kl.18:00 - 21:00", "Startkurs for nye frivillige - Ullensaker Røde Kors - 13.01 2027 kl. 18.00 - 21.00", "Førstehjelp ved selvmordsfare del 1 og 2 - Nesodden Røde Kors – 14.01 og 21.01 kl 18:00 - 21:00", "Praktiske øvelser i livreddende førstehjelp - Ullensaker Røde Kors - 20.01 2027 kl. 18.00 - 20.00", "Kvalifisert søk og redning (KSOR) - Vestby Røde Kors - 03.04. 2027 - 11.04. 2027", "Alternativ 6", "Annet svar"
+- snapshot shows 2 control(s) the definition does not name: "Annet svar", "Annet svar"
 - walk shows 1 control(s) the definition does not name: "Annet svar"
 
 ## Varsling - Varsling
 
-`rodekors.service-now.com--varsle` · servicenow · 34 field(s), 2 step(s) · https://rodekors.service-now.com/varsle
+`rodekors.service-now.com--varsle` · servicenow · 11 field(s), 2 step(s) · https://rodekors.service-now.com/varsle
 
 - Walk: stopped at step 2 (final-submit): the step's way on is "Report incident", a final submit
 

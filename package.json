@@ -11,6 +11,7 @@
     "scan": "tsx src/cli.ts",
     "check": "tsx src/cli.ts --check",
     "output": "tsx src/cli.ts --output-only",
+    "diff": "tsx src/diff.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

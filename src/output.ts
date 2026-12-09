@@ -9,6 +9,7 @@ import { offlineContext, readSaved } from './read/index.ts';
 import { loadValidator } from './schema.ts';
 import type { Field, Reading, Source, Step } from './types.ts';
 import { PAGES_DIR } from './visit.ts';
+import { diffForm } from './diff.ts';
 import type { RunRecord } from './run.ts';
 
 export const OUTPUT = 'output';
@@ -156,6 +157,17 @@ export async function buildOutput(forms: FormEntry[], log: (s: string) => void):
     }
   } finally { await browser.close(); }
 
+  // What changed since the previous run's file is a remark in not-read.md (box 2.4).
+  for (const d of docs) {
+    const prev = join(FORMS, `${d.key}.json`);
+    if (!existsSync(prev)) continue;
+    const change = diffForm(d.key, JSON.parse(readFileSync(prev, 'utf8')), d);
+    if (change.status === 'changed') {
+      const r = remarks.find(x => x.key === d.key);
+      const shown = change.lines.slice(0, 12).map(l => `\`${l}\``).join('; ');
+      r?.notes.push(`Changed since the previous run: ${shown}${change.lines.length > 12 ? `; and ${change.lines.length - 12} more` : ''}`);
+    }
+  }
   rmSync(FORMS, { recursive: true, force: true });
   mkdirSync(FORMS, { recursive: true });
   for (const d of docs) writeFileSync(join(FORMS, `${d.key}.json`), JSON.stringify(d, null, 2) + '\n');

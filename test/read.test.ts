@@ -123,3 +123,13 @@ describe('parseAria', () => {
     ]);
   });
 });
+
+describe('a checkboxes field and the single boxes the snapshot sees', () => {
+  it('Episerver testament page: the three boxes are the choices of one field, not fields of their own', async () => {
+    const r = await read('www.rodekors.no--stott-arbeidet-testamentariske-gaver');
+    const boxes = r.fields.filter(f => f.type === 'checkboxes');
+    expect(boxes).toHaveLength(1);
+    expect(boxes[0].choices).toHaveLength(3);
+    expect(r.fields.filter(f => f.type === 'checkbox')).toEqual([]);
+  });
+});
